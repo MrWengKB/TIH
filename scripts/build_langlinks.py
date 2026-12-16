@@ -37,7 +37,7 @@ FILES = ["zhwiki-latest-page.sql.gz", "zhwiki-latest-redirect.sql.gz",
 
 S = r"'((?:[^'\\]|\\.)*)'"          # SQL string
 PAGE_RE = re.compile(r"\((\d+),(-?\d+)," + S + r",(\d),")
-REDIR_RE = re.compile(r"\((\d+),(-?\d+)," + S + r"," + S + r"," + S + r"\)")
+REDIR_RE = re.compile(r"\((\d+),(-?\d+)," + S + r",(NULL|'(?:[^'\\]|\\.)*')")
 LL_RE = re.compile(r"\((\d+)," + S + r"," + S + r"\)")
 UNESC = re.compile(r"\\(.)")
 
@@ -67,7 +67,8 @@ def ensure(fname):
 def rows(fname, rx):
     with gzip.open(ensure(fname), "rt", encoding="utf-8", errors="replace") as f:
         for line in f:
-            if line.startswith("INSERT INTO"):
+            # older dumps: one huge INSERT line; newer dumps: one row per line
+            if line.startswith("(") or line.startswith("INSERT INTO"):
                 yield from rx.findall(line)
 
 
@@ -104,8 +105,8 @@ def main():
             zh_isredir.add(pid)
     print("zh pages", len(zh_id2title), file=sys.stderr)
     zh_redir = {}
-    for pid, ns, title, iw, frag in rows(FILES[1], REDIR_RE):
-        if ns == "0" and not iw and int(pid) in zh_isredir:
+    for pid, ns, title, iw in rows(FILES[1], REDIR_RE):
+        if ns == "0" and iw in ("NULL", "''") and int(pid) in zh_isredir:
             zh_redir[int(pid)] = norm(unesc(title))
     zh2en = {}
     for pid, lang, title in rows(FILES[2], LL_RE):
@@ -128,9 +129,9 @@ def main():
             if isr == "1":
                 en_redir_ids[int(pid)] = t
     en_redir = {}
-    for pid, ns, title, iw, frag in rows(FILES[4], REDIR_RE):
+    for pid, ns, title, iw in rows(FILES[4], REDIR_RE):
         pid = int(pid)
-        if pid in en_redir_ids and ns == "0" and not iw:
+        if pid in en_redir_ids and ns == "0" and iw in ("NULL", "''"):
             en_redir[en_redir_ids[pid]] = norm(unesc(title))
 
     # ---- write tables
