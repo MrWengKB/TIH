@@ -75,6 +75,7 @@ python3 scripts/build_days.py build 12        # 写出 data/days/12-DD.json
 
 - v0.1：站点骨架（每日页面、中英切换、折叠栏目、GA）、favicon。
 - v0.2.0：PWA（可安装、离线外壳）。
+- v0.5.0：PWA 离线预下载（`js/pwa.js`）：按优先级缓存 `data/days/*.json`。
 - v0.3.0：12 月双语日页面上线（合并、翻译、渲染）。
 - 数据：12 月、1 月原始抓取完成；12 月、1 月双语合并完成；2 月抓取由其它线程进行中。
 
@@ -83,3 +84,7 @@ python3 scripts/build_days.py build 12        # 写出 data/days/12-DD.json
 - 机器翻译只用于单语条目，且保留原维基链接，方便读者回到原文核对。
 - 转储是某一日期的快照，之后新建的页面会被标成 `missing`，链接回退到同语言页面。
 - 多个线程同时推送 `main`：推送前先 `git pull`，只改自己负责的文件。
+
+## 6. PWA 预下载
+
+`js/pwa.js` 在 service worker 就绪后按优先级逐个 fetch `data/days/MM-DD.json`（经 `sw.js` 网络优先并写入缓存 `tih-v1`）：当天 → 前后各 10 天 → 当月及前后各一月 → 全年（按与今天的距离）。已缓存的跳过；404（尚未上线的日期）跳过，下次访问再试；断网则停止；开启省流量模式时不预下载。
