@@ -1,0 +1,4708 @@
+{
+ "date": "02-09",
+ "lang": "zh",
+ "source": "https://zh.wikipedia.org/wiki/2月9日",
+ "fetched": "2026-12-17",
+ "events": [
+  {
+   "year": "1234年",
+   "year_num": 1234,
+   "html": "<a data-lang=\"zh\" data-title=\"蒙古帝国\">蒙古帝国</a>和<a data-lang=\"zh\" data-title=\"宋朝\">宋朝</a>联军在<a data-lang=\"zh\" data-title=\"蔡州之战\">蔡州之战</a>中攻陷<a data-lang=\"zh\" data-title=\"金哀宗\">金哀宗</a>所在的<a data-lang=\"zh\" data-title=\"蔡州 (隋朝)\">蔡州城</a>，<a data-lang=\"zh\" data-title=\"金朝\">金朝</a>灭亡。",
+   "text": "蒙古帝国和宋朝联军在蔡州之战中攻陷金哀宗所在的蔡州城，金朝灭亡。",
+   "links": [
+    {
+     "text": "蒙古帝国",
+     "lang": "zh",
+     "title": "蒙古帝国",
+     "missing": false
+    },
+    {
+     "text": "宋朝",
+     "lang": "zh",
+     "title": "宋朝",
+     "missing": false
+    },
+    {
+     "text": "蔡州之战",
+     "lang": "zh",
+     "title": "蔡州之战",
+     "missing": false
+    },
+    {
+     "text": "金哀宗",
+     "lang": "zh",
+     "title": "金哀宗",
+     "missing": false
+    },
+    {
+     "text": "蔡州城",
+     "lang": "zh",
+     "title": "蔡州 (隋朝)",
+     "missing": false
+    },
+    {
+     "text": "金朝",
+     "lang": "zh",
+     "title": "金朝",
+     "missing": false
+    }
+   ],
+   "group": "19世纪以前"
+  },
+  {
+   "year": "1667年",
+   "year_num": 1667,
+   "html": "<a data-lang=\"zh\" data-title=\"俄羅斯沙皇國\">俄罗斯沙皇国</a>和<a data-lang=\"zh\" data-title=\"波蘭立陶宛聯邦\">波兰立陶宛联邦</a>签署《<a data-lang=\"zh\" data-title=\"安德魯索沃停戰協定\">安德鲁索沃停战协定</a>》，<a data-lang=\"zh\" data-title=\"俄波战争\">俄波战争</a>结束。",
+   "text": "俄罗斯沙皇国和波兰立陶宛联邦签署《安德鲁索沃停战协定》，俄波战争结束。",
+   "links": [
+    {
+     "text": "俄罗斯沙皇国",
+     "lang": "zh",
+     "title": "俄羅斯沙皇國",
+     "missing": false
+    },
+    {
+     "text": "波兰立陶宛联邦",
+     "lang": "zh",
+     "title": "波蘭立陶宛聯邦",
+     "missing": false
+    },
+    {
+     "text": "安德鲁索沃停战协定",
+     "lang": "zh",
+     "title": "安德魯索沃停戰協定",
+     "missing": false
+    },
+    {
+     "text": "俄波战争",
+     "lang": "zh",
+     "title": "俄波战争",
+     "missing": false
+    }
+   ],
+   "group": "19世纪以前"
+  },
+  {
+   "year": "1799年",
+   "year_num": 1799,
+   "html": "<a data-lang=\"zh\" data-title=\"美法短暫衝突\">美法短暂冲突</a>：美国海军<a data-lang=\"zh\" data-title=\"星座號巡防艦\">星座号巡防舰</a>在<a data-lang=\"zh\" data-title=\"加勒比海\">加勒比海</a>的单舰海战中<a data-lang=\"zh\" data-title=\"星座号对战叛乱者号\">俘获</a>法国<a data-lang=\"zh\" data-title=\"叛亂者號巡防艦\">叛乱者号巡防舰</a>。",
+   "text": "美法短暂冲突：美国海军星座号巡防舰在加勒比海的单舰海战中俘获法国叛乱者号巡防舰。",
+   "links": [
+    {
+     "text": "美法短暂冲突",
+     "lang": "zh",
+     "title": "美法短暫衝突",
+     "missing": false
+    },
+    {
+     "text": "星座号巡防舰",
+     "lang": "zh",
+     "title": "星座號巡防艦",
+     "missing": true,
+     "foreign": {
+      "lang": "en",
+      "title": "USS Constellation (1797)"
+     }
+    },
+    {
+     "text": "加勒比海",
+     "lang": "zh",
+     "title": "加勒比海",
+     "missing": false
+    },
+    {
+     "text": "俘获",
+     "lang": "zh",
+     "title": "星座号对战叛乱者号",
+     "missing": false
+    },
+    {
+     "text": "叛乱者号巡防舰",
+     "lang": "zh",
+     "title": "叛亂者號巡防艦",
+     "missing": true,
+     "foreign": {
+      "lang": "en",
+      "title": "USS Insurgent"
+     }
+    }
+   ],
+   "group": "19世纪以前"
+  },
+  {
+   "year": "1825年",
+   "year_num": 1825,
+   "html": "由于没有候选人在<a data-lang=\"zh\" data-title=\"1824年美国总统选举\">前一年选举</a>中得到当选所需的<a data-lang=\"zh\" data-title=\"選舉人團 (美國)\">选举人票</a>，<a data-lang=\"zh\" data-title=\"美国众议院\">美国众议院</a>选出<a data-lang=\"zh\" data-title=\"约翰·昆西·亚当斯\">约翰·昆西·亚当斯</a>为总统。",
+   "text": "由于没有候选人在前一年选举中得到当选所需的选举人票，美国众议院选出约翰·昆西·亚当斯为总统。",
+   "links": [
+    {
+     "text": "前一年选举",
+     "lang": "zh",
+     "title": "1824年美国总统选举",
+     "missing": false
+    },
+    {
+     "text": "选举人票",
+     "lang": "zh",
+     "title": "選舉人團 (美國)",
+     "missing": false
+    },
+    {
+     "text": "美国众议院",
+     "lang": "zh",
+     "title": "美国众议院",
+     "missing": false
+    },
+    {
+     "text": "约翰·昆西·亚当斯",
+     "lang": "zh",
+     "title": "约翰·昆西·亚当斯",
+     "missing": false
+    }
+   ],
+   "group": "19世纪"
+  },
+  {
+   "year": "1849年",
+   "year_num": 1849,
+   "html": "<a data-lang=\"zh\" data-title=\"羅馬共和國 (19世紀)\">罗马共和国</a>宣布成立。",
+   "text": "罗马共和国宣布成立。",
+   "links": [
+    {
+     "text": "罗马共和国",
+     "lang": "zh",
+     "title": "羅馬共和國 (19世紀)",
+     "missing": false
+    }
+   ],
+   "group": "19世纪"
+  },
+  {
+   "year": "1861年",
+   "year_num": 1861,
+   "html": "美国<a data-lang=\"zh\" data-title=\"南北战争\">南北战争</a>期间，<a data-lang=\"zh\" data-title=\"杰斐逊·戴维斯\">杰斐逊·戴维斯</a>被国会任命为<a data-lang=\"zh\" data-title=\"美利坚联盟国\">美利坚联盟国</a>临时总统。",
+   "text": "美国南北战争期间，杰斐逊·戴维斯被国会任命为美利坚联盟国临时总统。",
+   "links": [
+    {
+     "text": "南北战争",
+     "lang": "zh",
+     "title": "南北战争",
+     "missing": false
+    },
+    {
+     "text": "杰斐逊·戴维斯",
+     "lang": "zh",
+     "title": "杰斐逊·戴维斯",
+     "missing": false
+    },
+    {
+     "text": "美利坚联盟国",
+     "lang": "zh",
+     "title": "美利坚联盟国",
+     "missing": false
+    }
+   ],
+   "group": "19世纪"
+  },
+  {
+   "year": "1870年",
+   "year_num": 1870,
+   "html": "<a data-lang=\"zh\" data-title=\"美國國家氣象局\">美国国家气象局</a>成立。",
+   "text": "美国国家气象局成立。",
+   "links": [
+    {
+     "text": "美国国家气象局",
+     "lang": "zh",
+     "title": "美國國家氣象局",
+     "missing": false
+    }
+   ],
+   "group": "19世纪"
+  },
+  {
+   "year": "1895年",
+   "year_num": 1895,
+   "html": "美国<a data-lang=\"zh\" data-title=\"基督教青年会\">基督教青年会</a>干事<a data-lang=\"zh\" data-title=\"韦廉姆·G·摩根\">韦廉姆·G·摩根</a>在<a data-lang=\"zh\" data-title=\"霍利奧克 (麻薩諸塞州)\">霍利奥克</a>发明团队运动<a data-lang=\"zh\" data-title=\"排球\">排球</a>的前身。",
+   "text": "美国基督教青年会干事韦廉姆·G·摩根在霍利奥克发明团队运动排球的前身。",
+   "links": [
+    {
+     "text": "基督教青年会",
+     "lang": "zh",
+     "title": "基督教青年会",
+     "missing": false
+    },
+    {
+     "text": "韦廉姆·G·摩根",
+     "lang": "zh",
+     "title": "韦廉姆·G·摩根",
+     "missing": false
+    },
+    {
+     "text": "霍利奥克",
+     "lang": "zh",
+     "title": "霍利奧克 (麻薩諸塞州)",
+     "missing": false
+    },
+    {
+     "text": "排球",
+     "lang": "zh",
+     "title": "排球",
+     "missing": false
+    }
+   ],
+   "group": "19世纪"
+  },
+  {
+   "year": "1900年",
+   "year_num": 1900,
+   "html": "<a data-lang=\"zh\" data-title=\"戴维斯杯\">戴维斯杯</a>网球赛诞生。",
+   "text": "戴维斯杯网球赛诞生。",
+   "links": [
+    {
+     "text": "戴维斯杯",
+     "lang": "zh",
+     "title": "戴维斯杯",
+     "missing": false
+    }
+   ],
+   "group": "19世纪"
+  },
+  {
+   "year": "1916年",
+   "year_num": 1916,
+   "html": "由<a data-lang=\"zh\" data-title=\"南洋大學 (上海)\">南洋大学</a>等六所大学的大学生们所组成的足球队下<a data-lang=\"zh\" data-title=\"南洋\">南洋</a>，应<a data-lang=\"zh\" data-title=\"华侨\">华侨</a>之邀赴<a data-lang=\"zh\" data-title=\"菲律宾\">菲律宾</a>展开中国足球历史上第一次的访问比赛。",
+   "text": "由南洋大学等六所大学的大学生们所组成的足球队下南洋，应华侨之邀赴菲律宾展开中国足球历史上第一次的访问比赛。",
+   "links": [
+    {
+     "text": "南洋大学",
+     "lang": "zh",
+     "title": "南洋大學 (上海)",
+     "missing": false
+    },
+    {
+     "text": "南洋",
+     "lang": "zh",
+     "title": "南洋",
+     "missing": false
+    },
+    {
+     "text": "华侨",
+     "lang": "zh",
+     "title": "华侨",
+     "missing": false
+    },
+    {
+     "text": "菲律宾",
+     "lang": "zh",
+     "title": "菲律宾",
+     "missing": false
+    }
+   ],
+   "group": "20世纪"
+  },
+  {
+   "year": "1919年",
+   "year_num": 1919,
+   "html": "歌利亚号<a data-lang=\"zh\" data-title=\"飞机\">飞机</a>完成了历史上第一次飞机商业航行，开创了<a data-lang=\"zh\" data-title=\"伦敦\">伦敦</a>至<a data-lang=\"zh\" data-title=\"巴黎\">巴黎</a>航线。",
+   "text": "歌利亚号飞机完成了历史上第一次飞机商业航行，开创了伦敦至巴黎航线。",
+   "links": [
+    {
+     "text": "飞机",
+     "lang": "zh",
+     "title": "飞机",
+     "missing": false
+    },
+    {
+     "text": "伦敦",
+     "lang": "zh",
+     "title": "伦敦",
+     "missing": false
+    },
+    {
+     "text": "巴黎",
+     "lang": "zh",
+     "title": "巴黎",
+     "missing": false
+    }
+   ],
+   "group": "20世纪"
+  },
+  {
+   "year": "1920年",
+   "year_num": 1920,
+   "html": "<a data-lang=\"zh\" data-title=\"国际联盟\">国际联盟</a>18个会员国代表在法国首都<a data-lang=\"zh\" data-title=\"巴黎\">巴黎</a>签署《<a data-lang=\"zh\" data-title=\"斯瓦尔巴条约\">斯瓦尔巴条约</a>》，承认挪威拥有<a data-lang=\"zh\" data-title=\"斯瓦尔巴\">斯瓦尔巴</a>的主权。",
+   "text": "国际联盟18个会员国代表在法国首都巴黎签署《斯瓦尔巴条约》，承认挪威拥有斯瓦尔巴的主权。",
+   "links": [
+    {
+     "text": "国际联盟",
+     "lang": "zh",
+     "title": "国际联盟",
+     "missing": false
+    },
+    {
+     "text": "巴黎",
+     "lang": "zh",
+     "title": "巴黎",
+     "missing": false
+    },
+    {
+     "text": "斯瓦尔巴条约",
+     "lang": "zh",
+     "title": "斯瓦尔巴条约",
+     "missing": false
+    },
+    {
+     "text": "斯瓦尔巴",
+     "lang": "zh",
+     "title": "斯瓦尔巴",
+     "missing": false
+    }
+   ],
+   "group": "20世纪"
+  },
+  {
+   "year": "1929年",
+   "year_num": 1929,
+   "html": "《<a data-lang=\"zh\" data-title=\"东欧国家非战公约\">东欧国家非战公约</a>》签字。",
+   "text": "《东欧国家非战公约》签字。",
+   "links": [
+    {
+     "text": "东欧国家非战公约",
+     "lang": "zh",
+     "title": "东欧国家非战公约",
+     "missing": true
+    }
+   ],
+   "group": "20世纪"
+  },
+  {
+   "year": "1943年",
+   "year_num": 1943,
+   "html": "<a data-lang=\"zh\" data-title=\"第二次世界大战\">第二次世界大战</a>：<a data-lang=\"zh\" data-title=\"同盟國 (第二次世界大戰)\">同盟国</a>部队宣布占领在<a data-lang=\"zh\" data-title=\"太平洋战争\">太平洋战争</a>期间作为<a data-lang=\"zh\" data-title=\"日军\">日军</a>重要战略基地的<a data-lang=\"zh\" data-title=\"瓜達康納爾島\">瓜达康纳尔岛</a>，<a data-lang=\"zh\" data-title=\"瓜達康納爾島戰役\">瓜达康纳尔岛战役</a>结束。",
+   "text": "第二次世界大战：同盟国部队宣布占领在太平洋战争期间作为日军重要战略基地的瓜达康纳尔岛，瓜达康纳尔岛战役结束。",
+   "links": [
+    {
+     "text": "第二次世界大战",
+     "lang": "zh",
+     "title": "第二次世界大战",
+     "missing": false
+    },
+    {
+     "text": "同盟国",
+     "lang": "zh",
+     "title": "同盟國 (第二次世界大戰)",
+     "missing": false
+    },
+    {
+     "text": "太平洋战争",
+     "lang": "zh",
+     "title": "太平洋战争",
+     "missing": false
+    },
+    {
+     "text": "日军",
+     "lang": "zh",
+     "title": "日军",
+     "missing": false
+    },
+    {
+     "text": "瓜达康纳尔岛",
+     "lang": "zh",
+     "title": "瓜達康納爾島",
+     "missing": false
+    },
+    {
+     "text": "瓜达康纳尔岛战役",
+     "lang": "zh",
+     "title": "瓜達康納爾島戰役",
+     "missing": false
+    }
+   ],
+   "group": "20世纪"
+  },
+  {
+   "year": "1945年",
+   "year_num": 1945,
+   "html": "第二次世界大战：<a data-lang=\"zh\" data-title=\"同盟國 (第二次世界大戰)\">盟军</a>飞机在挪威<a data-lang=\"zh\" data-title=\"弗勒峽灣\">弗勒峡湾</a><a data-lang=\"zh\" data-title=\"黑色星期五 (1945年)\">袭击</a>一艘德国<a data-lang=\"zh\" data-title=\"Z-33号驱逐舰\">Z-33号驱逐舰</a>，但未成功。",
+   "text": "第二次世界大战：盟军飞机在挪威弗勒峡湾袭击一艘德国Z-33号驱逐舰，但未成功。",
+   "links": [
+    {
+     "text": "盟军",
+     "lang": "zh",
+     "title": "同盟國 (第二次世界大戰)",
+     "missing": false
+    },
+    {
+     "text": "弗勒峡湾",
+     "lang": "zh",
+     "title": "弗勒峽灣",
+     "missing": true,
+     "foreign": {
+      "lang": "en",
+      "title": "Førde Fjord"
+     }
+    },
+    {
+     "text": "袭击",
+     "lang": "zh",
+     "title": "黑色星期五 (1945年)",
+     "missing": false
+    },
+    {
+     "text": "Z-33号驱逐舰",
+     "lang": "zh",
+     "title": "Z-33号驱逐舰",
+     "missing": false
+    }
+   ],
+   "group": "20世纪"
+  },
+  {
+   "year": "1947年",
+   "year_num": 1947,
+   "html": "<a data-lang=\"zh\" data-title=\"上海\">上海</a>“<a data-lang=\"zh\" data-title=\"二九惨案\">二九惨案</a>”。",
+   "text": "上海“二九惨案”。",
+   "links": [
+    {
+     "text": "上海",
+     "lang": "zh",
+     "title": "上海",
+     "missing": false
+    },
+    {
+     "text": "二九惨案",
+     "lang": "zh",
+     "title": "二九惨案",
+     "missing": false
+    }
+   ],
+   "group": "20世纪"
+  },
+  {
+   "year": "1950年",
+   "year_num": 1950,
+   "html": "美国<a data-lang=\"zh\" data-title=\"共和党 (美国)\">共和党</a>参议员<a data-lang=\"zh\" data-title=\"约瑟夫·麦卡锡\">约瑟夫·麦卡锡</a>指责<a data-lang=\"zh\" data-title=\"美国国务院\">国务院</a>存在大量<a data-lang=\"zh\" data-title=\"美国共产党\">共产党</a>党员，引发<a data-lang=\"zh\" data-title=\"麦卡锡主义\">政治迫害</a>。",
+   "text": "美国共和党参议员约瑟夫·麦卡锡指责国务院存在大量共产党党员，引发政治迫害。",
+   "links": [
+    {
+     "text": "共和党",
+     "lang": "zh",
+     "title": "共和党 (美国)",
+     "missing": false
+    },
+    {
+     "text": "约瑟夫·麦卡锡",
+     "lang": "zh",
+     "title": "约瑟夫·麦卡锡",
+     "missing": false
+    },
+    {
+     "text": "国务院",
+     "lang": "zh",
+     "title": "美国国务院",
+     "missing": false
+    },
+    {
+     "text": "共产党",
+     "lang": "zh",
+     "title": "美国共产党",
+     "missing": false
+    },
+    {
+     "text": "政治迫害",
+     "lang": "zh",
+     "title": "麦卡锡主义",
+     "missing": false
+    }
+   ],
+   "group": "20世纪"
+  },
+  {
+   "year": "1956年",
+   "year_num": 1956,
+   "html": "<a data-lang=\"zh\" data-title=\"中国文字改革委员会\">中国文字改革委员会</a>公布《<a data-lang=\"zh\" data-title=\"汉语拼音方案草案\">汉语拼音方案草案</a>》。",
+   "text": "中国文字改革委员会公布《汉语拼音方案草案》。",
+   "links": [
+    {
+     "text": "中国文字改革委员会",
+     "lang": "zh",
+     "title": "中国文字改革委员会",
+     "missing": false
+    },
+    {
+     "text": "汉语拼音方案草案",
+     "lang": "zh",
+     "title": "汉语拼音方案草案",
+     "missing": true
+    }
+   ],
+   "group": "20世纪"
+  },
+  {
+   "year": "1962年",
+   "year_num": 1962,
+   "html": "<a data-lang=\"zh\" data-title=\"台灣證券交易所\">台湾证券交易所</a>开业。",
+   "text": "台湾证券交易所开业。",
+   "links": [
+    {
+     "text": "台湾证券交易所",
+     "lang": "zh",
+     "title": "台灣證券交易所",
+     "missing": false
+    }
+   ],
+   "group": "20世纪"
+  },
+  {
+   "year": "1962年",
+   "year_num": 1962,
+   "html": "<a data-lang=\"zh\" data-title=\"加勒比海\">加勒比海</a>岛国<a data-lang=\"zh\" data-title=\"牙买加\">牙买加</a>独立。",
+   "text": "加勒比海岛国牙买加独立。",
+   "links": [
+    {
+     "text": "加勒比海",
+     "lang": "zh",
+     "title": "加勒比海",
+     "missing": false
+    },
+    {
+     "text": "牙买加",
+     "lang": "zh",
+     "title": "牙买加",
+     "missing": false
+    }
+   ],
+   "group": "20世纪"
+  },
+  {
+   "year": "1963年",
+   "year_num": 1963,
+   "html": "<a data-lang=\"zh\" data-title=\"波音727\">波音727</a>首次试飞。",
+   "text": "波音727首次试飞。",
+   "links": [
+    {
+     "text": "波音727",
+     "lang": "zh",
+     "title": "波音727",
+     "missing": false
+    }
+   ],
+   "group": "20世纪"
+  },
+  {
+   "year": "1964年",
+   "year_num": 1964,
+   "html": "<a data-lang=\"zh\" data-title=\"披頭四\">披头士</a>在“<a data-lang=\"zh\" data-title=\"埃德·沙利文秀\">埃德·沙利文秀</a>”上第一次在美国电视上现场演出，这标志着“<a data-lang=\"zh\" data-title=\"英國入侵\">英国入侵</a>”的开始。",
+   "text": "披头士在“埃德·沙利文秀”上第一次在美国电视上现场演出，这标志着“英国入侵”的开始。",
+   "links": [
+    {
+     "text": "披头士",
+     "lang": "zh",
+     "title": "披頭四",
+     "missing": false
+    },
+    {
+     "text": "埃德·沙利文秀",
+     "lang": "zh",
+     "title": "埃德·沙利文秀",
+     "missing": false
+    },
+    {
+     "text": "英国入侵",
+     "lang": "zh",
+     "title": "英國入侵",
+     "missing": false
+    }
+   ],
+   "group": "20世纪"
+  },
+  {
+   "year": "1964年",
+   "year_num": 1964,
+   "html": "<a data-lang=\"zh\" data-title=\"草原英雄小姐妹\">草原英雄小姐妹</a>为保护<a data-lang=\"zh\" data-title=\"人民公社\">人民公社</a>的<a data-lang=\"zh\" data-title=\"绵羊\">绵羊</a>，被严重冻伤，后被树立为中华人民共和国的宣传偶像。",
+   "text": "草原英雄小姐妹为保护人民公社的绵羊，被严重冻伤，后被树立为中华人民共和国的宣传偶像。",
+   "links": [
+    {
+     "text": "草原英雄小姐妹",
+     "lang": "zh",
+     "title": "草原英雄小姐妹",
+     "missing": false
+    },
+    {
+     "text": "人民公社",
+     "lang": "zh",
+     "title": "人民公社",
+     "missing": false
+    },
+    {
+     "text": "绵羊",
+     "lang": "zh",
+     "title": "绵羊",
+     "missing": false
+    }
+   ],
+   "group": "20世纪"
+  },
+  {
+   "year": "1965年",
+   "year_num": 1965,
+   "html": "<a data-lang=\"zh\" data-title=\"中华人民共和国政府\">中华人民共和国政府</a>发表援<a data-lang=\"zh\" data-title=\"越南\">越</a>反<a data-lang=\"zh\" data-title=\"美国\">美</a>的郑重声明。",
+   "text": "中华人民共和国政府发表援越反美的郑重声明。",
+   "links": [
+    {
+     "text": "中华人民共和国政府",
+     "lang": "zh",
+     "title": "中华人民共和国政府",
+     "missing": false
+    },
+    {
+     "text": "越",
+     "lang": "zh",
+     "title": "越南",
+     "missing": false
+    },
+    {
+     "text": "美",
+     "lang": "zh",
+     "title": "美国",
+     "missing": false
+    }
+   ],
+   "group": "20世纪"
+  },
+  {
+   "year": "1969年",
+   "year_num": 1969,
+   "html": "美国<a data-lang=\"zh\" data-title=\"波音公司\">波音公司</a>制造的“<a data-lang=\"zh\" data-title=\"波音747\">波音747</a>”珍宝客机作首次飞行。",
+   "text": "美国波音公司制造的“波音747”珍宝客机作首次飞行。",
+   "links": [
+    {
+     "text": "波音公司",
+     "lang": "zh",
+     "title": "波音公司",
+     "missing": false
+    },
+    {
+     "text": "波音747",
+     "lang": "zh",
+     "title": "波音747",
+     "missing": false
+    }
+   ],
+   "group": "20世纪"
+  },
+  {
+   "year": "1976年",
+   "year_num": 1976,
+   "html": "<a data-lang=\"zh\" data-title=\"澳洲國防軍\">澳洲国防军</a>由<a data-lang=\"zh\" data-title=\"澳洲陸軍\">澳洲陆军</a>、<a data-lang=\"zh\" data-title=\"澳洲皇家海軍\">澳洲皇家海军</a>和<a data-lang=\"zh\" data-title=\"澳洲皇家空軍\">澳洲皇家空军</a>合并而成。",
+   "text": "澳洲国防军由澳洲陆军、澳洲皇家海军和澳洲皇家空军合并而成。",
+   "links": [
+    {
+     "text": "澳洲国防军",
+     "lang": "zh",
+     "title": "澳洲國防軍",
+     "missing": false
+    },
+    {
+     "text": "澳洲陆军",
+     "lang": "zh",
+     "title": "澳洲陸軍",
+     "missing": false
+    },
+    {
+     "text": "澳洲皇家海军",
+     "lang": "zh",
+     "title": "澳洲皇家海軍",
+     "missing": false
+    },
+    {
+     "text": "澳洲皇家空军",
+     "lang": "zh",
+     "title": "澳洲皇家空軍",
+     "missing": false
+    }
+   ],
+   "group": "20世纪"
+  },
+  {
+   "year": "1980年",
+   "year_num": 1980,
+   "html": "台湾第一家<a data-lang=\"zh\" data-title=\"統一超商\">7-Eleven</a>开幕。",
+   "text": "台湾第一家7-Eleven开幕。",
+   "links": [
+    {
+     "text": "7-Eleven",
+     "lang": "zh",
+     "title": "統一超商",
+     "missing": false
+    }
+   ],
+   "group": "20世纪"
+  },
+  {
+   "year": "1980年",
+   "year_num": 1980,
+   "html": "香港最大的<a data-lang=\"zh\" data-title=\"萬宜水庫\">万宜水库</a>启用，开始供应食水。",
+   "text": "香港最大的万宜水库启用，开始供应食水。",
+   "links": [
+    {
+     "text": "万宜水库",
+     "lang": "zh",
+     "title": "萬宜水庫",
+     "missing": false
+    }
+   ],
+   "group": "20世纪"
+  },
+  {
+   "year": "1982年",
+   "year_num": 1982,
+   "html": "<a data-lang=\"zh\" data-title=\"中国共产党中央委员会\">中共中央</a>、<a data-lang=\"zh\" data-title=\"中华人民共和国国务院\">国务院</a>发出“关于进一步做好计划生育工作的指示”，提倡<a data-lang=\"zh\" data-title=\"一孩政策\">一孩政策</a>。",
+   "text": "中共中央、国务院发出“关于进一步做好计划生育工作的指示”，提倡一孩政策。",
+   "links": [
+    {
+     "text": "中共中央",
+     "lang": "zh",
+     "title": "中国共产党中央委员会",
+     "missing": false
+    },
+    {
+     "text": "国务院",
+     "lang": "zh",
+     "title": "中华人民共和国国务院",
+     "missing": false
+    },
+    {
+     "text": "一孩政策",
+     "lang": "zh",
+     "title": "一孩政策",
+     "missing": false
+    }
+   ],
+   "group": "20世纪"
+  },
+  {
+   "year": "1982年",
+   "year_num": 1982,
+   "html": "<a data-lang=\"zh\" data-title=\"日本航空\">日本航空</a>350号班机于<a data-lang=\"zh\" data-title=\"東京灣\">东京湾</a>在往<a data-lang=\"zh\" data-title=\"東京羽田機場\">东京羽田机场</a>途中<a data-lang=\"zh\" data-title=\"日本航空350號班機空難\">坠毁</a>，造成24人死亡、149人受伤。",
+   "text": "日本航空350号班机于东京湾在往东京羽田机场途中坠毁，造成24人死亡、149人受伤。",
+   "links": [
+    {
+     "text": "日本航空",
+     "lang": "zh",
+     "title": "日本航空",
+     "missing": false
+    },
+    {
+     "text": "东京湾",
+     "lang": "zh",
+     "title": "東京灣",
+     "missing": false
+    },
+    {
+     "text": "东京羽田机场",
+     "lang": "zh",
+     "title": "東京羽田機場",
+     "missing": false
+    },
+    {
+     "text": "坠毁",
+     "lang": "zh",
+     "title": "日本航空350號班機空難",
+     "missing": false
+    }
+   ],
+   "group": "20世纪"
+  },
+  {
+   "year": "1991年",
+   "year_num": 1991,
+   "html": "<a data-lang=\"zh\" data-title=\"立陶宛独立公投\">立陶宛独立公投</a>。",
+   "text": "立陶宛独立公投。",
+   "links": [
+    {
+     "text": "立陶宛独立公投",
+     "lang": "zh",
+     "title": "立陶宛独立公投",
+     "missing": false
+    }
+   ],
+   "group": "20世纪"
+  },
+  {
+   "year": "1993年",
+   "year_num": 1993,
+   "html": "荷兰法律允许医生在严格控制的条件下对病人实施<a data-lang=\"zh\" data-title=\"安乐死\">安乐死</a>。",
+   "text": "荷兰法律允许医生在严格控制的条件下对病人实施安乐死。",
+   "links": [
+    {
+     "text": "安乐死",
+     "lang": "zh",
+     "title": "安乐死",
+     "missing": false
+    }
+   ],
+   "group": "20世纪"
+  },
+  {
+   "year": "1996年",
+   "year_num": 1996,
+   "html": "德国<a data-lang=\"zh\" data-title=\"达姆施塔特\">达姆城</a><a data-lang=\"zh\" data-title=\"亥姆霍兹重离子研究中心\">亥姆霍兹重离子研究中心</a>的研究团队首次成功合成出化学元素<a data-lang=\"zh\" data-title=\"鎶\">鿔</a>。",
+   "text": "德国达姆城亥姆霍兹重离子研究中心的研究团队首次成功合成出化学元素鿔。",
+   "links": [
+    {
+     "text": "达姆城",
+     "lang": "zh",
+     "title": "达姆施塔特",
+     "missing": false
+    },
+    {
+     "text": "亥姆霍兹重离子研究中心",
+     "lang": "zh",
+     "title": "亥姆霍兹重离子研究中心",
+     "missing": false
+    },
+    {
+     "text": "鿔",
+     "lang": "zh",
+     "title": "鎶",
+     "missing": false
+    }
+   ],
+   "group": "20世纪"
+  },
+  {
+   "year": "1998年",
+   "year_num": 1998,
+   "html": "首届<a data-lang=\"zh\" data-title=\"鲁迅文学奖\">鲁迅文学奖</a>评选揭晓。",
+   "text": "首届鲁迅文学奖评选揭晓。",
+   "links": [
+    {
+     "text": "鲁迅文学奖",
+     "lang": "zh",
+     "title": "鲁迅文学奖",
+     "missing": false
+    }
+   ],
+   "group": "20世纪"
+  },
+  {
+   "year": "2001年",
+   "year_num": 2001,
+   "html": "<a data-lang=\"zh\" data-title=\"美國海軍\">美国海军</a>的<a data-lang=\"zh\" data-title=\"格林維爾號攻擊型核潛艇\">格林维尔号潜舰</a>和日本实习船<a data-lang=\"zh\" data-title=\"愛媛丸\">爱媛丸</a>发生<a data-lang=\"zh\" data-title=\"愛媛丸事件\">撞击事故</a>，造成9人死亡。",
+   "text": "美国海军的格林维尔号潜舰和日本实习船爱媛丸发生撞击事故，造成9人死亡。",
+   "links": [
+    {
+     "text": "美国海军",
+     "lang": "zh",
+     "title": "美國海軍",
+     "missing": false
+    },
+    {
+     "text": "格林维尔号潜舰",
+     "lang": "zh",
+     "title": "格林維爾號攻擊型核潛艇",
+     "missing": false
+    },
+    {
+     "text": "爱媛丸",
+     "lang": "zh",
+     "title": "愛媛丸",
+     "missing": false
+    },
+    {
+     "text": "撞击事故",
+     "lang": "zh",
+     "title": "愛媛丸事件",
+     "missing": false
+    }
+   ],
+   "group": "21世纪"
+  },
+  {
+   "year": "2009年",
+   "year_num": 2009,
+   "html": "中国北京<a data-lang=\"zh\" data-title=\"中央電視台電視文化中心\">中央电视台电视文化中心</a>发生<a data-lang=\"zh\" data-title=\"中央电视台电视文化中心火灾\">火灾</a>。",
+   "text": "中国北京中央电视台电视文化中心发生火灾。",
+   "links": [
+    {
+     "text": "中央电视台电视文化中心",
+     "lang": "zh",
+     "title": "中央電視台電視文化中心",
+     "missing": false
+    },
+    {
+     "text": "火灾",
+     "lang": "zh",
+     "title": "中央电视台电视文化中心火灾",
+     "missing": false
+    }
+   ],
+   "group": "21世纪"
+  },
+  {
+   "year": "2016年",
+   "year_num": 2016,
+   "html": "香港<a data-lang=\"zh\" data-title=\"旺角\">旺角</a>发生<a data-lang=\"zh\" data-title=\"2016年旺角騷亂\">警民冲突事件</a>，造成130人受伤、90人被逮补。",
+   "text": "香港旺角发生警民冲突事件，造成130人受伤、90人被逮补。",
+   "links": [
+    {
+     "text": "旺角",
+     "lang": "zh",
+     "title": "旺角",
+     "missing": false
+    },
+    {
+     "text": "警民冲突事件",
+     "lang": "zh",
+     "title": "2016年旺角騷亂",
+     "missing": false
+    }
+   ],
+   "group": "21世纪"
+  },
+  {
+   "year": "2016年",
+   "year_num": 2016,
+   "html": "两辆<a data-lang=\"zh\" data-title=\"Meridian (通勤列車)\">Meridian</a>通勤列车在德国东南部的<a data-lang=\"zh\" data-title=\"巴特艾布灵\">巴特艾布灵</a><a data-lang=\"zh\" data-title=\"巴特艾布靈列車事故\">迎面相撞</a>，造成12人死亡，85人受伤。",
+   "text": "两辆Meridian通勤列车在德国东南部的巴特艾布灵迎面相撞，造成12人死亡，85人受伤。",
+   "links": [
+    {
+     "text": "Meridian",
+     "lang": "zh",
+     "title": "Meridian (通勤列車)",
+     "missing": true,
+     "foreign": {
+      "lang": "en",
+      "title": "Meridian (commuter rail)"
+     }
+    },
+    {
+     "text": "巴特艾布灵",
+     "lang": "zh",
+     "title": "巴特艾布灵",
+     "missing": false
+    },
+    {
+     "text": "迎面相撞",
+     "lang": "zh",
+     "title": "巴特艾布靈列車事故",
+     "missing": false
+    }
+   ],
+   "group": "21世纪"
+  },
+  {
+   "year": "2018年",
+   "year_num": 2018,
+   "html": "韩国<a data-lang=\"zh\" data-title=\"平昌冬奧\">平昌冬奥</a>开幕，朝鲜高级别人士包括最高人民会议委员长<a data-lang=\"zh\" data-title=\"金永南\">金永南</a>和领袖<a data-lang=\"zh\" data-title=\"金正恩\">金正恩</a>的妹妹<a data-lang=\"zh\" data-title=\"金與正\">金与正</a>皆有出席，并与韩国总统<a data-lang=\"zh\" data-title=\"文在寅\">文在寅</a>会面，金与正是首位踏足韩国的金氏家族成员。",
+   "text": "韩国平昌冬奥开幕，朝鲜高级别人士包括最高人民会议委员长金永南和领袖金正恩的妹妹金与正皆有出席，并与韩国总统文在寅会面，金与正是首位踏足韩国的金氏家族成员。",
+   "links": [
+    {
+     "text": "平昌冬奥",
+     "lang": "zh",
+     "title": "平昌冬奧",
+     "missing": false
+    },
+    {
+     "text": "金永南",
+     "lang": "zh",
+     "title": "金永南",
+     "missing": false
+    },
+    {
+     "text": "金正恩",
+     "lang": "zh",
+     "title": "金正恩",
+     "missing": false
+    },
+    {
+     "text": "金与正",
+     "lang": "zh",
+     "title": "金與正",
+     "missing": false
+    },
+    {
+     "text": "文在寅",
+     "lang": "zh",
+     "title": "文在寅",
+     "missing": false
+    }
+   ],
+   "group": "21世纪"
+  },
+  {
+   "year": "2020年",
+   "year_num": 2020,
+   "html": "《<a data-lang=\"zh\" data-title=\"寄生上流\">寄生上流</a>》在<a data-lang=\"zh\" data-title=\"第92届奥斯卡金像奖\">第92届奥斯卡金像奖</a>上成为首部获得<a data-lang=\"zh\" data-title=\"奥斯卡最佳影片\">最佳影片奖</a>的<a data-lang=\"zh\" data-title=\"韩国电影\">韩国电影</a>及非英语电影。",
+   "text": "《寄生上流》在第92届奥斯卡金像奖上成为首部获得最佳影片奖的韩国电影及非英语电影。",
+   "links": [
+    {
+     "text": "寄生上流",
+     "lang": "zh",
+     "title": "寄生上流",
+     "missing": false
+    },
+    {
+     "text": "第92届奥斯卡金像奖",
+     "lang": "zh",
+     "title": "第92届奥斯卡金像奖",
+     "missing": false
+    },
+    {
+     "text": "最佳影片奖",
+     "lang": "zh",
+     "title": "奥斯卡最佳影片",
+     "missing": false
+    },
+    {
+     "text": "韩国电影",
+     "lang": "zh",
+     "title": "韩国电影",
+     "missing": false
+    }
+   ],
+   "group": "21世纪"
+  },
+  {
+   "year": "2020年",
+   "year_num": 2020,
+   "html": "日本<a data-lang=\"zh\" data-title=\"花式滑冰\">花样滑冰</a>选手<a data-lang=\"zh\" data-title=\"羽生結弦\">羽生结弦</a>赢得<a data-lang=\"zh\" data-title=\"2020年四大洲花式滑冰錦標賽\">四大洲锦标赛</a>冠军，成为唯一完成<a data-lang=\"zh\" data-title=\"超級大滿貫 (花式滑冰)\">超级大满贯</a>的男子选手。",
+   "text": "日本花样滑冰选手羽生结弦赢得四大洲锦标赛冠军，成为唯一完成超级大满贯的男子选手。",
+   "links": [
+    {
+     "text": "花样滑冰",
+     "lang": "zh",
+     "title": "花式滑冰",
+     "missing": false
+    },
+    {
+     "text": "羽生结弦",
+     "lang": "zh",
+     "title": "羽生結弦",
+     "missing": false
+    },
+    {
+     "text": "四大洲锦标赛",
+     "lang": "zh",
+     "title": "2020年四大洲花式滑冰錦標賽",
+     "missing": false
+    },
+    {
+     "text": "超级大满贯",
+     "lang": "zh",
+     "title": "超級大滿貫 (花式滑冰)",
+     "missing": true,
+     "foreign": {
+      "lang": "en",
+      "title": "Grand Slam (figure skating)"
+     }
+    }
+   ],
+   "group": "21世纪"
+  },
+  {
+   "year": "2025年",
+   "year_num": 2025,
+   "html": "美国总统<a data-lang=\"zh\" data-title=\"川普\">川普</a>单方面称墨西哥湾为<a data-lang=\"zh\" data-title=\"美國灣\">美国湾</a>，并设立美国湾纪念日。",
+   "text": "美国总统川普单方面称墨西哥湾为美国湾，并设立美国湾纪念日。",
+   "links": [
+    {
+     "text": "川普",
+     "lang": "zh",
+     "title": "川普",
+     "missing": false
+    },
+    {
+     "text": "美国湾",
+     "lang": "zh",
+     "title": "美國灣",
+     "missing": false
+    }
+   ],
+   "group": "21世纪"
+  },
+  {
+   "year": "2026年",
+   "year_num": 2026,
+   "html": "香港<a data-lang=\"zh\" data-title=\"壹傳媒\">壹传媒</a>创办人<a data-lang=\"zh\" data-title=\"黎智英\">黎智英</a>违反《<a data-lang=\"zh\" data-title=\"香港維護國家安全法\">香港维护国家安全法</a>》多条罪名罪成，<a data-lang=\"zh\" data-title=\"黎智英國安法案件\">遭判处20年</a>监禁。",
+   "text": "香港壹传媒创办人黎智英违反《香港维护国家安全法》多条罪名罪成，遭判处20年监禁。",
+   "links": [
+    {
+     "text": "壹传媒",
+     "lang": "zh",
+     "title": "壹傳媒",
+     "missing": false
+    },
+    {
+     "text": "黎智英",
+     "lang": "zh",
+     "title": "黎智英",
+     "missing": false
+    },
+    {
+     "text": "香港维护国家安全法",
+     "lang": "zh",
+     "title": "香港維護國家安全法",
+     "missing": false
+    },
+    {
+     "text": "遭判处20年",
+     "lang": "zh",
+     "title": "黎智英國安法案件",
+     "missing": false
+    }
+   ],
+   "group": "21世纪"
+  }
+ ],
+ "births": [
+  {
+   "year": "1070年",
+   "year_num": 1070,
+   "html": "<a data-lang=\"zh\" data-title=\"雨果·德·帕英\">雨果·德·帕英</a>，<a data-lang=\"zh\" data-title=\"法國\">法国</a><a data-lang=\"zh\" data-title=\"貴族\">贵族</a>，<a data-lang=\"zh\" data-title=\"聖殿騎士團\">圣殿骑士团</a>创始人及首任大团长（<a data-lang=\"zh\" data-title=\"1136年\">1136年</a>逝世）",
+   "text": "雨果·德·帕英，法国贵族，圣殿骑士团创始人及首任大团长（1136年逝世）",
+   "links": [
+    {
+     "text": "雨果·德·帕英",
+     "lang": "zh",
+     "title": "雨果·德·帕英",
+     "missing": false
+    },
+    {
+     "text": "法国",
+     "lang": "zh",
+     "title": "法國",
+     "missing": false
+    },
+    {
+     "text": "贵族",
+     "lang": "zh",
+     "title": "貴族",
+     "missing": false
+    },
+    {
+     "text": "圣殿骑士团",
+     "lang": "zh",
+     "title": "聖殿騎士團",
+     "missing": false
+    },
+    {
+     "text": "1136年",
+     "lang": "zh",
+     "title": "1136年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1666年",
+   "year_num": 1666,
+   "html": "<a data-lang=\"zh\" data-title=\"喬治·道格拉斯-漢密爾頓，第一代奧克尼伯爵\">乔治·道格拉斯-汉密尔顿，第一代奥克尼伯爵</a>，<a data-lang=\"zh\" data-title=\"英國\">英国</a>军事家（<a data-lang=\"zh\" data-title=\"1737年\">1737年</a>逝世）",
+   "text": "乔治·道格拉斯-汉密尔顿，第一代奥克尼伯爵，英国军事家（1737年逝世）",
+   "links": [
+    {
+     "text": "乔治·道格拉斯-汉密尔顿，第一代奥克尼伯爵",
+     "lang": "zh",
+     "title": "喬治·道格拉斯-漢密爾頓，第一代奧克尼伯爵",
+     "missing": false
+    },
+    {
+     "text": "英国",
+     "lang": "zh",
+     "title": "英國",
+     "missing": false
+    },
+    {
+     "text": "1737年",
+     "lang": "zh",
+     "title": "1737年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1737年",
+   "year_num": 1737,
+   "html": "<a data-lang=\"zh\" data-title=\"湯瑪斯·潘恩\">汤玛斯·潘恩</a>，<a data-lang=\"zh\" data-title=\"英國\">英</a>裔<a data-lang=\"zh\" data-title=\"美國\">美国</a><a data-lang=\"zh\" data-title=\"思想家\">思想家</a>、<a data-lang=\"zh\" data-title=\"作家\">作家</a>、政治活动家、理论家、革命家、激进<a data-lang=\"zh\" data-title=\"民主主義\">民主主义</a>者（<a data-lang=\"zh\" data-title=\"1809年\">1809年</a>逝世）",
+   "text": "汤玛斯·潘恩，英裔美国思想家、作家、政治活动家、理论家、革命家、激进民主主义者（1809年逝世）",
+   "links": [
+    {
+     "text": "汤玛斯·潘恩",
+     "lang": "zh",
+     "title": "湯瑪斯·潘恩",
+     "missing": false
+    },
+    {
+     "text": "英",
+     "lang": "zh",
+     "title": "英國",
+     "missing": false
+    },
+    {
+     "text": "美国",
+     "lang": "zh",
+     "title": "美國",
+     "missing": false
+    },
+    {
+     "text": "思想家",
+     "lang": "zh",
+     "title": "思想家",
+     "missing": false
+    },
+    {
+     "text": "作家",
+     "lang": "zh",
+     "title": "作家",
+     "missing": false
+    },
+    {
+     "text": "民主主义",
+     "lang": "zh",
+     "title": "民主主義",
+     "missing": false
+    },
+    {
+     "text": "1809年",
+     "lang": "zh",
+     "title": "1809年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1763年",
+   "year_num": 1763,
+   "html": "<a data-lang=\"zh\" data-title=\"路德維希一世 (巴登)\">路德维希一世</a>，巴登大公（<a data-lang=\"zh\" data-title=\"1830年\">1830年</a>逝世）",
+   "text": "路德维希一世，巴登大公（1830年逝世）",
+   "links": [
+    {
+     "text": "路德维希一世",
+     "lang": "zh",
+     "title": "路德維希一世 (巴登)",
+     "missing": false
+    },
+    {
+     "text": "1830年",
+     "lang": "zh",
+     "title": "1830年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1773年",
+   "year_num": 1773,
+   "html": "<a data-lang=\"zh\" data-title=\"威廉·亨利·哈里森\">威廉·亨利·哈里森</a>，<a data-lang=\"zh\" data-title=\"美國\">美国</a><a data-lang=\"zh\" data-title=\"政治人物\">政治人物</a>，第9任<a data-lang=\"zh\" data-title=\"美國總統\">美国总统</a>（<a data-lang=\"zh\" data-title=\"1841年\">1841年</a>逝世）",
+   "text": "威廉·亨利·哈里森，美国政治人物，第9任美国总统（1841年逝世）",
+   "links": [
+    {
+     "text": "威廉·亨利·哈里森",
+     "lang": "zh",
+     "title": "威廉·亨利·哈里森",
+     "missing": false
+    },
+    {
+     "text": "美国",
+     "lang": "zh",
+     "title": "美國",
+     "missing": false
+    },
+    {
+     "text": "政治人物",
+     "lang": "zh",
+     "title": "政治人物",
+     "missing": false
+    },
+    {
+     "text": "美国总统",
+     "lang": "zh",
+     "title": "美國總統",
+     "missing": false
+    },
+    {
+     "text": "1841年",
+     "lang": "zh",
+     "title": "1841年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1814年",
+   "year_num": 1814,
+   "html": "<a data-lang=\"zh\" data-title=\"塞缪尔·蒂尔顿\">塞缪尔·蒂尔顿</a>，<a data-lang=\"zh\" data-title=\"美國\">美国</a><a data-lang=\"zh\" data-title=\"政治人物\">政治人物</a>，前任<a data-lang=\"zh\" data-title=\"紐約州州長\">纽约州州长</a>（<a data-lang=\"zh\" data-title=\"1886年\">1886年</a>逝世）",
+   "text": "塞缪尔·蒂尔顿，美国政治人物，前任纽约州州长（1886年逝世）",
+   "links": [
+    {
+     "text": "塞缪尔·蒂尔顿",
+     "lang": "zh",
+     "title": "塞缪尔·蒂尔顿",
+     "missing": false
+    },
+    {
+     "text": "美国",
+     "lang": "zh",
+     "title": "美國",
+     "missing": false
+    },
+    {
+     "text": "政治人物",
+     "lang": "zh",
+     "title": "政治人物",
+     "missing": false
+    },
+    {
+     "text": "纽约州州长",
+     "lang": "zh",
+     "title": "紐約州州長",
+     "missing": false
+    },
+    {
+     "text": "1886年",
+     "lang": "zh",
+     "title": "1886年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1829年",
+   "year_num": 1829,
+   "html": "<a data-lang=\"zh\" data-title=\"假名垣鲁文\">假名垣鲁文</a>，<a data-lang=\"zh\" data-title=\"日本\">日本</a><a data-lang=\"zh\" data-title=\"小說家\">小说家</a>（<a data-lang=\"zh\" data-title=\"1894年\">1894年</a>逝世）",
+   "text": "假名垣鲁文，日本小说家（1894年逝世）",
+   "links": [
+    {
+     "text": "假名垣鲁文",
+     "lang": "zh",
+     "title": "假名垣鲁文",
+     "missing": false
+    },
+    {
+     "text": "日本",
+     "lang": "zh",
+     "title": "日本",
+     "missing": false
+    },
+    {
+     "text": "小说家",
+     "lang": "zh",
+     "title": "小說家",
+     "missing": false
+    },
+    {
+     "text": "1894年",
+     "lang": "zh",
+     "title": "1894年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1830年",
+   "year_num": 1830,
+   "html": "<a data-lang=\"zh\" data-title=\"阿卜杜勒－阿齊茲一世\">阿卜杜勒－阿齐兹一世</a>，<a data-lang=\"zh\" data-title=\"奥斯曼帝国\">奥斯曼帝国</a>苏丹（<a data-lang=\"zh\" data-title=\"1876年\">1876年</a>逝世）",
+   "text": "阿卜杜勒－阿齐兹一世，奥斯曼帝国苏丹（1876年逝世）",
+   "links": [
+    {
+     "text": "阿卜杜勒－阿齐兹一世",
+     "lang": "zh",
+     "title": "阿卜杜勒－阿齊茲一世",
+     "missing": false
+    },
+    {
+     "text": "奥斯曼帝国",
+     "lang": "zh",
+     "title": "奥斯曼帝国",
+     "missing": false
+    },
+    {
+     "text": "1876年",
+     "lang": "zh",
+     "title": "1876年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1846年",
+   "year_num": 1846,
+   "html": "<a data-lang=\"zh\" data-title=\"威廉·梅巴赫\">威廉·梅巴赫</a>，<a data-lang=\"zh\" data-title=\"德國\">德国</a>汽车工程师（<a data-lang=\"zh\" data-title=\"1929年\">1929年</a>逝世）",
+   "text": "威廉·梅巴赫，德国汽车工程师（1929年逝世）",
+   "links": [
+    {
+     "text": "威廉·梅巴赫",
+     "lang": "zh",
+     "title": "威廉·梅巴赫",
+     "missing": false
+    },
+    {
+     "text": "德国",
+     "lang": "zh",
+     "title": "德國",
+     "missing": false
+    },
+    {
+     "text": "1929年",
+     "lang": "zh",
+     "title": "1929年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1859年",
+   "year_num": 1859,
+   "html": "<a data-lang=\"zh\" data-title=\"秋山好古\">秋山好古</a>，<a data-lang=\"zh\" data-title=\"日本\">日本</a><a data-lang=\"zh\" data-title=\"旧日本帝国陆军\">旧日本帝国陆军</a>骑兵大将（<a data-lang=\"zh\" data-title=\"1930年\">1930年</a>逝世）",
+   "text": "秋山好古，日本旧日本帝国陆军骑兵大将（1930年逝世）",
+   "links": [
+    {
+     "text": "秋山好古",
+     "lang": "zh",
+     "title": "秋山好古",
+     "missing": false
+    },
+    {
+     "text": "日本",
+     "lang": "zh",
+     "title": "日本",
+     "missing": false
+    },
+    {
+     "text": "旧日本帝国陆军",
+     "lang": "zh",
+     "title": "旧日本帝国陆军",
+     "missing": false
+    },
+    {
+     "text": "1930年",
+     "lang": "zh",
+     "title": "1930年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1867年",
+   "year_num": 1867,
+   "html": "<a data-lang=\"zh\" data-title=\"夏目漱石\">夏目漱石</a>，<a data-lang=\"zh\" data-title=\"日本\">日本</a><a data-lang=\"zh\" data-title=\"作家\">作家</a>（<a data-lang=\"zh\" data-title=\"1916年\">1916年</a>逝世）",
+   "text": "夏目漱石，日本作家（1916年逝世）",
+   "links": [
+    {
+     "text": "夏目漱石",
+     "lang": "zh",
+     "title": "夏目漱石",
+     "missing": false
+    },
+    {
+     "text": "日本",
+     "lang": "zh",
+     "title": "日本",
+     "missing": false
+    },
+    {
+     "text": "作家",
+     "lang": "zh",
+     "title": "作家",
+     "missing": false
+    },
+    {
+     "text": "1916年",
+     "lang": "zh",
+     "title": "1916年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1869年",
+   "year_num": 1869,
+   "html": "<a data-lang=\"zh\" data-title=\"路德維希·馮·羅伊特\">路德维希·冯·罗伊特</a>，<a data-lang=\"zh\" data-title=\"德國\">德国</a><a data-lang=\"zh\" data-title=\"德意志帝國海軍\">海军</a><a data-lang=\"zh\" data-title=\"上將\">上将</a>（<a data-lang=\"zh\" data-title=\"1943年\">1943年</a>逝世）",
+   "text": "路德维希·冯·罗伊特，德国海军上将（1943年逝世）",
+   "links": [
+    {
+     "text": "路德维希·冯·罗伊特",
+     "lang": "zh",
+     "title": "路德維希·馮·羅伊特",
+     "missing": false
+    },
+    {
+     "text": "德国",
+     "lang": "zh",
+     "title": "德國",
+     "missing": false
+    },
+    {
+     "text": "海军",
+     "lang": "zh",
+     "title": "德意志帝國海軍",
+     "missing": false
+    },
+    {
+     "text": "上将",
+     "lang": "zh",
+     "title": "上將",
+     "missing": false
+    },
+    {
+     "text": "1943年",
+     "lang": "zh",
+     "title": "1943年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1871年",
+   "year_num": 1871,
+   "html": "<a data-lang=\"zh\" data-title=\"霍華德·泰勒·立克次\">霍华德·泰勒·立克次</a>，<a data-lang=\"zh\" data-title=\"美國\">美国</a><a data-lang=\"zh\" data-title=\"病理学家\">病理学家</a>（<a data-lang=\"zh\" data-title=\"1910年\">1910年</a>逝世）",
+   "text": "霍华德·泰勒·立克次，美国病理学家（1910年逝世）",
+   "links": [
+    {
+     "text": "霍华德·泰勒·立克次",
+     "lang": "zh",
+     "title": "霍華德·泰勒·立克次",
+     "missing": false
+    },
+    {
+     "text": "美国",
+     "lang": "zh",
+     "title": "美國",
+     "missing": false
+    },
+    {
+     "text": "病理学家",
+     "lang": "zh",
+     "title": "病理学家",
+     "missing": false
+    },
+    {
+     "text": "1910年",
+     "lang": "zh",
+     "title": "1910年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1880年",
+   "year_num": 1880,
+   "html": "<a data-lang=\"zh\" data-title=\"費耶爾·利波特\">费耶尔·利波特</a>，<a data-lang=\"zh\" data-title=\"匈牙利\">匈牙利</a><a data-lang=\"zh\" data-title=\"數學家\">数学家</a>（<a data-lang=\"zh\" data-title=\"1959年\">1959年</a>逝世）",
+   "text": "费耶尔·利波特，匈牙利数学家（1959年逝世）",
+   "links": [
+    {
+     "text": "费耶尔·利波特",
+     "lang": "zh",
+     "title": "費耶爾·利波特",
+     "missing": false
+    },
+    {
+     "text": "匈牙利",
+     "lang": "zh",
+     "title": "匈牙利",
+     "missing": false
+    },
+    {
+     "text": "数学家",
+     "lang": "zh",
+     "title": "數學家",
+     "missing": false
+    },
+    {
+     "text": "1959年",
+     "lang": "zh",
+     "title": "1959年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1881年",
+   "year_num": 1881,
+   "html": "<a data-lang=\"zh\" data-title=\"羅富國\">罗富国</a>，第20任<a data-lang=\"zh\" data-title=\"香港總督\">香港总督</a>（<a data-lang=\"zh\" data-title=\"1948年\">1948年</a>逝世）",
+   "text": "罗富国，第20任香港总督（1948年逝世）",
+   "links": [
+    {
+     "text": "罗富国",
+     "lang": "zh",
+     "title": "羅富國",
+     "missing": false
+    },
+    {
+     "text": "香港总督",
+     "lang": "zh",
+     "title": "香港總督",
+     "missing": false
+    },
+    {
+     "text": "1948年",
+     "lang": "zh",
+     "title": "1948年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1882年",
+   "year_num": 1882,
+   "html": "<a data-lang=\"zh\" data-title=\"阿卜杜拉一世\">阿卜杜拉一世</a>，<a data-lang=\"zh\" data-title=\"约旦\">约旦</a>开国国王（<a data-lang=\"zh\" data-title=\"1951年\">1951年</a>逝世）",
+   "text": "阿卜杜拉一世，约旦开国国王（1951年逝世）",
+   "links": [
+    {
+     "text": "阿卜杜拉一世",
+     "lang": "zh",
+     "title": "阿卜杜拉一世",
+     "missing": false
+    },
+    {
+     "text": "约旦",
+     "lang": "zh",
+     "title": "约旦",
+     "missing": false
+    },
+    {
+     "text": "1951年",
+     "lang": "zh",
+     "title": "1951年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1885年",
+   "year_num": 1885,
+   "html": "<a data-lang=\"zh\" data-title=\"阿尔班·贝尔格\">阿尔班·贝尔格</a>，<a data-lang=\"zh\" data-title=\"奧地利\">奥地利</a><a data-lang=\"zh\" data-title=\"作曲家\">作曲家</a>（<a data-lang=\"zh\" data-title=\"1935年\">1935年</a>逝世）",
+   "text": "阿尔班·贝尔格，奥地利作曲家（1935年逝世）",
+   "links": [
+    {
+     "text": "阿尔班·贝尔格",
+     "lang": "zh",
+     "title": "阿尔班·贝尔格",
+     "missing": false
+    },
+    {
+     "text": "奥地利",
+     "lang": "zh",
+     "title": "奧地利",
+     "missing": false
+    },
+    {
+     "text": "作曲家",
+     "lang": "zh",
+     "title": "作曲家",
+     "missing": false
+    },
+    {
+     "text": "1935年",
+     "lang": "zh",
+     "title": "1935年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1887年",
+   "year_num": 1887,
+   "html": "<a data-lang=\"zh\" data-title=\"夏伯阳\">夏伯阳</a>，<a data-lang=\"zh\" data-title=\"苏联红军\">苏联红军</a>指挥官（<a data-lang=\"zh\" data-title=\"1919年\">1919年</a>逝世）",
+   "text": "夏伯阳，苏联红军指挥官（1919年逝世）",
+   "links": [
+    {
+     "text": "夏伯阳",
+     "lang": "zh",
+     "title": "夏伯阳",
+     "missing": false
+    },
+    {
+     "text": "苏联红军",
+     "lang": "zh",
+     "title": "苏联红军",
+     "missing": false
+    },
+    {
+     "text": "1919年",
+     "lang": "zh",
+     "title": "1919年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1897年",
+   "year_num": 1897,
+   "html": "<a data-lang=\"zh\" data-title=\"查尔斯·金斯福德·史密斯\">查尔斯·金斯福德·史密斯</a>，<a data-lang=\"zh\" data-title=\"澳大利亞\">澳大利亚</a><a data-lang=\"zh\" data-title=\"飛行員\">飞行员</a>，第一位<a data-lang=\"zh\" data-title=\"跨太平洋飛行\">跨太平洋飞行</a>者（<a data-lang=\"zh\" data-title=\"1935年\">1935年</a>逝世）",
+   "text": "查尔斯·金斯福德·史密斯，澳大利亚飞行员，第一位跨太平洋飞行者（1935年逝世）",
+   "links": [
+    {
+     "text": "查尔斯·金斯福德·史密斯",
+     "lang": "zh",
+     "title": "查尔斯·金斯福德·史密斯",
+     "missing": false
+    },
+    {
+     "text": "澳大利亚",
+     "lang": "zh",
+     "title": "澳大利亞",
+     "missing": false
+    },
+    {
+     "text": "飞行员",
+     "lang": "zh",
+     "title": "飛行員",
+     "missing": false
+    },
+    {
+     "text": "跨太平洋飞行",
+     "lang": "zh",
+     "title": "跨太平洋飛行",
+     "missing": false
+    },
+    {
+     "text": "1935年",
+     "lang": "zh",
+     "title": "1935年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1899年",
+   "year_num": 1899,
+   "html": "<a data-lang=\"zh\" data-title=\"方東美\">方东美</a>，<a data-lang=\"zh\" data-title=\"中國\">中国</a><a data-lang=\"zh\" data-title=\"哲學家\">哲学家</a>（<a data-lang=\"zh\" data-title=\"1977年\">1977年</a>逝世）",
+   "text": "方东美，中国哲学家（1977年逝世）",
+   "links": [
+    {
+     "text": "方东美",
+     "lang": "zh",
+     "title": "方東美",
+     "missing": false
+    },
+    {
+     "text": "中国",
+     "lang": "zh",
+     "title": "中國",
+     "missing": false
+    },
+    {
+     "text": "哲学家",
+     "lang": "zh",
+     "title": "哲學家",
+     "missing": false
+    },
+    {
+     "text": "1977年",
+     "lang": "zh",
+     "title": "1977年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1902年",
+   "year_num": 1902,
+   "html": "<a data-lang=\"zh\" data-title=\"萊昂·姆巴\">莱昂·姆巴</a>，<a data-lang=\"zh\" data-title=\"加彭\">加蓬</a><a data-lang=\"zh\" data-title=\"政治人物\">政治人物</a>，首任<a data-lang=\"zh\" data-title=\"加彭總統\">加蓬总统</a>（<a data-lang=\"zh\" data-title=\"1967年\">1967年</a>逝世）",
+   "text": "莱昂·姆巴，加蓬政治人物，首任加蓬总统（1967年逝世）",
+   "links": [
+    {
+     "text": "莱昂·姆巴",
+     "lang": "zh",
+     "title": "萊昂·姆巴",
+     "missing": false
+    },
+    {
+     "text": "加蓬",
+     "lang": "zh",
+     "title": "加彭",
+     "missing": false
+    },
+    {
+     "text": "政治人物",
+     "lang": "zh",
+     "title": "政治人物",
+     "missing": false
+    },
+    {
+     "text": "加蓬总统",
+     "lang": "zh",
+     "title": "加彭總統",
+     "missing": false
+    },
+    {
+     "text": "1967年",
+     "lang": "zh",
+     "title": "1967年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1907年",
+   "year_num": 1907,
+   "html": "<a data-lang=\"zh\" data-title=\"哈罗德·斯科特·麦克唐纳·考克斯特\">哈罗德·斯科特·麦克唐纳·考克斯特</a>，<a data-lang=\"zh\" data-title=\"英國\">英国</a><a data-lang=\"zh\" data-title=\"數學家\">数学家</a>（<a data-lang=\"zh\" data-title=\"2003年\">2003年</a>逝世）",
+   "text": "哈罗德·斯科特·麦克唐纳·考克斯特，英国数学家（2003年逝世）",
+   "links": [
+    {
+     "text": "哈罗德·斯科特·麦克唐纳·考克斯特",
+     "lang": "zh",
+     "title": "哈罗德·斯科特·麦克唐纳·考克斯特",
+     "missing": false
+    },
+    {
+     "text": "英国",
+     "lang": "zh",
+     "title": "英國",
+     "missing": false
+    },
+    {
+     "text": "数学家",
+     "lang": "zh",
+     "title": "數學家",
+     "missing": false
+    },
+    {
+     "text": "2003年",
+     "lang": "zh",
+     "title": "2003年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1912年",
+   "year_num": 1912,
+   "html": "<a data-lang=\"zh\" data-title=\"雙葉山定次\">双叶山定次</a>，<a data-lang=\"zh\" data-title=\"日本\">日本</a><a data-lang=\"zh\" data-title=\"相撲力士\">相扑力士</a>，第35代<a data-lang=\"zh\" data-title=\"橫綱\">横纲</a>（<a data-lang=\"zh\" data-title=\"1968年\">1968年</a>逝世）",
+   "text": "双叶山定次，日本相扑力士，第35代横纲（1968年逝世）",
+   "links": [
+    {
+     "text": "双叶山定次",
+     "lang": "zh",
+     "title": "雙葉山定次",
+     "missing": false
+    },
+    {
+     "text": "日本",
+     "lang": "zh",
+     "title": "日本",
+     "missing": false
+    },
+    {
+     "text": "相扑力士",
+     "lang": "zh",
+     "title": "相撲力士",
+     "missing": false
+    },
+    {
+     "text": "横纲",
+     "lang": "zh",
+     "title": "橫綱",
+     "missing": false
+    },
+    {
+     "text": "1968年",
+     "lang": "zh",
+     "title": "1968年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1920年",
+   "year_num": 1920,
+   "html": "<a data-lang=\"zh\" data-title=\"格里高利·列奇卡洛夫\">格里高利·列奇卡洛夫</a>，<a data-lang=\"zh\" data-title=\"蘇聯\">苏联</a>战斗机飞行员（<a data-lang=\"zh\" data-title=\"1990年\">1990年</a>逝世）",
+   "text": "格里高利·列奇卡洛夫，苏联战斗机飞行员（1990年逝世）",
+   "links": [
+    {
+     "text": "格里高利·列奇卡洛夫",
+     "lang": "zh",
+     "title": "格里高利·列奇卡洛夫",
+     "missing": false
+    },
+    {
+     "text": "苏联",
+     "lang": "zh",
+     "title": "蘇聯",
+     "missing": false
+    },
+    {
+     "text": "1990年",
+     "lang": "zh",
+     "title": "1990年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1927年",
+   "year_num": 1927,
+   "html": "<a data-lang=\"zh\" data-title=\"永田雅宜\">永田雅宜</a>，<a data-lang=\"zh\" data-title=\"日本\">日本</a><a data-lang=\"zh\" data-title=\"數學家\">数学家</a>（<a data-lang=\"zh\" data-title=\"2008年\">2008年</a>逝世）",
+   "text": "永田雅宜，日本数学家（2008年逝世）",
+   "links": [
+    {
+     "text": "永田雅宜",
+     "lang": "zh",
+     "title": "永田雅宜",
+     "missing": false
+    },
+    {
+     "text": "日本",
+     "lang": "zh",
+     "title": "日本",
+     "missing": false
+    },
+    {
+     "text": "数学家",
+     "lang": "zh",
+     "title": "數學家",
+     "missing": false
+    },
+    {
+     "text": "2008年",
+     "lang": "zh",
+     "title": "2008年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1931年",
+   "year_num": 1931,
+   "html": "<a data-lang=\"zh\" data-title=\"托马斯·伯恩哈德\">托马斯·伯恩哈德</a>，<a data-lang=\"zh\" data-title=\"奧地利\">奥地利</a><a data-lang=\"zh\" data-title=\"小說家\">小说家</a>、<a data-lang=\"zh\" data-title=\"劇作家\">剧作家</a>、<a data-lang=\"zh\" data-title=\"詩人\">诗人</a>（<a data-lang=\"zh\" data-title=\"1989年\">1989年</a>逝世）",
+   "text": "托马斯·伯恩哈德，奥地利小说家、剧作家、诗人（1989年逝世）",
+   "links": [
+    {
+     "text": "托马斯·伯恩哈德",
+     "lang": "zh",
+     "title": "托马斯·伯恩哈德",
+     "missing": false
+    },
+    {
+     "text": "奥地利",
+     "lang": "zh",
+     "title": "奧地利",
+     "missing": false
+    },
+    {
+     "text": "小说家",
+     "lang": "zh",
+     "title": "小說家",
+     "missing": false
+    },
+    {
+     "text": "剧作家",
+     "lang": "zh",
+     "title": "劇作家",
+     "missing": false
+    },
+    {
+     "text": "诗人",
+     "lang": "zh",
+     "title": "詩人",
+     "missing": false
+    },
+    {
+     "text": "1989年",
+     "lang": "zh",
+     "title": "1989年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1932年",
+   "year_num": 1932,
+   "html": "<a data-lang=\"zh\" data-title=\"葛哈·李希特\">葛哈·李希特</a>，<a data-lang=\"zh\" data-title=\"德國\">德国</a><a data-lang=\"zh\" data-title=\"視覺藝術\">视觉艺术家</a>",
+   "text": "葛哈·李希特，德国视觉艺术家",
+   "links": [
+    {
+     "text": "葛哈·李希特",
+     "lang": "zh",
+     "title": "葛哈·李希特",
+     "missing": false
+    },
+    {
+     "text": "德国",
+     "lang": "zh",
+     "title": "德國",
+     "missing": false
+    },
+    {
+     "text": "视觉艺术家",
+     "lang": "zh",
+     "title": "視覺藝術",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1933年",
+   "year_num": 1933,
+   "html": "<a data-lang=\"zh\" data-title=\"鄭棣池\">郑棣池</a>，香港前任骑师、练马师",
+   "text": "郑棣池，香港前任骑师、练马师",
+   "links": [
+    {
+     "text": "郑棣池",
+     "lang": "zh",
+     "title": "鄭棣池",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1941年",
+   "year_num": 1941,
+   "html": "<a data-lang=\"zh\" data-title=\"克米特·戈斯內爾\">克米特·戈斯内尔</a>，<a data-lang=\"zh\" data-title=\"美國\">美国</a><a data-lang=\"zh\" data-title=\"連環殺手\">连环杀手</a>（<a data-lang=\"zh\" data-title=\"2026年\">2026年</a>逝世）",
+   "text": "克米特·戈斯内尔，美国连环杀手（2026年逝世）",
+   "links": [
+    {
+     "text": "克米特·戈斯内尔",
+     "lang": "zh",
+     "title": "克米特·戈斯內爾",
+     "missing": false
+    },
+    {
+     "text": "美国",
+     "lang": "zh",
+     "title": "美國",
+     "missing": false
+    },
+    {
+     "text": "连环杀手",
+     "lang": "zh",
+     "title": "連環殺手",
+     "missing": false
+    },
+    {
+     "text": "2026年",
+     "lang": "zh",
+     "title": "2026年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1942年",
+   "year_num": 1942,
+   "html": "<a data-lang=\"zh\" data-title=\"卡洛爾·金\">卡洛尔·金</a>，<a data-lang=\"zh\" data-title=\"美國\">美国</a><a data-lang=\"zh\" data-title=\"創作歌手\">创作歌手</a>",
+   "text": "卡洛尔·金，美国创作歌手",
+   "links": [
+    {
+     "text": "卡洛尔·金",
+     "lang": "zh",
+     "title": "卡洛爾·金",
+     "missing": false
+    },
+    {
+     "text": "美国",
+     "lang": "zh",
+     "title": "美國",
+     "missing": false
+    },
+    {
+     "text": "创作歌手",
+     "lang": "zh",
+     "title": "創作歌手",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1943年",
+   "year_num": 1943,
+   "html": "<a data-lang=\"zh\" data-title=\"永尼·尼尔松\">永尼·尼尔松</a>，<a data-lang=\"zh\" data-title=\"瑞典\">瑞典</a>男子<a data-lang=\"zh\" data-title=\"競速滑冰\">竞速滑冰</a>运动员（<a data-lang=\"zh\" data-title=\"2022年\">2022年</a>逝世）",
+   "text": "永尼·尼尔松，瑞典男子竞速滑冰运动员（2022年逝世）",
+   "links": [
+    {
+     "text": "永尼·尼尔松",
+     "lang": "zh",
+     "title": "永尼·尼尔松",
+     "missing": false
+    },
+    {
+     "text": "瑞典",
+     "lang": "zh",
+     "title": "瑞典",
+     "missing": false
+    },
+    {
+     "text": "竞速滑冰",
+     "lang": "zh",
+     "title": "競速滑冰",
+     "missing": false
+    },
+    {
+     "text": "2022年",
+     "lang": "zh",
+     "title": "2022年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1943年",
+   "year_num": 1943,
+   "html": "<a data-lang=\"zh\" data-title=\"乔·派西\">乔·派西</a>，<a data-lang=\"zh\" data-title=\"美國\">美国</a><a data-lang=\"zh\" data-title=\"男演員\">男演员</a>、<a data-lang=\"zh\" data-title=\"音樂家\">音乐家</a>",
+   "text": "乔·派西，美国男演员、音乐家",
+   "links": [
+    {
+     "text": "乔·派西",
+     "lang": "zh",
+     "title": "乔·派西",
+     "missing": false
+    },
+    {
+     "text": "美国",
+     "lang": "zh",
+     "title": "美國",
+     "missing": false
+    },
+    {
+     "text": "男演员",
+     "lang": "zh",
+     "title": "男演員",
+     "missing": false
+    },
+    {
+     "text": "音乐家",
+     "lang": "zh",
+     "title": "音樂家",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1943年",
+   "year_num": 1943,
+   "html": "<a data-lang=\"zh\" data-title=\"约瑟夫·斯蒂格利茨\">约瑟夫·斯蒂格利茨</a>，<a data-lang=\"zh\" data-title=\"美国\">美国</a><a data-lang=\"zh\" data-title=\"经济学家\">经济学家</a>，2001年<a data-lang=\"zh\" data-title=\"诺贝尔经济学奖\">诺贝尔经济学奖</a>得主",
+   "text": "约瑟夫·斯蒂格利茨，美国经济学家，2001年诺贝尔经济学奖得主",
+   "links": [
+    {
+     "text": "约瑟夫·斯蒂格利茨",
+     "lang": "zh",
+     "title": "约瑟夫·斯蒂格利茨",
+     "missing": false
+    },
+    {
+     "text": "美国",
+     "lang": "zh",
+     "title": "美国",
+     "missing": false
+    },
+    {
+     "text": "经济学家",
+     "lang": "zh",
+     "title": "经济学家",
+     "missing": false
+    },
+    {
+     "text": "诺贝尔经济学奖",
+     "lang": "zh",
+     "title": "诺贝尔经济学奖",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1945年",
+   "year_num": 1945,
+   "html": "<a data-lang=\"zh\" data-title=\"大隅良典\">大隅良典</a>，<a data-lang=\"zh\" data-title=\"日本\">日本</a><a data-lang=\"zh\" data-title=\"生物学家\">生物学家</a>，2016年<a data-lang=\"zh\" data-title=\"諾貝爾醫學獎\">诺贝尔医学奖</a>得主",
+   "text": "大隅良典，日本生物学家，2016年诺贝尔医学奖得主",
+   "links": [
+    {
+     "text": "大隅良典",
+     "lang": "zh",
+     "title": "大隅良典",
+     "missing": false
+    },
+    {
+     "text": "日本",
+     "lang": "zh",
+     "title": "日本",
+     "missing": false
+    },
+    {
+     "text": "生物学家",
+     "lang": "zh",
+     "title": "生物学家",
+     "missing": false
+    },
+    {
+     "text": "诺贝尔医学奖",
+     "lang": "zh",
+     "title": "諾貝爾醫學獎",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1945年",
+   "year_num": 1945,
+   "html": "<a data-lang=\"zh\" data-title=\"米亞·法羅\">米亚·法罗</a>，<a data-lang=\"zh\" data-title=\"美國\">美国</a><a data-lang=\"zh\" data-title=\"女演員\">女演员</a>",
+   "text": "米亚·法罗，美国女演员",
+   "links": [
+    {
+     "text": "米亚·法罗",
+     "lang": "zh",
+     "title": "米亞·法羅",
+     "missing": false
+    },
+    {
+     "text": "美国",
+     "lang": "zh",
+     "title": "美國",
+     "missing": false
+    },
+    {
+     "text": "女演员",
+     "lang": "zh",
+     "title": "女演員",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1948年",
+   "year_num": 1948,
+   "html": "<a data-lang=\"zh\" data-title=\"張炳強\">张炳强</a>，香港配音员",
+   "text": "张炳强，香港配音员",
+   "links": [
+    {
+     "text": "张炳强",
+     "lang": "zh",
+     "title": "張炳強",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1948年",
+   "year_num": 1948,
+   "html": "<a data-lang=\"zh\" data-title=\"謝月美\">谢月美</a>，香港配音员及演员（<a data-lang=\"zh\" data-title=\"2022年\">2022年</a>逝世）",
+   "text": "谢月美，香港配音员及演员（2022年逝世）",
+   "links": [
+    {
+     "text": "谢月美",
+     "lang": "zh",
+     "title": "謝月美",
+     "missing": false
+    },
+    {
+     "text": "2022年",
+     "lang": "zh",
+     "title": "2022年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1951年",
+   "year_num": 1951,
+   "html": "<a data-lang=\"zh\" data-title=\"安达充\">安达充</a>，日本漫画家",
+   "text": "安达充，日本漫画家",
+   "links": [
+    {
+     "text": "安达充",
+     "lang": "zh",
+     "title": "安达充",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1953年",
+   "year_num": 1953,
+   "html": "<a data-lang=\"zh\" data-title=\"希朗·漢德\">希朗·汉德</a>，<a data-lang=\"zh\" data-title=\"英國\">英国</a><a data-lang=\"zh\" data-title=\"男演員\">男演员</a>",
+   "text": "希朗·汉德，英国男演员",
+   "links": [
+    {
+     "text": "希朗·汉德",
+     "lang": "zh",
+     "title": "希朗·漢德",
+     "missing": false
+    },
+    {
+     "text": "英国",
+     "lang": "zh",
+     "title": "英國",
+     "missing": false
+    },
+    {
+     "text": "男演员",
+     "lang": "zh",
+     "title": "男演員",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1954年",
+   "year_num": 1954,
+   "html": "<a data-lang=\"zh\" data-title=\"崔世昌\">崔世昌</a>，<a data-lang=\"zh\" data-title=\"澳門\">澳门</a>政界人物",
+   "text": "崔世昌，澳门政界人物",
+   "links": [
+    {
+     "text": "崔世昌",
+     "lang": "zh",
+     "title": "崔世昌",
+     "missing": false
+    },
+    {
+     "text": "澳门",
+     "lang": "zh",
+     "title": "澳門",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1959年",
+   "year_num": 1959,
+   "html": "<a data-lang=\"zh\" data-title=\"阿里·邦戈·翁丁巴\">阿里·邦戈·翁丁巴</a>，<a data-lang=\"zh\" data-title=\"加彭\">加蓬</a><a data-lang=\"zh\" data-title=\"政治人物\">政治人物</a>，第3任<a data-lang=\"zh\" data-title=\"加彭總統\">加蓬总统</a>",
+   "text": "阿里·邦戈·翁丁巴，加蓬政治人物，第3任加蓬总统",
+   "links": [
+    {
+     "text": "阿里·邦戈·翁丁巴",
+     "lang": "zh",
+     "title": "阿里·邦戈·翁丁巴",
+     "missing": false
+    },
+    {
+     "text": "加蓬",
+     "lang": "zh",
+     "title": "加彭",
+     "missing": false
+    },
+    {
+     "text": "政治人物",
+     "lang": "zh",
+     "title": "政治人物",
+     "missing": false
+    },
+    {
+     "text": "加蓬总统",
+     "lang": "zh",
+     "title": "加彭總統",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1959年",
+   "year_num": 1959,
+   "html": "<a data-lang=\"zh\" data-title=\"菲利佩·紐西\">菲利佩·纽西</a>，<a data-lang=\"zh\" data-title=\"莫三比克\">莫桑比克</a><a data-lang=\"zh\" data-title=\"政治人物\">政治人物</a>，现任<a data-lang=\"zh\" data-title=\"莫桑比克总统\">莫桑比克总统</a>",
+   "text": "菲利佩·纽西，莫桑比克政治人物，现任莫桑比克总统",
+   "links": [
+    {
+     "text": "菲利佩·纽西",
+     "lang": "zh",
+     "title": "菲利佩·紐西",
+     "missing": false
+    },
+    {
+     "text": "莫桑比克",
+     "lang": "zh",
+     "title": "莫三比克",
+     "missing": false
+    },
+    {
+     "text": "政治人物",
+     "lang": "zh",
+     "title": "政治人物",
+     "missing": false
+    },
+    {
+     "text": "莫桑比克总统",
+     "lang": "zh",
+     "title": "莫桑比克总统",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1960年",
+   "year_num": 1960,
+   "html": "<a data-lang=\"zh\" data-title=\"石川優吾\">石川优吾</a>，日本漫画家",
+   "text": "石川优吾，日本漫画家",
+   "links": [
+    {
+     "text": "石川优吾",
+     "lang": "zh",
+     "title": "石川優吾",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1960年",
+   "year_num": 1960,
+   "html": "<a data-lang=\"zh\" data-title=\"大卫·西蒙 (作家)\">大卫·西蒙</a>，<a data-lang=\"zh\" data-title=\"美國\">美国</a><a data-lang=\"zh\" data-title=\"作家\">作家</a>、<a data-lang=\"zh\" data-title=\"記者\">记者</a>、<a data-lang=\"zh\" data-title=\"編劇\">编剧</a>、<a data-lang=\"zh\" data-title=\"制片人\">制片人</a>",
+   "text": "大卫·西蒙，美国作家、记者、编剧、制片人",
+   "links": [
+    {
+     "text": "大卫·西蒙",
+     "lang": "zh",
+     "title": "大卫·西蒙 (作家)",
+     "missing": false
+    },
+    {
+     "text": "美国",
+     "lang": "zh",
+     "title": "美國",
+     "missing": false
+    },
+    {
+     "text": "作家",
+     "lang": "zh",
+     "title": "作家",
+     "missing": false
+    },
+    {
+     "text": "记者",
+     "lang": "zh",
+     "title": "記者",
+     "missing": false
+    },
+    {
+     "text": "编剧",
+     "lang": "zh",
+     "title": "編劇",
+     "missing": false
+    },
+    {
+     "text": "制片人",
+     "lang": "zh",
+     "title": "制片人",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1963年",
+   "year_num": 1963,
+   "html": "<a data-lang=\"zh\" data-title=\"巫啟賢\">巫启贤</a>，<a data-lang=\"zh\" data-title=\"馬來西亞\">马来西亚</a>歌手",
+   "text": "巫启贤，马来西亚歌手",
+   "links": [
+    {
+     "text": "巫启贤",
+     "lang": "zh",
+     "title": "巫啟賢",
+     "missing": false
+    },
+    {
+     "text": "马来西亚",
+     "lang": "zh",
+     "title": "馬來西亞",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1963年",
+   "year_num": 1963,
+   "html": "<a data-lang=\"zh\" data-title=\"布莱恩·葛林\">布莱恩·葛林</a>，<a data-lang=\"zh\" data-title=\"美國\">美国</a><a data-lang=\"zh\" data-title=\"理論物理學\">理论物理学家</a>",
+   "text": "布莱恩·葛林，美国理论物理学家",
+   "links": [
+    {
+     "text": "布莱恩·葛林",
+     "lang": "zh",
+     "title": "布莱恩·葛林",
+     "missing": false
+    },
+    {
+     "text": "美国",
+     "lang": "zh",
+     "title": "美國",
+     "missing": false
+    },
+    {
+     "text": "理论物理学家",
+     "lang": "zh",
+     "title": "理論物理學",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1965年",
+   "year_num": 1965,
+   "html": "<a data-lang=\"zh\" data-title=\"蔡璧名\">蔡璧名</a>，<a data-lang=\"zh\" data-title=\"臺灣\">台湾</a><a data-lang=\"zh\" data-title=\"中国思想史\">中国思想史</a>学者（<a data-lang=\"zh\" data-title=\"2025年\">2025年</a>逝世）",
+   "text": "蔡璧名，台湾中国思想史学者（2025年逝世）",
+   "links": [
+    {
+     "text": "蔡璧名",
+     "lang": "zh",
+     "title": "蔡璧名",
+     "missing": false
+    },
+    {
+     "text": "台湾",
+     "lang": "zh",
+     "title": "臺灣",
+     "missing": false
+    },
+    {
+     "text": "中国思想史",
+     "lang": "zh",
+     "title": "中国思想史",
+     "missing": false
+    },
+    {
+     "text": "2025年",
+     "lang": "zh",
+     "title": "2025年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1965年",
+   "year_num": 1965,
+   "html": "<a data-lang=\"zh\" data-title=\"奧馬爾·亞基\">奥马尔·亚基</a>，<a data-lang=\"zh\" data-title=\"約旦\">约旦</a>裔<a data-lang=\"zh\" data-title=\"美國\">美国</a><a data-lang=\"zh\" data-title=\"化學家\">化学家</a>，2025年<a data-lang=\"zh\" data-title=\"諾貝爾化學獎\">诺贝尔化学奖</a>得主",
+   "text": "奥马尔·亚基，约旦裔美国化学家，2025年诺贝尔化学奖得主",
+   "links": [
+    {
+     "text": "奥马尔·亚基",
+     "lang": "zh",
+     "title": "奧馬爾·亞基",
+     "missing": false
+    },
+    {
+     "text": "约旦",
+     "lang": "zh",
+     "title": "約旦",
+     "missing": false
+    },
+    {
+     "text": "美国",
+     "lang": "zh",
+     "title": "美國",
+     "missing": false
+    },
+    {
+     "text": "化学家",
+     "lang": "zh",
+     "title": "化學家",
+     "missing": false
+    },
+    {
+     "text": "诺贝尔化学奖",
+     "lang": "zh",
+     "title": "諾貝爾化學獎",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1969年",
+   "year_num": 1969,
+   "html": "<a data-lang=\"zh\" data-title=\"戎祥\">戎祥</a>，<a data-lang=\"zh\" data-title=\"台灣\">台湾</a>男演员（<a data-lang=\"zh\" data-title=\"2013年\">2013年</a>逝世）",
+   "text": "戎祥，台湾男演员（2013年逝世）",
+   "links": [
+    {
+     "text": "戎祥",
+     "lang": "zh",
+     "title": "戎祥",
+     "missing": false
+    },
+    {
+     "text": "台湾",
+     "lang": "zh",
+     "title": "台灣",
+     "missing": false
+    },
+    {
+     "text": "2013年",
+     "lang": "zh",
+     "title": "2013年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1973年",
+   "year_num": 1973,
+   "html": "<a data-lang=\"zh\" data-title=\"新海誠\">新海诚</a>，日本动画导演",
+   "text": "新海诚，日本动画导演",
+   "links": [
+    {
+     "text": "新海诚",
+     "lang": "zh",
+     "title": "新海誠",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1973年",
+   "year_num": 1973,
+   "html": "<a data-lang=\"zh\" data-title=\"科林·伊格斯菲德\">科林·伊格斯菲德</a>，<a data-lang=\"zh\" data-title=\"美國\">美国</a>演员",
+   "text": "科林·伊格斯菲德，美国演员",
+   "links": [
+    {
+     "text": "科林·伊格斯菲德",
+     "lang": "zh",
+     "title": "科林·伊格斯菲德",
+     "missing": false
+    },
+    {
+     "text": "美国",
+     "lang": "zh",
+     "title": "美國",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1974年",
+   "year_num": 1974,
+   "html": "<a data-lang=\"zh\" data-title=\"琥珀·瓦萊塔\">琥珀·瓦莱塔</a>，<a data-lang=\"zh\" data-title=\"美國\">美国</a>模特儿",
+   "text": "琥珀·瓦莱塔，美国模特儿",
+   "links": [
+    {
+     "text": "琥珀·瓦莱塔",
+     "lang": "zh",
+     "title": "琥珀·瓦萊塔",
+     "missing": false
+    },
+    {
+     "text": "美国",
+     "lang": "zh",
+     "title": "美國",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1974年",
+   "year_num": 1974,
+   "html": "<a data-lang=\"zh\" data-title=\"木下大輔\">木下大辅</a>，<a data-lang=\"zh\" data-title=\"日本\">日本</a><a data-lang=\"zh\" data-title=\"天文學家\">天文学家</a>",
+   "text": "木下大辅，日本天文学家",
+   "links": [
+    {
+     "text": "木下大辅",
+     "lang": "zh",
+     "title": "木下大輔",
+     "missing": false
+    },
+    {
+     "text": "日本",
+     "lang": "zh",
+     "title": "日本",
+     "missing": false
+    },
+    {
+     "text": "天文学家",
+     "lang": "zh",
+     "title": "天文學家",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1975年",
+   "year_num": 1975,
+   "html": "<a data-lang=\"zh\" data-title=\"弗拉迪米爾·葛雷諾\">弗拉迪米尔·葛雷诺</a>，<a data-lang=\"zh\" data-title=\"多明尼加\">多米尼加</a>职业<a data-lang=\"zh\" data-title=\"棒球\">棒球</a>运动员",
+   "text": "弗拉迪米尔·葛雷诺，多米尼加职业棒球运动员",
+   "links": [
+    {
+     "text": "弗拉迪米尔·葛雷诺",
+     "lang": "zh",
+     "title": "弗拉迪米爾·葛雷諾",
+     "missing": false
+    },
+    {
+     "text": "多米尼加",
+     "lang": "zh",
+     "title": "多明尼加",
+     "missing": false
+    },
+    {
+     "text": "棒球",
+     "lang": "zh",
+     "title": "棒球",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1976年",
+   "year_num": 1976,
+   "html": "<a data-lang=\"zh\" data-title=\"韋君龍\">韦君龙</a>，前<a data-lang=\"zh\" data-title=\"香港\">香港</a>足球运动员",
+   "text": "韦君龙，前香港足球运动员",
+   "links": [
+    {
+     "text": "韦君龙",
+     "lang": "zh",
+     "title": "韋君龍",
+     "missing": false
+    },
+    {
+     "text": "香港",
+     "lang": "zh",
+     "title": "香港",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1976年",
+   "year_num": 1976,
+   "html": "<a data-lang=\"zh\" data-title=\"查理·戴\">查理·戴</a>，<a data-lang=\"zh\" data-title=\"美國\">美国</a>男演员",
+   "text": "查理·戴，美国男演员",
+   "links": [
+    {
+     "text": "查理·戴",
+     "lang": "zh",
+     "title": "查理·戴",
+     "missing": false
+    },
+    {
+     "text": "美国",
+     "lang": "zh",
+     "title": "美國",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1978年",
+   "year_num": 1978,
+   "html": "<a data-lang=\"zh\" data-title=\"費德·阿瓦雷茲\">费德·阿瓦雷兹</a>，<a data-lang=\"zh\" data-title=\"烏拉圭\">乌拉圭</a><a data-lang=\"zh\" data-title=\"導演\">导演</a>、<a data-lang=\"zh\" data-title=\"編劇\">编剧</a>、<a data-lang=\"zh\" data-title=\"制片人\">制片人</a>、<a data-lang=\"zh\" data-title=\"剪輯師\">剪辑师</a>",
+   "text": "费德·阿瓦雷兹，乌拉圭导演、编剧、制片人、剪辑师",
+   "links": [
+    {
+     "text": "费德·阿瓦雷兹",
+     "lang": "zh",
+     "title": "費德·阿瓦雷茲",
+     "missing": false
+    },
+    {
+     "text": "乌拉圭",
+     "lang": "zh",
+     "title": "烏拉圭",
+     "missing": false
+    },
+    {
+     "text": "导演",
+     "lang": "zh",
+     "title": "導演",
+     "missing": false
+    },
+    {
+     "text": "编剧",
+     "lang": "zh",
+     "title": "編劇",
+     "missing": false
+    },
+    {
+     "text": "制片人",
+     "lang": "zh",
+     "title": "制片人",
+     "missing": false
+    },
+    {
+     "text": "剪辑师",
+     "lang": "zh",
+     "title": "剪輯師",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1978年",
+   "year_num": 1978,
+   "html": "<a data-lang=\"zh\" data-title=\"勞瑞爾·哈伯德\">劳瑞尔·哈伯德</a>，<a data-lang=\"zh\" data-title=\"紐西蘭\">新西兰</a><a data-lang=\"zh\" data-title=\"跨性別女性\">跨性别女性</a><a data-lang=\"zh\" data-title=\"舉重\">举重</a>运动员",
+   "text": "劳瑞尔·哈伯德，新西兰跨性别女性举重运动员",
+   "links": [
+    {
+     "text": "劳瑞尔·哈伯德",
+     "lang": "zh",
+     "title": "勞瑞爾·哈伯德",
+     "missing": false
+    },
+    {
+     "text": "新西兰",
+     "lang": "zh",
+     "title": "紐西蘭",
+     "missing": false
+    },
+    {
+     "text": "跨性别女性",
+     "lang": "zh",
+     "title": "跨性別女性",
+     "missing": false
+    },
+    {
+     "text": "举重",
+     "lang": "zh",
+     "title": "舉重",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1979年",
+   "year_num": 1979,
+   "html": "<a data-lang=\"zh\" data-title=\"章子怡\">章子怡</a>，中国电影演员",
+   "text": "章子怡，中国电影演员",
+   "links": [
+    {
+     "text": "章子怡",
+     "lang": "zh",
+     "title": "章子怡",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1979年",
+   "year_num": 1979,
+   "html": "<a data-lang=\"zh\" data-title=\"降谷建志\">降谷建志</a>，日本男歌手",
+   "text": "降谷建志，日本男歌手",
+   "links": [
+    {
+     "text": "降谷建志",
+     "lang": "zh",
+     "title": "降谷建志",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1980年",
+   "year_num": 1980,
+   "html": "<a data-lang=\"zh\" data-title=\"吳怡霈\">吴怡霈</a>，台湾艺人",
+   "text": "吴怡霈，台湾艺人",
+   "links": [
+    {
+     "text": "吴怡霈",
+     "lang": "zh",
+     "title": "吳怡霈",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1980年",
+   "year_num": 1980,
+   "html": "<a data-lang=\"zh\" data-title=\"金东圣\">金东圣</a>，<a data-lang=\"zh\" data-title=\"韓國\">韩国</a>男子<a data-lang=\"zh\" data-title=\"短道速滑\">短道速滑</a>运动员",
+   "text": "金东圣，韩国男子短道速滑运动员",
+   "links": [
+    {
+     "text": "金东圣",
+     "lang": "zh",
+     "title": "金东圣",
+     "missing": false
+    },
+    {
+     "text": "韩国",
+     "lang": "zh",
+     "title": "韓國",
+     "missing": false
+    },
+    {
+     "text": "短道速滑",
+     "lang": "zh",
+     "title": "短道速滑",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1980年",
+   "year_num": 1980,
+   "html": "<a data-lang=\"zh\" data-title=\"瑪格麗塔·蕾薇瓦\">玛格丽塔·蕾薇瓦</a>，<a data-lang=\"zh\" data-title=\"俄裔美国人\">俄裔美国</a><a data-lang=\"zh\" data-title=\"女演員\">女演员</a>",
+   "text": "玛格丽塔·蕾薇瓦，俄裔美国女演员",
+   "links": [
+    {
+     "text": "玛格丽塔·蕾薇瓦",
+     "lang": "zh",
+     "title": "瑪格麗塔·蕾薇瓦",
+     "missing": false
+    },
+    {
+     "text": "俄裔美国",
+     "lang": "zh",
+     "title": "俄裔美国人",
+     "missing": false
+    },
+    {
+     "text": "女演员",
+     "lang": "zh",
+     "title": "女演員",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1981年",
+   "year_num": 1981,
+   "html": "<a data-lang=\"zh\" data-title=\"汤姆·希德勒斯顿\">汤姆·希德勒斯顿</a>，<a data-lang=\"zh\" data-title=\"英國\">英国</a><a data-lang=\"zh\" data-title=\"男演員\">男演员</a>",
+   "text": "汤姆·希德勒斯顿，英国男演员",
+   "links": [
+    {
+     "text": "汤姆·希德勒斯顿",
+     "lang": "zh",
+     "title": "汤姆·希德勒斯顿",
+     "missing": false
+    },
+    {
+     "text": "英国",
+     "lang": "zh",
+     "title": "英國",
+     "missing": false
+    },
+    {
+     "text": "男演员",
+     "lang": "zh",
+     "title": "男演員",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1981年",
+   "year_num": 1981,
+   "html": "<a data-lang=\"zh\" data-title=\"約翰·沃克·林德\">约翰·沃克·林德</a>，<a data-lang=\"zh\" data-title=\"美國\">美国</a>塔利班",
+   "text": "约翰·沃克·林德，美国塔利班",
+   "links": [
+    {
+     "text": "约翰·沃克·林德",
+     "lang": "zh",
+     "title": "約翰·沃克·林德",
+     "missing": false
+    },
+    {
+     "text": "美国",
+     "lang": "zh",
+     "title": "美國",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1981年",
+   "year_num": 1981,
+   "html": "<a data-lang=\"zh\" data-title=\"The Rev\">The Rev</a>，<a data-lang=\"zh\" data-title=\"美國\">美国</a>音乐家（<a data-lang=\"zh\" data-title=\"2009年\">2009年</a>逝世）",
+   "text": "The Rev，美国音乐家（2009年逝世）",
+   "links": [
+    {
+     "text": "The Rev",
+     "lang": "zh",
+     "title": "The Rev",
+     "missing": false
+    },
+    {
+     "text": "美国",
+     "lang": "zh",
+     "title": "美國",
+     "missing": false
+    },
+    {
+     "text": "2009年",
+     "lang": "zh",
+     "title": "2009年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1982年",
+   "year_num": 1982,
+   "html": "<a data-lang=\"zh\" data-title=\"杜威 (足球运动员)\">杜威</a>，<a data-lang=\"zh\" data-title=\"中國\">中国</a>职业<a data-lang=\"zh\" data-title=\"足球\">足球</a>运动员",
+   "text": "杜威，中国职业足球运动员",
+   "links": [
+    {
+     "text": "杜威",
+     "lang": "zh",
+     "title": "杜威 (足球运动员)",
+     "missing": false
+    },
+    {
+     "text": "中国",
+     "lang": "zh",
+     "title": "中國",
+     "missing": false
+    },
+    {
+     "text": "足球",
+     "lang": "zh",
+     "title": "足球",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1982年",
+   "year_num": 1982,
+   "html": "<a data-lang=\"zh\" data-title=\"鈴木亞美\">铃木亚美</a>，日本女歌手",
+   "text": "铃木亚美，日本女歌手",
+   "links": [
+    {
+     "text": "铃木亚美",
+     "lang": "zh",
+     "title": "鈴木亞美",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1984年",
+   "year_num": 1984,
+   "html": "<a data-lang=\"zh\" data-title=\"韓庚\">韩庚</a>，<a data-lang=\"zh\" data-title=\"中國\">中国</a>歌手、演员，<a data-lang=\"zh\" data-title=\"韓國\">韩国</a>男子偶像团体<a data-lang=\"zh\" data-title=\"Super Junior\">Super Junior</a>前成员",
+   "text": "韩庚，中国歌手、演员，韩国男子偶像团体Super Junior前成员",
+   "links": [
+    {
+     "text": "韩庚",
+     "lang": "zh",
+     "title": "韓庚",
+     "missing": false
+    },
+    {
+     "text": "中国",
+     "lang": "zh",
+     "title": "中國",
+     "missing": false
+    },
+    {
+     "text": "韩国",
+     "lang": "zh",
+     "title": "韓國",
+     "missing": false
+    },
+    {
+     "text": "Super Junior",
+     "lang": "zh",
+     "title": "Super Junior",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1985年",
+   "year_num": 1985,
+   "html": "<a data-lang=\"zh\" data-title=\"崔振赫\">崔振赫</a>，<a data-lang=\"zh\" data-title=\"韓國\">韩国</a>男演员",
+   "text": "崔振赫，韩国男演员",
+   "links": [
+    {
+     "text": "崔振赫",
+     "lang": "zh",
+     "title": "崔振赫",
+     "missing": false
+    },
+    {
+     "text": "韩国",
+     "lang": "zh",
+     "title": "韓國",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1986年",
+   "year_num": 1986,
+   "html": "<a data-lang=\"zh\" data-title=\"莉雅·賓特·侯賽因公主\">莉雅·宾特·侯赛因</a>，<a data-lang=\"zh\" data-title=\"約旦\">约旦</a>公主",
+   "text": "莉雅·宾特·侯赛因，约旦公主",
+   "links": [
+    {
+     "text": "莉雅·宾特·侯赛因",
+     "lang": "zh",
+     "title": "莉雅·賓特·侯賽因公主",
+     "missing": false
+    },
+    {
+     "text": "约旦",
+     "lang": "zh",
+     "title": "約旦",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1987年",
+   "year_num": 1987,
+   "html": "<a data-lang=\"zh\" data-title=\"麥可·B·喬丹\">麦可·B·乔丹</a>，<a data-lang=\"zh\" data-title=\"美國\">美国</a><a data-lang=\"zh\" data-title=\"男演員\">男演员</a>",
+   "text": "麦可·B·乔丹，美国男演员",
+   "links": [
+    {
+     "text": "麦可·B·乔丹",
+     "lang": "zh",
+     "title": "麥可·B·喬丹",
+     "missing": false
+    },
+    {
+     "text": "美国",
+     "lang": "zh",
+     "title": "美國",
+     "missing": false
+    },
+    {
+     "text": "男演员",
+     "lang": "zh",
+     "title": "男演員",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1987年",
+   "year_num": 1987,
+   "html": "<a data-lang=\"zh\" data-title=\"蕭秉治\">萧秉治</a>，<a data-lang=\"zh\" data-title=\"台灣\">台湾</a>男歌手",
+   "text": "萧秉治，台湾男歌手",
+   "links": [
+    {
+     "text": "萧秉治",
+     "lang": "zh",
+     "title": "蕭秉治",
+     "missing": false
+    },
+    {
+     "text": "台湾",
+     "lang": "zh",
+     "title": "台灣",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1988年",
+   "year_num": 1988,
+   "html": "<a data-lang=\"zh\" data-title=\"安苡愛\">安苡爱</a>，<a data-lang=\"zh\" data-title=\"台灣\">台湾</a>女艺人",
+   "text": "安苡爱，台湾女艺人",
+   "links": [
+    {
+     "text": "安苡爱",
+     "lang": "zh",
+     "title": "安苡愛",
+     "missing": false
+    },
+    {
+     "text": "台湾",
+     "lang": "zh",
+     "title": "台灣",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1989年",
+   "year_num": 1989,
+   "html": "<a data-lang=\"zh\" data-title=\"文俊英\">李厚</a>，<a data-lang=\"zh\" data-title=\"韓國\">韩国</a>男子偶像团体<a data-lang=\"zh\" data-title=\"ZE:A\">ZE:A</a>队长",
+   "text": "李厚，韩国男子偶像团体ZE:A队长",
+   "links": [
+    {
+     "text": "李厚",
+     "lang": "zh",
+     "title": "文俊英",
+     "missing": false
+    },
+    {
+     "text": "韩国",
+     "lang": "zh",
+     "title": "韓國",
+     "missing": false
+    },
+    {
+     "text": "ZE:A",
+     "lang": "zh",
+     "title": "ZE:A",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1989年",
+   "year_num": 1989,
+   "html": "<a data-lang=\"zh\" data-title=\"吳珈慶\">吴珈庆</a>，<a data-lang=\"zh\" data-title=\"台灣\">台湾</a>台球选手",
+   "text": "吴珈庆，台湾台球选手",
+   "links": [
+    {
+     "text": "吴珈庆",
+     "lang": "zh",
+     "title": "吳珈慶",
+     "missing": false
+    },
+    {
+     "text": "台湾",
+     "lang": "zh",
+     "title": "台灣",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1989年",
+   "year_num": 1989,
+   "html": "<a data-lang=\"zh\" data-title=\"歐詠芝\">欧咏芝</a>，<a data-lang=\"zh\" data-title=\"香港\">香港</a>壁球运动员",
+   "text": "欧咏芝，香港壁球运动员",
+   "links": [
+    {
+     "text": "欧咏芝",
+     "lang": "zh",
+     "title": "歐詠芝",
+     "missing": false
+    },
+    {
+     "text": "香港",
+     "lang": "zh",
+     "title": "香港",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1989年",
+   "year_num": 1989,
+   "html": "<a data-lang=\"zh\" data-title=\"艾力士\">艾力士</a>，<a data-lang=\"zh\" data-title=\"尼日利亞\">尼日利亚</a>裔<a data-lang=\"zh\" data-title=\"香港\">香港</a>足球运动员",
+   "text": "艾力士，尼日利亚裔香港足球运动员",
+   "links": [
+    {
+     "text": "艾力士",
+     "lang": "zh",
+     "title": "艾力士",
+     "missing": false
+    },
+    {
+     "text": "尼日利亚",
+     "lang": "zh",
+     "title": "尼日利亞",
+     "missing": false
+    },
+    {
+     "text": "香港",
+     "lang": "zh",
+     "title": "香港",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1991年",
+   "year_num": 1991,
+   "html": "<a data-lang=\"zh\" data-title=\"孔垂楠\">孔垂楠</a>，中国男演员",
+   "text": "孔垂楠，中国男演员",
+   "links": [
+    {
+     "text": "孔垂楠",
+     "lang": "zh",
+     "title": "孔垂楠",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1991年",
+   "year_num": 1991,
+   "html": "<a data-lang=\"zh\" data-title=\"愛麗絲·菲諾\">爱丽丝·菲诺</a>，<a data-lang=\"zh\" data-title=\"法國\">法国</a>女子<a data-lang=\"zh\" data-title=\"田徑\">田径</a>运动员",
+   "text": "爱丽丝·菲诺，法国女子田径运动员",
+   "links": [
+    {
+     "text": "爱丽丝·菲诺",
+     "lang": "zh",
+     "title": "愛麗絲·菲諾",
+     "missing": false
+    },
+    {
+     "text": "法国",
+     "lang": "zh",
+     "title": "法國",
+     "missing": false
+    },
+    {
+     "text": "田径",
+     "lang": "zh",
+     "title": "田徑",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1992年",
+   "year_num": 1992,
+   "html": "<a data-lang=\"zh\" data-title=\"亞凡·喬吉亞\">亚凡·乔吉亚</a>，<a data-lang=\"zh\" data-title=\"加拿大\">加拿大</a><a data-lang=\"zh\" data-title=\"男演員\">男演员</a>、<a data-lang=\"zh\" data-title=\"歌手\">歌手</a>、<a data-lang=\"zh\" data-title=\"導演\">导演</a>、<a data-lang=\"zh\" data-title=\"編劇\">编剧</a>",
+   "text": "亚凡·乔吉亚，加拿大男演员、歌手、导演、编剧",
+   "links": [
+    {
+     "text": "亚凡·乔吉亚",
+     "lang": "zh",
+     "title": "亞凡·喬吉亞",
+     "missing": false
+    },
+    {
+     "text": "加拿大",
+     "lang": "zh",
+     "title": "加拿大",
+     "missing": false
+    },
+    {
+     "text": "男演员",
+     "lang": "zh",
+     "title": "男演員",
+     "missing": false
+    },
+    {
+     "text": "歌手",
+     "lang": "zh",
+     "title": "歌手",
+     "missing": false
+    },
+    {
+     "text": "导演",
+     "lang": "zh",
+     "title": "導演",
+     "missing": false
+    },
+    {
+     "text": "编剧",
+     "lang": "zh",
+     "title": "編劇",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1993年",
+   "year_num": 1993,
+   "html": "<a data-lang=\"zh\" data-title=\"遠藤航\">远藤航</a>，<a data-lang=\"zh\" data-title=\"日本\">日本</a>职业<a data-lang=\"zh\" data-title=\"足球\">足球</a>运动员",
+   "text": "远藤航，日本职业足球运动员",
+   "links": [
+    {
+     "text": "远藤航",
+     "lang": "zh",
+     "title": "遠藤航",
+     "missing": false
+    },
+    {
+     "text": "日本",
+     "lang": "zh",
+     "title": "日本",
+     "missing": false
+    },
+    {
+     "text": "足球",
+     "lang": "zh",
+     "title": "足球",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1995年",
+   "year_num": 1995,
+   "html": "<a data-lang=\"zh\" data-title=\"關楓馨\">关枫馨</a>，<a data-lang=\"zh\" data-title=\"香港\">香港</a>女艺人",
+   "text": "关枫馨，香港女艺人",
+   "links": [
+    {
+     "text": "关枫馨",
+     "lang": "zh",
+     "title": "關楓馨",
+     "missing": false
+    },
+    {
+     "text": "香港",
+     "lang": "zh",
+     "title": "香港",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1995年",
+   "year_num": 1995,
+   "html": "<a data-lang=\"zh\" data-title=\"徐煐淏\">徐煐淏</a>，<a data-lang=\"zh\" data-title=\"韓國\">韩国</a>男子偶像团体<a data-lang=\"zh\" data-title=\"NCT\">NCT</a>成员",
+   "text": "徐煐淏，韩国男子偶像团体NCT成员",
+   "links": [
+    {
+     "text": "徐煐淏",
+     "lang": "zh",
+     "title": "徐煐淏",
+     "missing": false
+    },
+    {
+     "text": "韩国",
+     "lang": "zh",
+     "title": "韓國",
+     "missing": false
+    },
+    {
+     "text": "NCT",
+     "lang": "zh",
+     "title": "NCT",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1995年",
+   "year_num": 1995,
+   "html": "<a data-lang=\"zh\" data-title=\"馬里奧·帕薩利奇\">马里奥·帕萨利奇</a>，<a data-lang=\"zh\" data-title=\"克羅埃西亞\">克罗地亚</a>职业<a data-lang=\"zh\" data-title=\"足球\">足球</a>运动员",
+   "text": "马里奥·帕萨利奇，克罗地亚职业足球运动员",
+   "links": [
+    {
+     "text": "马里奥·帕萨利奇",
+     "lang": "zh",
+     "title": "馬里奧·帕薩利奇",
+     "missing": false
+    },
+    {
+     "text": "克罗地亚",
+     "lang": "zh",
+     "title": "克羅埃西亞",
+     "missing": false
+    },
+    {
+     "text": "足球",
+     "lang": "zh",
+     "title": "足球",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1996年",
+   "year_num": 1996,
+   "html": "<a data-lang=\"zh\" data-title=\"金請夏\">金请夏</a>，<a data-lang=\"zh\" data-title=\"韓國\">韩国</a>女歌手、<a data-lang=\"zh\" data-title=\"韓國\">韩国</a>女子团体<a data-lang=\"zh\" data-title=\"I.O.I\">I.O.I</a>前成员",
+   "text": "金请夏，韩国女歌手、韩国女子团体I.O.I前成员",
+   "links": [
+    {
+     "text": "金请夏",
+     "lang": "zh",
+     "title": "金請夏",
+     "missing": false
+    },
+    {
+     "text": "韩国",
+     "lang": "zh",
+     "title": "韓國",
+     "missing": false
+    },
+    {
+     "text": "韩国",
+     "lang": "zh",
+     "title": "韓國",
+     "missing": false
+    },
+    {
+     "text": "I.O.I",
+     "lang": "zh",
+     "title": "I.O.I",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1997年",
+   "year_num": 1997,
+   "html": "<a data-lang=\"zh\" data-title=\"素海霖\">素海霖</a>，<a data-lang=\"zh\" data-title=\"香港\">香港</a><a data-lang=\"zh\" data-title=\"女藝人\">女艺人</a>、<a data-lang=\"zh\" data-title=\"色情演員\">色情演员</a>",
+   "text": "素海霖，香港女艺人、色情演员",
+   "links": [
+    {
+     "text": "素海霖",
+     "lang": "zh",
+     "title": "素海霖",
+     "missing": false
+    },
+    {
+     "text": "香港",
+     "lang": "zh",
+     "title": "香港",
+     "missing": false
+    },
+    {
+     "text": "女艺人",
+     "lang": "zh",
+     "title": "女藝人",
+     "missing": false
+    },
+    {
+     "text": "色情演员",
+     "lang": "zh",
+     "title": "色情演員",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1997年",
+   "year_num": 1997,
+   "html": "<a data-lang=\"zh\" data-title=\"貝拉·波奇\">贝拉·波奇</a>，<a data-lang=\"zh\" data-title=\"菲律賓裔美國人\">菲律宾裔美国</a><a data-lang=\"zh\" data-title=\"網路紅人\">网络红人</a>、<a data-lang=\"zh\" data-title=\"歌手\">歌手</a>",
+   "text": "贝拉·波奇，菲律宾裔美国网络红人、歌手",
+   "links": [
+    {
+     "text": "贝拉·波奇",
+     "lang": "zh",
+     "title": "貝拉·波奇",
+     "missing": false
+    },
+    {
+     "text": "菲律宾裔美国",
+     "lang": "zh",
+     "title": "菲律賓裔美國人",
+     "missing": false
+    },
+    {
+     "text": "网络红人",
+     "lang": "zh",
+     "title": "網路紅人",
+     "missing": false
+    },
+    {
+     "text": "歌手",
+     "lang": "zh",
+     "title": "歌手",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1998年",
+   "year_num": 1998,
+   "html": "<a data-lang=\"zh\" data-title=\"陳懿德\">陈懿德</a>，<a data-lang=\"zh\" data-title=\"香港\">香港</a>女艺人",
+   "text": "陈懿德，香港女艺人",
+   "links": [
+    {
+     "text": "陈懿德",
+     "lang": "zh",
+     "title": "陳懿德",
+     "missing": false
+    },
+    {
+     "text": "香港",
+     "lang": "zh",
+     "title": "香港",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1998年",
+   "year_num": 1998,
+   "html": "<a data-lang=\"zh\" data-title=\"井上穗乃花\">井上穗乃花</a>，<a data-lang=\"zh\" data-title=\"日本\">日本</a>女性<a data-lang=\"zh\" data-title=\"聲優\">声优</a>",
+   "text": "井上穗乃花，日本女性声优",
+   "links": [
+    {
+     "text": "井上穗乃花",
+     "lang": "zh",
+     "title": "井上穗乃花",
+     "missing": false
+    },
+    {
+     "text": "日本",
+     "lang": "zh",
+     "title": "日本",
+     "missing": false
+    },
+    {
+     "text": "声优",
+     "lang": "zh",
+     "title": "聲優",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1999年",
+   "year_num": 1999,
+   "html": "<a data-lang=\"zh\" data-title=\"王曼昱\">王曼昱</a>，<a data-lang=\"zh\" data-title=\"中國\">中国</a>女子<a data-lang=\"zh\" data-title=\"乒乓球\">乒乓球</a>运动员",
+   "text": "王曼昱，中国女子乒乓球运动员",
+   "links": [
+    {
+     "text": "王曼昱",
+     "lang": "zh",
+     "title": "王曼昱",
+     "missing": false
+    },
+    {
+     "text": "中国",
+     "lang": "zh",
+     "title": "中國",
+     "missing": false
+    },
+    {
+     "text": "乒乓球",
+     "lang": "zh",
+     "title": "乒乓球",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "2001年",
+   "year_num": 2001,
+   "html": "<a data-lang=\"zh\" data-title=\"金琉然\">金琉然</a>，<a data-lang=\"zh\" data-title=\"韓國\">韩国</a><a data-lang=\"zh\" data-title=\"女歌手\">女歌手</a>",
+   "text": "金琉然，韩国女歌手",
+   "links": [
+    {
+     "text": "金琉然",
+     "lang": "zh",
+     "title": "金琉然",
+     "missing": false
+    },
+    {
+     "text": "韩国",
+     "lang": "zh",
+     "title": "韓國",
+     "missing": false
+    },
+    {
+     "text": "女歌手",
+     "lang": "zh",
+     "title": "女歌手",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "2002年",
+   "year_num": 2002,
+   "html": "<a data-lang=\"zh\" data-title=\"傑倫·格林\">杰伦·格林</a>，<a data-lang=\"zh\" data-title=\"美國\">美国</a>职业<a data-lang=\"zh\" data-title=\"籃球\">篮球</a>运动员",
+   "text": "杰伦·格林，美国职业篮球运动员",
+   "links": [
+    {
+     "text": "杰伦·格林",
+     "lang": "zh",
+     "title": "傑倫·格林",
+     "missing": false
+    },
+    {
+     "text": "美国",
+     "lang": "zh",
+     "title": "美國",
+     "missing": false
+    },
+    {
+     "text": "篮球",
+     "lang": "zh",
+     "title": "籃球",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "2004年",
+   "year_num": 2004,
+   "html": "<a data-lang=\"zh\" data-title=\"梁禎元\">梁祯元</a>，韩国男子偶像团体<a data-lang=\"zh\" data-title=\"ENHYPEN\">ENHYPEN</a>成员",
+   "text": "梁祯元，韩国男子偶像团体ENHYPEN成员",
+   "links": [
+    {
+     "text": "梁祯元",
+     "lang": "zh",
+     "title": "梁禎元",
+     "missing": false
+    },
+    {
+     "text": "ENHYPEN",
+     "lang": "zh",
+     "title": "ENHYPEN",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "2011年",
+   "year_num": 2011,
+   "html": "<a data-lang=\"zh\" data-title=\"松田芹香\">松田芹香</a>，日本童星",
+   "text": "松田芹香，日本童星",
+   "links": [
+    {
+     "text": "松田芹香",
+     "lang": "zh",
+     "title": "松田芹香",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "html": "生年不详：<a data-lang=\"zh\" data-title=\"阿部菜摘子\">阿部菜摘子</a>，<a data-lang=\"zh\" data-title=\"日本\">日本</a>女性<a data-lang=\"zh\" data-title=\"聲優\">声优</a>",
+   "text": "生年不详：阿部菜摘子，日本女性声优",
+   "links": [
+    {
+     "text": "阿部菜摘子",
+     "lang": "zh",
+     "title": "阿部菜摘子",
+     "missing": false
+    },
+    {
+     "text": "日本",
+     "lang": "zh",
+     "title": "日本",
+     "missing": false
+    },
+    {
+     "text": "声优",
+     "lang": "zh",
+     "title": "聲優",
+     "missing": false
+    }
+   ]
+  }
+ ],
+ "deaths": [
+  {
+   "year": "249年",
+   "year_num": 249,
+   "html": "<a data-lang=\"zh\" data-title=\"曹爽\">曹爽</a>，<a data-lang=\"zh\" data-title=\"曹魏\">曹魏</a><a data-lang=\"zh\" data-title=\"大將軍 (中國)\">大将军</a>、<a data-lang=\"zh\" data-title=\"錄尚書事\">录尚书事</a>，<a data-lang=\"zh\" data-title=\"曹操\">曹操</a>侄孙（生年不详）",
+   "text": "曹爽，曹魏大将军、录尚书事，曹操侄孙（生年不详）",
+   "links": [
+    {
+     "text": "曹爽",
+     "lang": "zh",
+     "title": "曹爽",
+     "missing": false
+    },
+    {
+     "text": "曹魏",
+     "lang": "zh",
+     "title": "曹魏",
+     "missing": false
+    },
+    {
+     "text": "大将军",
+     "lang": "zh",
+     "title": "大將軍 (中國)",
+     "missing": false
+    },
+    {
+     "text": "录尚书事",
+     "lang": "zh",
+     "title": "錄尚書事",
+     "missing": false
+    },
+    {
+     "text": "曹操",
+     "lang": "zh",
+     "title": "曹操",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1199年",
+   "year_num": 1199,
+   "html": "<a data-lang=\"zh\" data-title=\"源賴朝\">源赖朝</a>，<a data-lang=\"zh\" data-title=\"日本\">日本</a><a data-lang=\"zh\" data-title=\"鎌倉幕府\">镰仓幕府</a>首任<a data-lang=\"zh\" data-title=\"征夷大將軍\">征夷大将军</a>（<a data-lang=\"zh\" data-title=\"1147年\">1147年</a>出生）",
+   "text": "源赖朝，日本镰仓幕府首任征夷大将军（1147年出生）",
+   "links": [
+    {
+     "text": "源赖朝",
+     "lang": "zh",
+     "title": "源賴朝",
+     "missing": false
+    },
+    {
+     "text": "日本",
+     "lang": "zh",
+     "title": "日本",
+     "missing": false
+    },
+    {
+     "text": "镰仓幕府",
+     "lang": "zh",
+     "title": "鎌倉幕府",
+     "missing": false
+    },
+    {
+     "text": "征夷大将军",
+     "lang": "zh",
+     "title": "征夷大將軍",
+     "missing": false
+    },
+    {
+     "text": "1147年",
+     "lang": "zh",
+     "title": "1147年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1135年",
+   "year_num": 1135,
+   "html": "<a data-lang=\"zh\" data-title=\"完颜晟\">完颜晟</a>，<a data-lang=\"zh\" data-title=\"金朝\">金朝</a>皇帝（<a data-lang=\"zh\" data-title=\"1075年\">1075年</a>出生）",
+   "text": "完颜晟，金朝皇帝（1075年出生）",
+   "links": [
+    {
+     "text": "完颜晟",
+     "lang": "zh",
+     "title": "完颜晟",
+     "missing": false
+    },
+    {
+     "text": "金朝",
+     "lang": "zh",
+     "title": "金朝",
+     "missing": false
+    },
+    {
+     "text": "1075年",
+     "lang": "zh",
+     "title": "1075年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1234年",
+   "year_num": 1234,
+   "html": "<a data-lang=\"zh\" data-title=\"金哀宗\">金哀宗</a>完颜守绪，<a data-lang=\"zh\" data-title=\"金朝\">金朝</a>皇帝（<a data-lang=\"zh\" data-title=\"1198年\">1198年</a>出生）",
+   "text": "金哀宗完颜守绪，金朝皇帝（1198年出生）",
+   "links": [
+    {
+     "text": "金哀宗",
+     "lang": "zh",
+     "title": "金哀宗",
+     "missing": false
+    },
+    {
+     "text": "金朝",
+     "lang": "zh",
+     "title": "金朝",
+     "missing": false
+    },
+    {
+     "text": "1198年",
+     "lang": "zh",
+     "title": "1198年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1234年",
+   "year_num": 1234,
+   "html": "<a data-lang=\"zh\" data-title=\"金末帝\">金末帝</a>完颜承麟，<a data-lang=\"zh\" data-title=\"金朝\">金朝</a>皇帝，<a data-lang=\"zh\" data-title=\"中國歷史\">中国历史</a>上在位时间最短的皇帝（<a data-lang=\"zh\" data-title=\"1202年\">1202年</a>出生）",
+   "text": "金末帝完颜承麟，金朝皇帝，中国历史上在位时间最短的皇帝（1202年出生）",
+   "links": [
+    {
+     "text": "金末帝",
+     "lang": "zh",
+     "title": "金末帝",
+     "missing": false
+    },
+    {
+     "text": "金朝",
+     "lang": "zh",
+     "title": "金朝",
+     "missing": false
+    },
+    {
+     "text": "中国历史",
+     "lang": "zh",
+     "title": "中國歷史",
+     "missing": false
+    },
+    {
+     "text": "1202年",
+     "lang": "zh",
+     "title": "1202年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1450年",
+   "year_num": 1450,
+   "html": "<a data-lang=\"zh\" data-title=\"阿涅絲·索雷爾\">阿涅丝·索雷尔</a>，<a data-lang=\"zh\" data-title=\"法國\">法国</a>王室情妇（<a data-lang=\"zh\" data-title=\"1422年\">1422年</a>出生）",
+   "text": "阿涅丝·索雷尔，法国王室情妇（1422年出生）",
+   "links": [
+    {
+     "text": "阿涅丝·索雷尔",
+     "lang": "zh",
+     "title": "阿涅絲·索雷爾",
+     "missing": false
+    },
+    {
+     "text": "法国",
+     "lang": "zh",
+     "title": "法國",
+     "missing": false
+    },
+    {
+     "text": "1422年",
+     "lang": "zh",
+     "title": "1422年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1881年",
+   "year_num": 1881,
+   "html": "<a data-lang=\"zh\" data-title=\"費奧多·杜思妥也夫斯基\">费奥多·杜思妥也夫斯基</a>，<a data-lang=\"zh\" data-title=\"俄國\">俄国</a>作家（<a data-lang=\"zh\" data-title=\"1821年\">1821年</a>出生）",
+   "text": "费奥多·杜思妥也夫斯基，俄国作家（1821年出生）",
+   "links": [
+    {
+     "text": "费奥多·杜思妥也夫斯基",
+     "lang": "zh",
+     "title": "費奧多·杜思妥也夫斯基",
+     "missing": false
+    },
+    {
+     "text": "俄国",
+     "lang": "zh",
+     "title": "俄國",
+     "missing": false
+    },
+    {
+     "text": "1821年",
+     "lang": "zh",
+     "title": "1821年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1886年",
+   "year_num": 1886,
+   "html": "<a data-lang=\"zh\" data-title=\"温菲尔德·斯科特·汉考克\">温菲尔德·斯科特·汉考克</a>，<a data-lang=\"zh\" data-title=\"美國\">美国</a><a data-lang=\"zh\" data-title=\"美國陸軍\">陆军</a>军官（<a data-lang=\"zh\" data-title=\"1824年\">1824年</a>出生）",
+   "text": "温菲尔德·斯科特·汉考克，美国陆军军官（1824年出生）",
+   "links": [
+    {
+     "text": "温菲尔德·斯科特·汉考克",
+     "lang": "zh",
+     "title": "温菲尔德·斯科特·汉考克",
+     "missing": false
+    },
+    {
+     "text": "美国",
+     "lang": "zh",
+     "title": "美國",
+     "missing": false
+    },
+    {
+     "text": "陆军",
+     "lang": "zh",
+     "title": "美國陸軍",
+     "missing": false
+    },
+    {
+     "text": "1824年",
+     "lang": "zh",
+     "title": "1824年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1905年",
+   "year_num": 1905,
+   "html": "<a data-lang=\"zh\" data-title=\"阿道夫·冯·门采尔\">阿道夫·冯·门采尔</a>，德国油画家、版画家（<a data-lang=\"zh\" data-title=\"1815年\">1815年</a>出生）",
+   "text": "阿道夫·冯·门采尔，德国油画家、版画家（1815年出生）",
+   "links": [
+    {
+     "text": "阿道夫·冯·门采尔",
+     "lang": "zh",
+     "title": "阿道夫·冯·门采尔",
+     "missing": false
+    },
+    {
+     "text": "1815年",
+     "lang": "zh",
+     "title": "1815年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1916年",
+   "year_num": 1916,
+   "html": "<a data-lang=\"zh\" data-title=\"加藤弘之\">加藤弘之</a>，<a data-lang=\"zh\" data-title=\"日本\">日本</a>政治家、政治学家、教育家、哲学家、启蒙思想家（<a data-lang=\"zh\" data-title=\"1836年\">1836年</a>出生）",
+   "text": "加藤弘之，日本政治家、政治学家、教育家、哲学家、启蒙思想家（1836年出生）",
+   "links": [
+    {
+     "text": "加藤弘之",
+     "lang": "zh",
+     "title": "加藤弘之",
+     "missing": false
+    },
+    {
+     "text": "日本",
+     "lang": "zh",
+     "title": "日本",
+     "missing": false
+    },
+    {
+     "text": "1836年",
+     "lang": "zh",
+     "title": "1836年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1927年",
+   "year_num": 1927,
+   "html": "<a data-lang=\"zh\" data-title=\"查尔斯·都利特·沃尔科特\">查尔斯·都利特·沃尔科特</a>，<a data-lang=\"zh\" data-title=\"美國\">美国</a><a data-lang=\"zh\" data-title=\"地質學家\">地质学家</a>、<a data-lang=\"zh\" data-title=\"古生物學家\">古生物学家</a>（<a data-lang=\"zh\" data-title=\"1850年\">1850年</a>出生）",
+   "text": "查尔斯·都利特·沃尔科特，美国地质学家、古生物学家（1850年出生）",
+   "links": [
+    {
+     "text": "查尔斯·都利特·沃尔科特",
+     "lang": "zh",
+     "title": "查尔斯·都利特·沃尔科特",
+     "missing": false
+    },
+    {
+     "text": "美国",
+     "lang": "zh",
+     "title": "美國",
+     "missing": false
+    },
+    {
+     "text": "地质学家",
+     "lang": "zh",
+     "title": "地質學家",
+     "missing": false
+    },
+    {
+     "text": "古生物学家",
+     "lang": "zh",
+     "title": "古生物學家",
+     "missing": false
+    },
+    {
+     "text": "1850年",
+     "lang": "zh",
+     "title": "1850年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1938年",
+   "year_num": 1938,
+   "html": "<a data-lang=\"zh\" data-title=\"艾克索·保羅森\">艾克索·保罗森</a>，<a data-lang=\"zh\" data-title=\"挪威\">挪威</a>男子<a data-lang=\"zh\" data-title=\"花式滑冰\">花样滑冰</a>运动员（<a data-lang=\"zh\" data-title=\"1855年\">1855年</a>出生）",
+   "text": "艾克索·保罗森，挪威男子花样滑冰运动员（1855年出生）",
+   "links": [
+    {
+     "text": "艾克索·保罗森",
+     "lang": "zh",
+     "title": "艾克索·保羅森",
+     "missing": false
+    },
+    {
+     "text": "挪威",
+     "lang": "zh",
+     "title": "挪威",
+     "missing": false
+    },
+    {
+     "text": "花样滑冰",
+     "lang": "zh",
+     "title": "花式滑冰",
+     "missing": false
+    },
+    {
+     "text": "1855年",
+     "lang": "zh",
+     "title": "1855年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1945年",
+   "year_num": 1945,
+   "html": "<a data-lang=\"zh\" data-title=\"艾拉·D·巴里爾\">艾拉·D·巴里尔</a>，<a data-lang=\"zh\" data-title=\"美國\">美国</a><a data-lang=\"zh\" data-title=\"教育家\">教育家</a>（约<a data-lang=\"zh\" data-title=\"1852年\">1852年</a>出生）",
+   "text": "艾拉·D·巴里尔，美国教育家（约1852年出生）",
+   "links": [
+    {
+     "text": "艾拉·D·巴里尔",
+     "lang": "zh",
+     "title": "艾拉·D·巴里爾",
+     "missing": false
+    },
+    {
+     "text": "美国",
+     "lang": "zh",
+     "title": "美國",
+     "missing": false
+    },
+    {
+     "text": "教育家",
+     "lang": "zh",
+     "title": "教育家",
+     "missing": false
+    },
+    {
+     "text": "1852年",
+     "lang": "zh",
+     "title": "1852年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1955年",
+   "year_num": 1955,
+   "html": "<a data-lang=\"zh\" data-title=\"张澜\">张澜</a>，<a data-lang=\"zh\" data-title=\"中国民主同盟\">中国民主同盟</a>主席（<a data-lang=\"zh\" data-title=\"1872年\">1872年</a>出生）",
+   "text": "张澜，中国民主同盟主席（1872年出生）",
+   "links": [
+    {
+     "text": "张澜",
+     "lang": "zh",
+     "title": "张澜",
+     "missing": false
+    },
+    {
+     "text": "中国民主同盟",
+     "lang": "zh",
+     "title": "中国民主同盟",
+     "missing": false
+    },
+    {
+     "text": "1872年",
+     "lang": "zh",
+     "title": "1872年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1963年",
+   "year_num": 1963,
+   "html": "<a data-lang=\"zh\" data-title=\"阿卜杜勒-卡里姆·卡塞姆\">阿卜杜勒-卡里姆·卡塞姆</a>，<a data-lang=\"zh\" data-title=\"伊拉克\">伊拉克</a>军事人物，前任<a data-lang=\"zh\" data-title=\"伊拉克总理\">伊拉克总理</a>（<a data-lang=\"zh\" data-title=\"1914年\">1914年</a>出生）",
+   "text": "阿卜杜勒-卡里姆·卡塞姆，伊拉克军事人物，前任伊拉克总理（1914年出生）",
+   "links": [
+    {
+     "text": "阿卜杜勒-卡里姆·卡塞姆",
+     "lang": "zh",
+     "title": "阿卜杜勒-卡里姆·卡塞姆",
+     "missing": false
+    },
+    {
+     "text": "伊拉克",
+     "lang": "zh",
+     "title": "伊拉克",
+     "missing": false
+    },
+    {
+     "text": "伊拉克总理",
+     "lang": "zh",
+     "title": "伊拉克总理",
+     "missing": false
+    },
+    {
+     "text": "1914年",
+     "lang": "zh",
+     "title": "1914年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1970年",
+   "year_num": 1970,
+   "html": "<a data-lang=\"zh\" data-title=\"李奧·莫澤\">李奥·莫泽</a>，<a data-lang=\"zh\" data-title=\"奧地利\">奥地利</a>裔<a data-lang=\"zh\" data-title=\"加拿大\">加拿大</a><a data-lang=\"zh\" data-title=\"數學家\">数学家</a>（<a data-lang=\"zh\" data-title=\"1921年\">1921年</a>出生）",
+   "text": "李奥·莫泽，奥地利裔加拿大数学家（1921年出生）",
+   "links": [
+    {
+     "text": "李奥·莫泽",
+     "lang": "zh",
+     "title": "李奧·莫澤",
+     "missing": false
+    },
+    {
+     "text": "奥地利",
+     "lang": "zh",
+     "title": "奧地利",
+     "missing": false
+    },
+    {
+     "text": "加拿大",
+     "lang": "zh",
+     "title": "加拿大",
+     "missing": false
+    },
+    {
+     "text": "数学家",
+     "lang": "zh",
+     "title": "數學家",
+     "missing": false
+    },
+    {
+     "text": "1921年",
+     "lang": "zh",
+     "title": "1921年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1977年",
+   "year_num": 1977,
+   "html": "<a data-lang=\"zh\" data-title=\"阿麗亞·埃·侯賽因\">阿丽亚·埃·侯赛因</a>，<a data-lang=\"zh\" data-title=\"约旦\">约旦</a>王后（<a data-lang=\"zh\" data-title=\"1948年\">1948年</a>出生）",
+   "text": "阿丽亚·埃·侯赛因，约旦王后（1948年出生）",
+   "links": [
+    {
+     "text": "阿丽亚·埃·侯赛因",
+     "lang": "zh",
+     "title": "阿麗亞·埃·侯賽因",
+     "missing": false
+    },
+    {
+     "text": "约旦",
+     "lang": "zh",
+     "title": "约旦",
+     "missing": false
+    },
+    {
+     "text": "1948年",
+     "lang": "zh",
+     "title": "1948年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1978年",
+   "year_num": 1978,
+   "html": "<a data-lang=\"zh\" data-title=\"馬笑英\">马笑英</a>，<a data-lang=\"zh\" data-title=\"香港\">香港</a>演员（<a data-lang=\"zh\" data-title=\"1908年\">1908年</a>出生）",
+   "text": "马笑英，香港演员（1908年出生）",
+   "links": [
+    {
+     "text": "马笑英",
+     "lang": "zh",
+     "title": "馬笑英",
+     "missing": false
+    },
+    {
+     "text": "香港",
+     "lang": "zh",
+     "title": "香港",
+     "missing": false
+    },
+    {
+     "text": "1908年",
+     "lang": "zh",
+     "title": "1908年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1979年",
+   "year_num": 1979,
+   "html": "<a data-lang=\"zh\" data-title=\"加博尔·德奈什\">丹尼斯·盖博</a>，<a data-lang=\"zh\" data-title=\"匈牙利\">匈牙利</a>裔<a data-lang=\"zh\" data-title=\"英國\">英国</a><a data-lang=\"zh\" data-title=\"物理學家\">物理学家</a>，1971年<a data-lang=\"zh\" data-title=\"諾貝爾物理學獎\">诺贝尔物理学奖</a>得主（<a data-lang=\"zh\" data-title=\"1900年\">1900年</a>出生）",
+   "text": "丹尼斯·盖博，匈牙利裔英国物理学家，1971年诺贝尔物理学奖得主（1900年出生）",
+   "links": [
+    {
+     "text": "丹尼斯·盖博",
+     "lang": "zh",
+     "title": "加博尔·德奈什",
+     "missing": false
+    },
+    {
+     "text": "匈牙利",
+     "lang": "zh",
+     "title": "匈牙利",
+     "missing": false
+    },
+    {
+     "text": "英国",
+     "lang": "zh",
+     "title": "英國",
+     "missing": false
+    },
+    {
+     "text": "物理学家",
+     "lang": "zh",
+     "title": "物理學家",
+     "missing": false
+    },
+    {
+     "text": "诺贝尔物理学奖",
+     "lang": "zh",
+     "title": "諾貝爾物理學獎",
+     "missing": false
+    },
+    {
+     "text": "1900年",
+     "lang": "zh",
+     "title": "1900年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1984年",
+   "year_num": 1984,
+   "html": "<a data-lang=\"zh\" data-title=\"尤里·安德罗波夫\">尤里·安德罗波夫</a>，<a data-lang=\"zh\" data-title=\"苏联最高苏维埃主席团\">苏联最高苏维埃主席团</a>主席兼<a data-lang=\"zh\" data-title=\"苏共中央总书记\">苏共中央总书记</a>（<a data-lang=\"zh\" data-title=\"1914年\">1914年</a>出生）",
+   "text": "尤里·安德罗波夫，苏联最高苏维埃主席团主席兼苏共中央总书记（1914年出生）",
+   "links": [
+    {
+     "text": "尤里·安德罗波夫",
+     "lang": "zh",
+     "title": "尤里·安德罗波夫",
+     "missing": false
+    },
+    {
+     "text": "苏联最高苏维埃主席团",
+     "lang": "zh",
+     "title": "苏联最高苏维埃主席团",
+     "missing": false
+    },
+    {
+     "text": "苏共中央总书记",
+     "lang": "zh",
+     "title": "苏共中央总书记",
+     "missing": false
+    },
+    {
+     "text": "1914年",
+     "lang": "zh",
+     "title": "1914年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1989年",
+   "year_num": 1989,
+   "html": "<a data-lang=\"zh\" data-title=\"手冢治虫\">手冢治虫</a>，日本著名的漫画家、动画家、医生、医学博士。著有漫画《<a data-lang=\"zh\" data-title=\"铁臂阿童木\">原子小金刚</a>》等（<a data-lang=\"zh\" data-title=\"1928年\">1928年</a>出生）",
+   "text": "手冢治虫，日本著名的漫画家、动画家、医生、医学博士。著有漫画《原子小金刚》等（1928年出生）",
+   "links": [
+    {
+     "text": "手冢治虫",
+     "lang": "zh",
+     "title": "手冢治虫",
+     "missing": false
+    },
+    {
+     "text": "原子小金刚",
+     "lang": "zh",
+     "title": "铁臂阿童木",
+     "missing": false
+    },
+    {
+     "text": "1928年",
+     "lang": "zh",
+     "title": "1928年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "1994年",
+   "year_num": 1994,
+   "html": "<a data-lang=\"zh\" data-title=\"霍華德·馬丁·特明\">霍华德·马丁·特明</a>，<a data-lang=\"zh\" data-title=\"美國\">美国</a><a data-lang=\"zh\" data-title=\"遺傳學家\">遗传学家</a>，1975年<a data-lang=\"zh\" data-title=\"諾貝爾生理學或醫學獎\">诺贝尔生理学或医学奖</a>得主（<a data-lang=\"zh\" data-title=\"1934年\">1934年</a>出生）",
+   "text": "霍华德·马丁·特明，美国遗传学家，1975年诺贝尔生理学或医学奖得主（1934年出生）",
+   "links": [
+    {
+     "text": "霍华德·马丁·特明",
+     "lang": "zh",
+     "title": "霍華德·馬丁·特明",
+     "missing": false
+    },
+    {
+     "text": "美国",
+     "lang": "zh",
+     "title": "美國",
+     "missing": false
+    },
+    {
+     "text": "遗传学家",
+     "lang": "zh",
+     "title": "遺傳學家",
+     "missing": false
+    },
+    {
+     "text": "诺贝尔生理学或医学奖",
+     "lang": "zh",
+     "title": "諾貝爾生理學或醫學獎",
+     "missing": false
+    },
+    {
+     "text": "1934年",
+     "lang": "zh",
+     "title": "1934年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "2001年",
+   "year_num": 2001,
+   "html": "<a data-lang=\"zh\" data-title=\"司马贺\">司马贺</a>，<a data-lang=\"zh\" data-title=\"美國\">美国</a><a data-lang=\"zh\" data-title=\"計算機科學家\">计算机科学家</a>、<a data-lang=\"zh\" data-title=\"心理學家\">心理学家</a>，1978年<a data-lang=\"zh\" data-title=\"諾貝爾經濟學獎\">诺贝尔经济学奖</a>得主（<a data-lang=\"zh\" data-title=\"1916年\">1916年</a>出生）",
+   "text": "司马贺，美国计算机科学家、心理学家，1978年诺贝尔经济学奖得主（1916年出生）",
+   "links": [
+    {
+     "text": "司马贺",
+     "lang": "zh",
+     "title": "司马贺",
+     "missing": false
+    },
+    {
+     "text": "美国",
+     "lang": "zh",
+     "title": "美國",
+     "missing": false
+    },
+    {
+     "text": "计算机科学家",
+     "lang": "zh",
+     "title": "計算機科學家",
+     "missing": false
+    },
+    {
+     "text": "心理学家",
+     "lang": "zh",
+     "title": "心理學家",
+     "missing": false
+    },
+    {
+     "text": "诺贝尔经济学奖",
+     "lang": "zh",
+     "title": "諾貝爾經濟學獎",
+     "missing": false
+    },
+    {
+     "text": "1916年",
+     "lang": "zh",
+     "title": "1916年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "2006年",
+   "year_num": 2006,
+   "html": "<a data-lang=\"zh\" data-title=\"戴爱莲\">戴爱莲</a>，<a data-lang=\"zh\" data-title=\"中國\">中国</a>舞蹈家（<a data-lang=\"zh\" data-title=\"1916年\">1916年</a>出生）",
+   "text": "戴爱莲，中国舞蹈家（1916年出生）",
+   "links": [
+    {
+     "text": "戴爱莲",
+     "lang": "zh",
+     "title": "戴爱莲",
+     "missing": false
+    },
+    {
+     "text": "中国",
+     "lang": "zh",
+     "title": "中國",
+     "missing": false
+    },
+    {
+     "text": "1916年",
+     "lang": "zh",
+     "title": "1916年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "2006年",
+   "year_num": 2006,
+   "html": "<a data-lang=\"zh\" data-title=\"羅恩·格林伍德\">罗恩·格林伍德</a>，<a data-lang=\"zh\" data-title=\"英格蘭國家足球隊\">英格兰国家足球队</a>主帅（<a data-lang=\"zh\" data-title=\"1921年\">1921年</a>出生）",
+   "text": "罗恩·格林伍德，英格兰国家足球队主帅（1921年出生）",
+   "links": [
+    {
+     "text": "罗恩·格林伍德",
+     "lang": "zh",
+     "title": "羅恩·格林伍德",
+     "missing": true,
+     "foreign": {
+      "lang": "en",
+      "title": "Ron Greenwood"
+     }
+    },
+    {
+     "text": "英格兰国家足球队",
+     "lang": "zh",
+     "title": "英格蘭國家足球隊",
+     "missing": false
+    },
+    {
+     "text": "1921年",
+     "lang": "zh",
+     "title": "1921年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "2010年",
+   "year_num": 2010,
+   "html": "<a data-lang=\"zh\" data-title=\"周啟邦\">周启邦</a>，<a data-lang=\"zh\" data-title=\"香港\">香港</a>社交界知名人士（<a data-lang=\"zh\" data-title=\"1934年\">1934年</a>出生）",
+   "text": "周启邦，香港社交界知名人士（1934年出生）",
+   "links": [
+    {
+     "text": "周启邦",
+     "lang": "zh",
+     "title": "周啟邦",
+     "missing": false
+    },
+    {
+     "text": "香港",
+     "lang": "zh",
+     "title": "香港",
+     "missing": false
+    },
+    {
+     "text": "1934年",
+     "lang": "zh",
+     "title": "1934年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "2011年",
+   "year_num": 2011,
+   "html": "宋涛，经济学家、教育学家，中国人民大学一级教授、经济学系名誉主任 (1914年出生)",
+   "text": "宋涛，经济学家、教育学家，中国人民大学一级教授、经济学系名誉主任 (1914年出生)",
+   "links": []
+  },
+  {
+   "year": "2013年",
+   "year_num": 2013,
+   "html": "<a data-lang=\"zh\" data-title=\"福田敬子\">福田敬子</a>，<a data-lang=\"zh\" data-title=\"日本\">日本</a><a data-lang=\"zh\" data-title=\"柔道家\">柔道家</a>（<a data-lang=\"zh\" data-title=\"1913年\">1913年</a>出生）",
+   "text": "福田敬子，日本柔道家（1913年出生）",
+   "links": [
+    {
+     "text": "福田敬子",
+     "lang": "zh",
+     "title": "福田敬子",
+     "missing": false
+    },
+    {
+     "text": "日本",
+     "lang": "zh",
+     "title": "日本",
+     "missing": false
+    },
+    {
+     "text": "柔道家",
+     "lang": "zh",
+     "title": "柔道家",
+     "missing": false
+    },
+    {
+     "text": "1913年",
+     "lang": "zh",
+     "title": "1913年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "2015年",
+   "year_num": 2015,
+   "html": "<a data-lang=\"zh\" data-title=\"張致遠 (苗栗)\">张致远</a>，<a data-lang=\"zh\" data-title=\"臺灣\">台湾</a><a data-lang=\"zh\" data-title=\"登山家\">登山家</a>、<a data-lang=\"zh\" data-title=\"电视制作人\">电视制作人</a>（<a data-lang=\"zh\" data-title=\"1948年\">1948年</a>出生）",
+   "text": "张致远，台湾登山家、电视制作人（1948年出生）",
+   "links": [
+    {
+     "text": "张致远",
+     "lang": "zh",
+     "title": "張致遠 (苗栗)",
+     "missing": false
+    },
+    {
+     "text": "台湾",
+     "lang": "zh",
+     "title": "臺灣",
+     "missing": false
+    },
+    {
+     "text": "登山家",
+     "lang": "zh",
+     "title": "登山家",
+     "missing": false
+    },
+    {
+     "text": "电视制作人",
+     "lang": "zh",
+     "title": "电视制作人",
+     "missing": false
+    },
+    {
+     "text": "1948年",
+     "lang": "zh",
+     "title": "1948年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "2015年",
+   "year_num": 2015,
+   "html": "<a data-lang=\"zh\" data-title=\"招石文\">招石文</a>，<a data-lang=\"zh\" data-title=\"香港\">香港</a>资深<a data-lang=\"zh\" data-title=\"甘草演員\">甘草演员</a>、粤剧演员（<a data-lang=\"zh\" data-title=\"1945年\">1945年</a>出生）",
+   "text": "招石文，香港资深甘草演员、粤剧演员（1945年出生）",
+   "links": [
+    {
+     "text": "招石文",
+     "lang": "zh",
+     "title": "招石文",
+     "missing": false
+    },
+    {
+     "text": "香港",
+     "lang": "zh",
+     "title": "香港",
+     "missing": false
+    },
+    {
+     "text": "甘草演员",
+     "lang": "zh",
+     "title": "甘草演員",
+     "missing": false
+    },
+    {
+     "text": "1945年",
+     "lang": "zh",
+     "title": "1945年",
+     "missing": false
+    }
+   ]
+  },
+  {
+   "year": "2020年",
+   "year_num": 2020,
+   "html": "<a data-lang=\"zh\" data-title=\"米雷拉·弗雷妮\">米雷拉·弗雷妮</a>，<a data-lang=\"zh\" data-title=\"義大利\">意大利</a><a data-lang=\"zh\" data-title=\"女高音\">女高音</a><a data-lang=\"zh\" data-title=\"歌唱家\">歌唱家</a>（<a data-lang=\"zh\" data-title=\"1935年\">1935年</a>出生）",
+   "text": "米雷拉·弗雷妮，意大利女高音歌唱家（1935年出生）",
+   "links": [
+    {
+     "text": "米雷拉·弗雷妮",
+     "lang": "zh",
+     "title": "米雷拉·弗雷妮",
+     "missing": false
+    },
+    {
+     "text": "意大利",
+     "lang": "zh",
+     "title": "義大利",
+     "missing": false
+    },
+    {
+     "text": "女高音",
+     "lang": "zh",
+     "title": "女高音",
+     "missing": false
+    },
+    {
+     "text": "歌唱家",
+     "lang": "zh",
+     "title": "歌唱家",
+     "missing": false
+    },
+    {
+     "text": "1935年",
+     "lang": "zh",
+     "title": "1935年",
+     "missing": false
+    }
+   ]
+  }
+ ],
+ "holidays": [
+  {
+   "html": "<a data-lang=\"zh\" data-title=\"披薩\">国际披萨日</a>",
+   "text": "国际披萨日",
+   "links": [
+    {
+     "text": "国际披萨日",
+     "lang": "zh",
+     "title": "披薩",
+     "missing": false
+    }
+   ]
+  }
+ ]
+}
