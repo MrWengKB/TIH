@@ -1,14 +1,14 @@
 # Translating one day of the bilingual "Today in History" site
 
-Repo: /home/user/tih. You translate ONE day (MM-DD). Do not touch any other file, do not git commit/push.
+Repo: /Users/kaibinmacmini/GitHub-repos/TIH. You translate ONE day (MM-DD). Do not touch any other file, do not git commit/push.
 
-Input: `/home/user/tih/.cache/todo/MM-DD.json` → `{"units":[{"id","text","year"?,"dup?"?}], "hints":{"en":{EnTitle: ZhTitle}, "zh":{ZhTitle: EnTitle}}}`
+Input: `/Users/kaibinmacmini/GitHub-repos/TIH/.cache/todo/MM-DD.json` → `{"units":[{"id","text","year"?,"dup?"?}], "hints":{"en":{EnTitle: ZhTitle}, "zh":{ZhTitle: EnTitle}}}`
 
 - Unit id `en.<section>.<idx>[.<child>]` = item only on English Wikipedia → translate into Simplified Chinese.
 - Unit id `zh.<section>.<idx>[.<child>]` = item only on Chinese Wikipedia → translate into English.
 - Sections: events, births, deaths, holidays.
 
-Output: write `/home/user/tih/data/translations/MM-DD.part1.json`, a JSON object `{unit_id: translated_text}` covering EVERY unit id. Write it with a Python script (json.dump, ensure_ascii=False) to avoid escaping mistakes; you may split into part1, part2, ... files if convenient.
+Output: write `/Users/kaibinmacmini/GitHub-repos/TIH/data/translations/MM-DD.part1.json`, a JSON object `{unit_id: translated_text}` covering EVERY unit id. Write it with a Python script (json.dump, ensure_ascii=False) to avoid escaping mistakes; you may split into part1, part2, ... files if convenient.
 
 ## Link markup (checked by script — must be exact)
 Links look like `[[Title|text]]`, `[[Title]]`, or `[[en:Title|text]]` / `[[zh:Title|text]]`.
@@ -26,6 +26,6 @@ If a unit has `dup?` candidates (ids from the other language, same section/year)
 - Translate faithfully; do not add facts. Keep <i>, <b> tags if present.
 
 ## Validate
-Run `cd /home/user/tih && python3 scripts/build_days.py check M DD` (M without leading zero, e.g. `check 3 07`). Fix until it prints `OK`. Do NOT run `merge` or `build`.
+Run `cd /Users/kaibinmacmini/GitHub-repos/TIH && python3 scripts/build_days.py check M DD` (M without leading zero, e.g. `check 3 07`). Fix until it prints `OK`. Do NOT run `merge` or `build`.
 
 Reply with one line: day, number of units, number of `=` duplicates, and "check OK" (or the remaining problems).

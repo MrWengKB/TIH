@@ -941,7 +941,7 @@
   {
    "year": "2023年",
    "year_num": 2023,
-   "html": "<a data-lang=\"zh\" data-title=\"2023年4月20日日食\">混合食</a>，该日食自<a data-lang=\"zh\" data-title=\"毛里求斯\">毛里求斯</a>开始至<a data-lang=\"zh\" data-title=\"南亞\">南亚</a>地区可见日全食。之后自月球绕着地球轨道自西向东公转，由南亚地区至<a data-lang=\"zh\" data-title=\"太平\">太平</a>洋<a data-lang=\"zh\" data-title=\"国际日期变更线\">国际日期变更线</a>以西为<a data-lang=\"zh\" data-title=\"日环食\">日环食</a>。",
+   "html": "<a data-lang=\"zh\" data-title=\"2023年4月20日日食\">混合食</a>，该日食自<a data-lang=\"zh\" data-title=\"毛里求斯\">毛里求斯</a>开始至<a data-lang=\"zh\" data-title=\"南亞\">南亚</a>地区可见日全食。之后自月球绕着地球轨道自西向东公转，由南亚地区至太平洋<a data-lang=\"zh\" data-title=\"国际日期变更线\">国际日期变更线</a>以西为<a data-lang=\"zh\" data-title=\"日环食\">日环食</a>。",
    "text": "混合食，该日食自毛里求斯开始至南亚地区可见日全食。之后自月球绕着地球轨道自西向东公转，由南亚地区至太平洋国际日期变更线以西为日环食。",
    "links": [
     {
@@ -960,12 +960,6 @@
      "text": "南亚",
      "lang": "zh",
      "title": "南亞",
-     "missing": false
-    },
-    {
-     "text": "太平",
-     "lang": "zh",
-     "title": "太平",
      "missing": false
     },
     {
