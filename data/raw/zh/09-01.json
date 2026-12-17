@@ -5593,8 +5593,8 @@
   {
    "year": "2026年",
    "year_num": 2026,
-   "html": "<a data-lang=\"zh\" data-title=\"中村友理\">中村友理</a>，<a data-lang=\"zh\" data-title=\"韓國\">韩国</a><a data-lang=\"zh\" data-title=\"女演員\">女演员</a>（<a data-lang=\"zh\" data-title=\"1982年\">1982年</a>出生）",
-   "text": "中村友理，韩国女演员（1982年出生）",
+   "html": "<a data-lang=\"zh\" data-title=\"中村友理\">中村友理</a>，<a data-lang=\"zh\" data-title=\"日本\">日本</a><a data-lang=\"zh\" data-title=\"女演員\">女演员</a>（<a data-lang=\"zh\" data-title=\"1982年\">1982年</a>出生）",
+   "text": "中村友理，日本女演员（1982年出生）",
    "links": [
     {
      "text": "中村友理",
@@ -5603,9 +5603,9 @@
      "missing": false
     },
     {
-     "text": "韩国",
+     "text": "日本",
      "lang": "zh",
-     "title": "韓國",
+     "title": "日本",
      "missing": false
     },
     {

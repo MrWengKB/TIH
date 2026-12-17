@@ -3507,7 +3507,7 @@
   {
    "year": "1365年",
    "year_num": 1365,
-   "html": "<a data-lang=\"zh\" data-title=\"伯顏忽都 (元順帝皇后)\">伯颜忽都</a>皇后，<a data-lang=\"zh\" data-title=\"元朝\">元朝</a>皇后，<a data-lang=\"zh\" data-title=\"1337\">1337</a>年被册封为<a data-lang=\"zh\" data-title=\"元惠宗\">元顺帝</a>的第二任皇后（<a data-lang=\"zh\" data-title=\"1324年\">1324年</a>出生）",
+   "html": "<a data-lang=\"zh\" data-title=\"伯顏忽都 (元順帝皇后)\">伯颜忽都</a>皇后，<a data-lang=\"zh\" data-title=\"元朝\">元朝</a>皇后，1337年被册封为<a data-lang=\"zh\" data-title=\"元惠宗\">元顺帝</a>的第二任皇后（<a data-lang=\"zh\" data-title=\"1324年\">1324年</a>出生）",
    "text": "伯颜忽都皇后，元朝皇后，1337年被册封为元顺帝的第二任皇后（1324年出生）",
    "links": [
     {
@@ -3520,12 +3520,6 @@
      "text": "元朝",
      "lang": "zh",
      "title": "元朝",
-     "missing": false
-    },
-    {
-     "text": "1337",
-     "lang": "zh",
-     "title": "1337",
      "missing": false
     },
     {
