@@ -1,0 +1,6287 @@
+{
+ "date": "01-06",
+ "lang": "en",
+ "source": "https://en.wikipedia.org/wiki/January_6",
+ "fetched": "2026-12-16",
+ "events": [
+  {
+   "year": "1066",
+   "year_num": 1066,
+   "html": "Following the death of <a data-lang=\"en\" data-title=\"Edward the Confessor\">Edward the Confessor</a> on the previous day, the <a data-lang=\"en\" data-title=\"Witan\">Witan</a> meets to confirm <a data-lang=\"en\" data-title=\"Harold Godwinson\">Harold Godwinson</a> as the new King of England; Harold is crowned the same day, sparking a succession crisis that will eventually lead to the <a data-lang=\"en\" data-title=\"Norman Conquest\">Norman conquest of England</a>.",
+   "text": "Following the death of Edward the Confessor on the previous day, the Witan meets to confirm Harold Godwinson as the new King of England; Harold is crowned the same day, sparking a succession crisis that will eventually lead to the Norman conquest of England.",
+   "links": [
+    {
+     "text": "Edward the Confessor",
+     "lang": "en",
+     "title": "Edward the Confessor",
+     "missing": false
+    },
+    {
+     "text": "Witan",
+     "lang": "en",
+     "title": "Witan",
+     "missing": false
+    },
+    {
+     "text": "Harold Godwinson",
+     "lang": "en",
+     "title": "Harold Godwinson",
+     "missing": false
+    },
+    {
+     "text": "Norman conquest of England",
+     "lang": "en",
+     "title": "Norman Conquest",
+     "missing": false
+    }
+   ],
+   "group": "Pre-1600"
+  },
+  {
+   "year": "1205",
+   "year_num": 1205,
+   "html": "<a data-lang=\"en\" data-title=\"Philip of Swabia\">Philip of Swabia</a> undergoes a second coronation as <a data-lang=\"en\" data-title=\"King of the Romans\">King of the Romans</a>.",
+   "text": "Philip of Swabia undergoes a second coronation as King of the Romans.",
+   "links": [
+    {
+     "text": "Philip of Swabia",
+     "lang": "en",
+     "title": "Philip of Swabia",
+     "missing": false
+    },
+    {
+     "text": "King of the Romans",
+     "lang": "en",
+     "title": "King of the Romans",
+     "missing": false
+    }
+   ],
+   "group": "Pre-1600"
+  },
+  {
+   "year": "1322",
+   "year_num": 1322,
+   "html": "<a data-lang=\"en\" data-title=\"Stefan Dečanski\">Stephen Uroš III</a> is crowned <a data-lang=\"en\" data-title=\"Kingdom of Serbia (1217–1346)\">King of Serbia</a>, having defeated his half-brother <a data-lang=\"en\" data-title=\"Stefan Konstantin\">Stefan Konstantin</a> in battle. His son is crowned \"young king\" in the same ceremony.",
+   "text": "Stephen Uroš III is crowned King of Serbia, having defeated his half-brother Stefan Konstantin in battle. His son is crowned \"young king\" in the same ceremony.",
+   "links": [
+    {
+     "text": "Stephen Uroš III",
+     "lang": "en",
+     "title": "Stefan Dečanski",
+     "missing": false
+    },
+    {
+     "text": "King of Serbia",
+     "lang": "en",
+     "title": "Kingdom of Serbia (1217–1346)",
+     "missing": false
+    },
+    {
+     "text": "Stefan Konstantin",
+     "lang": "en",
+     "title": "Stefan Konstantin",
+     "missing": false
+    }
+   ],
+   "group": "Pre-1600"
+  },
+  {
+   "year": "1355",
+   "year_num": 1355,
+   "html": "<a data-lang=\"en\" data-title=\"Charles IV, Holy Roman Emperor\">Charles IV of Bohemia</a> is crowned with the <a data-lang=\"en\" data-title=\"Iron Crown\">Iron Crown of Lombardy</a> as <a data-lang=\"en\" data-title=\"King of Italy\">King of Italy</a> in <a data-lang=\"en\" data-title=\"Milan\">Milan</a>.",
+   "text": "Charles IV of Bohemia is crowned with the Iron Crown of Lombardy as King of Italy in Milan.",
+   "links": [
+    {
+     "text": "Charles IV of Bohemia",
+     "lang": "en",
+     "title": "Charles IV, Holy Roman Emperor",
+     "missing": false
+    },
+    {
+     "text": "Iron Crown of Lombardy",
+     "lang": "en",
+     "title": "Iron Crown",
+     "missing": false
+    },
+    {
+     "text": "King of Italy",
+     "lang": "en",
+     "title": "King of Italy",
+     "missing": false
+    },
+    {
+     "text": "Milan",
+     "lang": "en",
+     "title": "Milan",
+     "missing": false
+    }
+   ],
+   "group": "Pre-1600"
+  },
+  {
+   "year": "1449",
+   "year_num": 1449,
+   "html": "<a data-lang=\"en\" data-title=\"Constantine XI Palaiologos\">Constantine XI</a> is crowned <a data-lang=\"en\" data-title=\"List of Byzantine emperors\">Byzantine Emperor</a> at <a data-lang=\"en\" data-title=\"Mystras\">Mystras</a>.",
+   "text": "Constantine XI is crowned Byzantine Emperor at Mystras.",
+   "links": [
+    {
+     "text": "Constantine XI",
+     "lang": "en",
+     "title": "Constantine XI Palaiologos",
+     "missing": false
+    },
+    {
+     "text": "Byzantine Emperor",
+     "lang": "en",
+     "title": "List of Byzantine emperors",
+     "missing": false
+    },
+    {
+     "text": "Mystras",
+     "lang": "en",
+     "title": "Mystras",
+     "missing": false
+    }
+   ],
+   "group": "Pre-1600"
+  },
+  {
+   "year": "1492",
+   "year_num": 1492,
+   "html": "The Catholic Monarchs <a data-lang=\"en\" data-title=\"Catholic Monarchs of Spain\">Ferdinand and Isabella</a> enter Granada at the conclusion of the <a data-lang=\"en\" data-title=\"Granada War\">Granada War</a>.",
+   "text": "The Catholic Monarchs Ferdinand and Isabella enter Granada at the conclusion of the Granada War.",
+   "links": [
+    {
+     "text": "Ferdinand and Isabella",
+     "lang": "en",
+     "title": "Catholic Monarchs of Spain",
+     "missing": false
+    },
+    {
+     "text": "Granada War",
+     "lang": "en",
+     "title": "Granada War",
+     "missing": false
+    }
+   ],
+   "group": "Pre-1600"
+  },
+  {
+   "year": "1536",
+   "year_num": 1536,
+   "html": "The first European school of higher learning in the Americas, <a data-lang=\"en\" data-title=\"Colegio de Santa Cruz de Tlatelolco\">Colegio de Santa Cruz de Tlatelolco</a>, is founded by Viceroy <a data-lang=\"en\" data-title=\"Antonio de Mendoza\">Antonio de Mendoza</a> and Bishop <a data-lang=\"en\" data-title=\"Juan de Zumárraga\">Juan de Zumárraga</a> in Mexico City.",
+   "text": "The first European school of higher learning in the Americas, Colegio de Santa Cruz de Tlatelolco, is founded by Viceroy Antonio de Mendoza and Bishop Juan de Zumárraga in Mexico City.",
+   "links": [
+    {
+     "text": "Colegio de Santa Cruz de Tlatelolco",
+     "lang": "en",
+     "title": "Colegio de Santa Cruz de Tlatelolco",
+     "missing": false
+    },
+    {
+     "text": "Antonio de Mendoza",
+     "lang": "en",
+     "title": "Antonio de Mendoza",
+     "missing": false
+    },
+    {
+     "text": "Juan de Zumárraga",
+     "lang": "en",
+     "title": "Juan de Zumárraga",
+     "missing": false
+    }
+   ],
+   "group": "Pre-1600"
+  },
+  {
+   "year": "1540",
+   "year_num": 1540,
+   "html": "King <a data-lang=\"en\" data-title=\"Henry VIII\">Henry VIII of England</a> marries <a data-lang=\"en\" data-title=\"Anne of Cleves\">Anne of Cleves</a>.",
+   "text": "King Henry VIII of England marries Anne of Cleves.",
+   "links": [
+    {
+     "text": "Henry VIII of England",
+     "lang": "en",
+     "title": "Henry VIII",
+     "missing": false
+    },
+    {
+     "text": "Anne of Cleves",
+     "lang": "en",
+     "title": "Anne of Cleves",
+     "missing": false
+    }
+   ],
+   "group": "Pre-1600"
+  },
+  {
+   "year": "1579",
+   "year_num": 1579,
+   "html": "The <a data-lang=\"en\" data-title=\"Union of Arras\">Union of Arras</a> unites the southern Netherlands under the <a data-lang=\"en\" data-title=\"Duke of Parma\">Duke of Parma</a> (<a data-lang=\"en\" data-title=\"Ottavio Farnese, Duke of Parma\">Ottavio Farnese</a>), governor in the name of <a data-lang=\"en\" data-title=\"Philip II of Spain\">King Philip II of Spain</a>.",
+   "text": "The Union of Arras unites the southern Netherlands under the Duke of Parma (Ottavio Farnese), governor in the name of King Philip II of Spain.",
+   "links": [
+    {
+     "text": "Union of Arras",
+     "lang": "en",
+     "title": "Union of Arras",
+     "missing": false
+    },
+    {
+     "text": "Duke of Parma",
+     "lang": "en",
+     "title": "Duke of Parma",
+     "missing": false
+    },
+    {
+     "text": "Ottavio Farnese",
+     "lang": "en",
+     "title": "Ottavio Farnese, Duke of Parma",
+     "missing": false
+    },
+    {
+     "text": "King Philip II of Spain",
+     "lang": "en",
+     "title": "Philip II of Spain",
+     "missing": false
+    }
+   ],
+   "group": "Pre-1600"
+  },
+  {
+   "year": "1641",
+   "year_num": 1641,
+   "html": "<a data-lang=\"en\" data-title=\"Arauco War\">Arauco War</a>: The first <a data-lang=\"en\" data-title=\"Parliament of Quillín\">Parliament of Quillín</a> is celebrated, putting a temporary hold on hostilities between <a data-lang=\"en\" data-title=\"Mapuche\">Mapuches</a> and Spanish in Chile.",
+   "text": "Arauco War: The first Parliament of Quillín is celebrated, putting a temporary hold on hostilities between Mapuches and Spanish in Chile.",
+   "links": [
+    {
+     "text": "Arauco War",
+     "lang": "en",
+     "title": "Arauco War",
+     "missing": false
+    },
+    {
+     "text": "Parliament of Quillín",
+     "lang": "en",
+     "title": "Parliament of Quillín",
+     "missing": false
+    },
+    {
+     "text": "Mapuches",
+     "lang": "en",
+     "title": "Mapuche",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1661",
+   "year_num": 1661,
+   "html": "<a data-lang=\"en\" data-title=\"Stuart Restoration\">English Restoration</a>: The <a data-lang=\"en\" data-title=\"Fifth Monarchists\">Fifth Monarchists</a> unsuccessfully attempt to seize control of <a data-lang=\"en\" data-title=\"London\">London</a>, England. The revolt is suppressed after a few days.",
+   "text": "English Restoration: The Fifth Monarchists unsuccessfully attempt to seize control of London, England. The revolt is suppressed after a few days.",
+   "links": [
+    {
+     "text": "English Restoration",
+     "lang": "en",
+     "title": "Stuart Restoration",
+     "missing": false
+    },
+    {
+     "text": "Fifth Monarchists",
+     "lang": "en",
+     "title": "Fifth Monarchists",
+     "missing": false
+    },
+    {
+     "text": "London",
+     "lang": "en",
+     "title": "London",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1721",
+   "year_num": 1721,
+   "html": "The Committee of Inquiry on the <a data-lang=\"en\" data-title=\"South Sea Company\">South Sea Bubble</a> publishes its findings, revealing details of fraud among company directors and corrupt politicians.",
+   "text": "The Committee of Inquiry on the South Sea Bubble publishes its findings, revealing details of fraud among company directors and corrupt politicians.",
+   "links": [
+    {
+     "text": "South Sea Bubble",
+     "lang": "en",
+     "title": "South Sea Company",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1724",
+   "year_num": 1724,
+   "html": "<a data-lang=\"en\" data-title=\"Sie werden aus Saba alle kommen, BWV 65\">Sie werden aus Saba alle kommen, BWV 65</a>, a <a data-lang=\"en\" data-title=\"Bach cantata\">Bach cantata</a>, for <a data-lang=\"en\" data-title=\"Epiphany (holiday)\">Epiphany</a>, is performed the first time.",
+   "text": "Sie werden aus Saba alle kommen, BWV 65, a Bach cantata, for Epiphany, is performed the first time.",
+   "links": [
+    {
+     "text": "Sie werden aus Saba alle kommen, BWV 65",
+     "lang": "en",
+     "title": "Sie werden aus Saba alle kommen, BWV 65",
+     "missing": false
+    },
+    {
+     "text": "Bach cantata",
+     "lang": "en",
+     "title": "Bach cantata",
+     "missing": false
+    },
+    {
+     "text": "Epiphany",
+     "lang": "en",
+     "title": "Epiphany (holiday)",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1725",
+   "year_num": 1725,
+   "html": "<a data-lang=\"en\" data-title=\"Johann Sebastian Bach\">J. S. Bach</a> leads the first performance of <a data-lang=\"en\" data-title=\"Liebster Immanuel, Herzog der Frommen, BWV 123\">Liebster Immanuel, Herzog der Frommen, BWV 123</a>, a <a data-lang=\"en\" data-title=\"Chorale cantata cycle\">chorale cantata</a> for <a data-lang=\"en\" data-title=\"Epiphany (holiday)\">Epiphany</a>.",
+   "text": "J. S. Bach leads the first performance of Liebster Immanuel, Herzog der Frommen, BWV 123, a chorale cantata for Epiphany.",
+   "links": [
+    {
+     "text": "J. S. Bach",
+     "lang": "en",
+     "title": "Johann Sebastian Bach",
+     "missing": false
+    },
+    {
+     "text": "Liebster Immanuel, Herzog der Frommen, BWV 123",
+     "lang": "en",
+     "title": "Liebster Immanuel, Herzog der Frommen, BWV 123",
+     "missing": false
+    },
+    {
+     "text": "chorale cantata",
+     "lang": "en",
+     "title": "Chorale cantata cycle",
+     "missing": false
+    },
+    {
+     "text": "Epiphany",
+     "lang": "en",
+     "title": "Epiphany (holiday)",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1781",
+   "year_num": 1781,
+   "html": "In the <a data-lang=\"en\" data-title=\"Battle of Jersey\">Battle of Jersey</a>, the British defeat the last attempt by France to invade Jersey in the <a data-lang=\"en\" data-title=\"Channel Islands\">Channel Islands</a>.",
+   "text": "In the Battle of Jersey, the British defeat the last attempt by France to invade Jersey in the Channel Islands.",
+   "links": [
+    {
+     "text": "Battle of Jersey",
+     "lang": "en",
+     "title": "Battle of Jersey",
+     "missing": false
+    },
+    {
+     "text": "Channel Islands",
+     "lang": "en",
+     "title": "Channel Islands",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1809",
+   "year_num": 1809,
+   "html": "Combined British, Portuguese and colonial Brazilian forces begin the <a data-lang=\"en\" data-title=\"Portuguese conquest of French Guiana\">Invasion of Cayenne</a> during the <a data-lang=\"en\" data-title=\"Napoleonic Wars\">Napoleonic Wars</a>.",
+   "text": "Combined British, Portuguese and colonial Brazilian forces begin the Invasion of Cayenne during the Napoleonic Wars.",
+   "links": [
+    {
+     "text": "Invasion of Cayenne",
+     "lang": "en",
+     "title": "Portuguese conquest of French Guiana",
+     "missing": false
+    },
+    {
+     "text": "Napoleonic Wars",
+     "lang": "en",
+     "title": "Napoleonic Wars",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1838",
+   "year_num": 1838,
+   "html": "<a data-lang=\"en\" data-title=\"Alfred Vail\">Alfred Vail</a> and colleagues demonstrate a <a data-lang=\"en\" data-title=\"Telegraphy\">telegraph</a> system using dots and dashes (this is the forerunner of <a data-lang=\"en\" data-title=\"Morse code\">Morse code</a>).",
+   "text": "Alfred Vail and colleagues demonstrate a telegraph system using dots and dashes (this is the forerunner of Morse code).",
+   "links": [
+    {
+     "text": "Alfred Vail",
+     "lang": "en",
+     "title": "Alfred Vail",
+     "missing": false
+    },
+    {
+     "text": "telegraph",
+     "lang": "en",
+     "title": "Telegraphy",
+     "missing": false
+    },
+    {
+     "text": "Morse code",
+     "lang": "en",
+     "title": "Morse code",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1839",
+   "year_num": 1839,
+   "html": "The <a data-lang=\"en\" data-title=\"Night of the Big Wind\">Night of the Big Wind</a>, the most damaging storm in 300 years, sweeps across Ireland, damaging or destroying more than 20% of the houses in <a data-lang=\"en\" data-title=\"Dublin\">Dublin</a>.",
+   "text": "The Night of the Big Wind, the most damaging storm in 300 years, sweeps across Ireland, damaging or destroying more than 20% of the houses in Dublin.",
+   "links": [
+    {
+     "text": "Night of the Big Wind",
+     "lang": "en",
+     "title": "Night of the Big Wind",
+     "missing": false
+    },
+    {
+     "text": "Dublin",
+     "lang": "en",
+     "title": "Dublin",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1900",
+   "year_num": 1900,
+   "html": "<a data-lang=\"en\" data-title=\"Second Boer War\">Second Boer War</a>: Having already <a data-lang=\"en\" data-title=\"Siege of Ladysmith\">besieged</a> the fortress at <a data-lang=\"en\" data-title=\"Ladysmith, KwaZulu-Natal\">Ladysmith</a>, <a data-lang=\"en\" data-title=\"Boer\">Boer</a> forces attack it, but are driven back by <a data-lang=\"en\" data-title=\"United Kingdom of Great Britain and Ireland\">British</a> defenders.",
+   "text": "Second Boer War: Having already besieged the fortress at Ladysmith, Boer forces attack it, but are driven back by British defenders.",
+   "links": [
+    {
+     "text": "Second Boer War",
+     "lang": "en",
+     "title": "Second Boer War",
+     "missing": false
+    },
+    {
+     "text": "besieged",
+     "lang": "en",
+     "title": "Siege of Ladysmith",
+     "missing": false
+    },
+    {
+     "text": "Ladysmith",
+     "lang": "en",
+     "title": "Ladysmith, KwaZulu-Natal",
+     "missing": false
+    },
+    {
+     "text": "Boer",
+     "lang": "en",
+     "title": "Boer",
+     "missing": false
+    },
+    {
+     "text": "British",
+     "lang": "en",
+     "title": "United Kingdom of Great Britain and Ireland",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1912",
+   "year_num": 1912,
+   "html": "<a data-lang=\"en\" data-title=\"New Mexico\">New Mexico</a> is admitted to the Union as the 47th <a data-lang=\"en\" data-title=\"U.S. state\">U.S. state</a>.",
+   "text": "New Mexico is admitted to the Union as the 47th U.S. state.",
+   "links": [
+    {
+     "text": "New Mexico",
+     "lang": "en",
+     "title": "New Mexico",
+     "missing": false
+    },
+    {
+     "text": "U.S. state",
+     "lang": "en",
+     "title": "U.S. state",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1912",
+   "year_num": 1912,
+   "html": "German <a data-lang=\"en\" data-title=\"Geophysics\">geophysicist</a> <a data-lang=\"en\" data-title=\"Alfred Wegener\">Alfred Wegener</a> first presents his theory of <a data-lang=\"en\" data-title=\"Continental drift\">continental drift</a>.",
+   "text": "German geophysicist Alfred Wegener first presents his theory of continental drift.",
+   "links": [
+    {
+     "text": "geophysicist",
+     "lang": "en",
+     "title": "Geophysics",
+     "missing": false
+    },
+    {
+     "text": "Alfred Wegener",
+     "lang": "en",
+     "title": "Alfred Wegener",
+     "missing": false
+    },
+    {
+     "text": "continental drift",
+     "lang": "en",
+     "title": "Continental drift",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1929",
+   "year_num": 1929,
+   "html": "King <a data-lang=\"en\" data-title=\"Alexander I of Yugoslavia\">Alexander of the Serbs, Croats and Slovenes</a> suspends <a data-lang=\"en\" data-title=\"Kingdom of Yugoslavia\">his country</a>'s constitution, starting the <a data-lang=\"en\" data-title=\"6 January Dictatorship\">January 6th Dictatorship</a>.",
+   "text": "King Alexander of the Serbs, Croats and Slovenes suspends his country's constitution, starting the January 6th Dictatorship.",
+   "links": [
+    {
+     "text": "Alexander of the Serbs, Croats and Slovenes",
+     "lang": "en",
+     "title": "Alexander I of Yugoslavia",
+     "missing": false
+    },
+    {
+     "text": "his country",
+     "lang": "en",
+     "title": "Kingdom of Yugoslavia",
+     "missing": false
+    },
+    {
+     "text": "January 6th Dictatorship",
+     "lang": "en",
+     "title": "6 January Dictatorship",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1929",
+   "year_num": 1929,
+   "html": "<a data-lang=\"en\" data-title=\"Mother Teresa\">Mother Teresa</a> arrives by sea in <a data-lang=\"en\" data-title=\"Kolkata\">Calcutta</a>, India, to begin her work among India's poorest and sick people.",
+   "text": "Mother Teresa arrives by sea in Calcutta, India, to begin her work among India's poorest and sick people.",
+   "links": [
+    {
+     "text": "Mother Teresa",
+     "lang": "en",
+     "title": "Mother Teresa",
+     "missing": false
+    },
+    {
+     "text": "Calcutta",
+     "lang": "en",
+     "title": "Kolkata",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1941",
+   "year_num": 1941,
+   "html": "United States President <a data-lang=\"en\" data-title=\"Franklin D. Roosevelt\">Franklin D. Roosevelt</a> delivers his <a data-lang=\"en\" data-title=\"Four Freedoms\">Four Freedoms</a> speech in the <a data-lang=\"en\" data-title=\"State of the Union\">State of the Union address</a>.",
+   "text": "United States President Franklin D. Roosevelt delivers his Four Freedoms speech in the State of the Union address.",
+   "links": [
+    {
+     "text": "Franklin D. Roosevelt",
+     "lang": "en",
+     "title": "Franklin D. Roosevelt",
+     "missing": false
+    },
+    {
+     "text": "Four Freedoms",
+     "lang": "en",
+     "title": "Four Freedoms",
+     "missing": false
+    },
+    {
+     "text": "State of the Union address",
+     "lang": "en",
+     "title": "State of the Union",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1946",
+   "year_num": 1946,
+   "html": "The <a data-lang=\"en\" data-title=\"1946 North Vietnamese legislative election\">first general election</a> ever in <a data-lang=\"en\" data-title=\"Vietnam\">Vietnam</a> is held.",
+   "text": "The first general election ever in Vietnam is held.",
+   "links": [
+    {
+     "text": "first general election",
+     "lang": "en",
+     "title": "1946 North Vietnamese legislative election",
+     "missing": false
+    },
+    {
+     "text": "Vietnam",
+     "lang": "en",
+     "title": "Vietnam",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1947",
+   "year_num": 1947,
+   "html": "<a data-lang=\"en\" data-title=\"Pan Am\">Pan American Airlines</a> becomes the first commercial airline to offer a <a data-lang=\"en\" data-title=\"Round-the-world ticket\">round-the-world ticket</a>.",
+   "text": "Pan American Airlines becomes the first commercial airline to offer a round-the-world ticket.",
+   "links": [
+    {
+     "text": "Pan American Airlines",
+     "lang": "en",
+     "title": "Pan Am",
+     "missing": false
+    },
+    {
+     "text": "round-the-world ticket",
+     "lang": "en",
+     "title": "Round-the-world ticket",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1951",
+   "year_num": 1951,
+   "html": "<a data-lang=\"en\" data-title=\"Korean War\">Korean War</a>: Beginning of the <a data-lang=\"en\" data-title=\"Ganghwa massacre\">Ganghwa massacre</a>, in the course of which an estimated 200–1,300 South Korean communist sympathizers are slaughtered.",
+   "text": "Korean War: Beginning of the Ganghwa massacre, in the course of which an estimated 200–1,300 South Korean communist sympathizers are slaughtered.",
+   "links": [
+    {
+     "text": "Korean War",
+     "lang": "en",
+     "title": "Korean War",
+     "missing": false
+    },
+    {
+     "text": "Ganghwa massacre",
+     "lang": "en",
+     "title": "Ganghwa massacre",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1960",
+   "year_num": 1960,
+   "html": "<a data-lang=\"en\" data-title=\"National Airlines Flight 2511\">National Airlines Flight 2511</a> is destroyed in mid-air by a bomb, while en route from New York City to <a data-lang=\"en\" data-title=\"Miami\">Miami</a>.",
+   "text": "National Airlines Flight 2511 is destroyed in mid-air by a bomb, while en route from New York City to Miami.",
+   "links": [
+    {
+     "text": "National Airlines Flight 2511",
+     "lang": "en",
+     "title": "National Airlines Flight 2511",
+     "missing": false
+    },
+    {
+     "text": "Miami",
+     "lang": "en",
+     "title": "Miami",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1960",
+   "year_num": 1960,
+   "html": "The <a data-lang=\"en\" data-title=\"Associations Law\">Associations Law</a> comes into force in <a data-lang=\"en\" data-title=\"Iraq\">Iraq</a>, allowing registration of political parties.",
+   "text": "The Associations Law comes into force in Iraq, allowing registration of political parties.",
+   "links": [
+    {
+     "text": "Associations Law",
+     "lang": "en",
+     "title": "Associations Law",
+     "missing": false
+    },
+    {
+     "text": "Iraq",
+     "lang": "en",
+     "title": "Iraq",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1967",
+   "year_num": 1967,
+   "html": "<a data-lang=\"en\" data-title=\"Vietnam War\">Vietnam War</a>: <a data-lang=\"en\" data-title=\"United States Marine Corps\">United States Marine Corps</a> and <a data-lang=\"en\" data-title=\"Army of the Republic of Vietnam\">ARVN</a> troops launch \"<a data-lang=\"en\" data-title=\"Operation Deckhouse Five\">Operation Deckhouse Five</a>\" in the <a data-lang=\"en\" data-title=\"Mekong\">Mekong</a> River delta.",
+   "text": "Vietnam War: United States Marine Corps and ARVN troops launch \"Operation Deckhouse Five\" in the Mekong River delta.",
+   "links": [
+    {
+     "text": "Vietnam War",
+     "lang": "en",
+     "title": "Vietnam War",
+     "missing": false
+    },
+    {
+     "text": "United States Marine Corps",
+     "lang": "en",
+     "title": "United States Marine Corps",
+     "missing": false
+    },
+    {
+     "text": "ARVN",
+     "lang": "en",
+     "title": "Army of the Republic of Vietnam",
+     "missing": false
+    },
+    {
+     "text": "Operation Deckhouse Five",
+     "lang": "en",
+     "title": "Operation Deckhouse Five",
+     "missing": false
+    },
+    {
+     "text": "Mekong",
+     "lang": "en",
+     "title": "Mekong",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1968",
+   "year_num": 1968,
+   "html": "<a data-lang=\"en\" data-title=\"Aeroflot Flight 1668\">Aeroflot Flight 1668</a> crashes near <a data-lang=\"en\" data-title=\"Olyokminsk\">Olyokminsk</a>, killing 45.",
+   "text": "Aeroflot Flight 1668 crashes near Olyokminsk, killing 45.",
+   "links": [
+    {
+     "text": "Aeroflot Flight 1668",
+     "lang": "en",
+     "title": "Aeroflot Flight 1668",
+     "missing": false
+    },
+    {
+     "text": "Olyokminsk",
+     "lang": "en",
+     "title": "Olyokminsk",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1969",
+   "year_num": 1969,
+   "html": "<a data-lang=\"en\" data-title=\"Allegheny Airlines Flight 737\">Allegheny Airlines Flight 737</a> crashes in <a data-lang=\"en\" data-title=\"Lafayette Township, Pennsylvania\">Lafayette Township, McKean County, Pennsylvania</a>, United States, killing 11.",
+   "text": "Allegheny Airlines Flight 737 crashes in Lafayette Township, McKean County, Pennsylvania, United States, killing 11.",
+   "links": [
+    {
+     "text": "Allegheny Airlines Flight 737",
+     "lang": "en",
+     "title": "Allegheny Airlines Flight 737",
+     "missing": false
+    },
+    {
+     "text": "Lafayette Township, McKean County, Pennsylvania",
+     "lang": "en",
+     "title": "Lafayette Township, Pennsylvania",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1974",
+   "year_num": 1974,
+   "html": "In response to the <a data-lang=\"en\" data-title=\"1973 oil crisis\">1973 oil crisis</a>, the United States implements the <a data-lang=\"en\" data-title=\"Emergency Daylight Saving Time Energy Conservation Act\">Emergency Daylight Saving Time Energy Conservation Act</a>, switching to permanent <a data-lang=\"en\" data-title=\"Daylight saving time\">daylight saving time</a> for a trial period.",
+   "text": "In response to the 1973 oil crisis, the United States implements the Emergency Daylight Saving Time Energy Conservation Act, switching to permanent daylight saving time for a trial period.",
+   "links": [
+    {
+     "text": "1973 oil crisis",
+     "lang": "en",
+     "title": "1973 oil crisis",
+     "missing": false
+    },
+    {
+     "text": "Emergency Daylight Saving Time Energy Conservation Act",
+     "lang": "en",
+     "title": "Emergency Daylight Saving Time Energy Conservation Act",
+     "missing": false
+    },
+    {
+     "text": "daylight saving time",
+     "lang": "en",
+     "title": "Daylight saving time",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1974",
+   "year_num": 1974,
+   "html": "Aeroflot Flight H-75 crashes near <a data-lang=\"en\" data-title=\"Mukachevo\">Mukachevo</a>, killing 24.",
+   "text": "Aeroflot Flight H-75 crashes near Mukachevo, killing 24.",
+   "links": [
+    {
+     "text": "Mukachevo",
+     "lang": "en",
+     "title": "Mukachevo",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1989",
+   "year_num": 1989,
+   "html": "<a data-lang=\"en\" data-title=\"Satwant Singh\">Satwant Singh</a> and <a data-lang=\"en\" data-title=\"Kehar Singh\">Kehar Singh</a> are sentenced to death for conspiracy in the <a data-lang=\"en\" data-title=\"Assassination of Indira Gandhi\">assassination</a> of Prime Minister <a data-lang=\"en\" data-title=\"Indira Gandhi\">Indira Gandhi</a>; the two men are executed the same day.",
+   "text": "Satwant Singh and Kehar Singh are sentenced to death for conspiracy in the assassination of Prime Minister Indira Gandhi; the two men are executed the same day.",
+   "links": [
+    {
+     "text": "Satwant Singh",
+     "lang": "en",
+     "title": "Satwant Singh",
+     "missing": false
+    },
+    {
+     "text": "Kehar Singh",
+     "lang": "en",
+     "title": "Kehar Singh",
+     "missing": false
+    },
+    {
+     "text": "assassination",
+     "lang": "en",
+     "title": "Assassination of Indira Gandhi",
+     "missing": false
+    },
+    {
+     "text": "Indira Gandhi",
+     "lang": "en",
+     "title": "Indira Gandhi",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1992",
+   "year_num": 1992,
+   "html": "<a data-lang=\"en\" data-title=\"President of Georgia\">President of Georgia</a> <a data-lang=\"en\" data-title=\"Zviad Gamsakhurdia\">Zviad Gamsakhurdia</a> flees the country as a result of the military <a data-lang=\"en\" data-title=\"1991–1992 Georgian coup d'état\">coup</a>.",
+   "text": "President of Georgia Zviad Gamsakhurdia flees the country as a result of the military coup.",
+   "links": [
+    {
+     "text": "President of Georgia",
+     "lang": "en",
+     "title": "President of Georgia",
+     "missing": false
+    },
+    {
+     "text": "Zviad Gamsakhurdia",
+     "lang": "en",
+     "title": "Zviad Gamsakhurdia",
+     "missing": false
+    },
+    {
+     "text": "coup",
+     "lang": "en",
+     "title": "1991–1992 Georgian coup d'état",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1993",
+   "year_num": 1993,
+   "html": "Indian <a data-lang=\"en\" data-title=\"Border Security Force\">Border Security Force</a> units <a data-lang=\"en\" data-title=\"1993 Sopore massacre\">kill 55 Kashmiri civilians</a> in <a data-lang=\"en\" data-title=\"Sopore\">Sopore</a>, <a data-lang=\"en\" data-title=\"Jammu and Kashmir (state)\">Jammu and Kashmir</a>, in revenge after militants ambushed a BSF patrol.",
+   "text": "Indian Border Security Force units kill 55 Kashmiri civilians in Sopore, Jammu and Kashmir, in revenge after militants ambushed a BSF patrol.",
+   "links": [
+    {
+     "text": "Border Security Force",
+     "lang": "en",
+     "title": "Border Security Force",
+     "missing": false
+    },
+    {
+     "text": "kill 55 Kashmiri civilians",
+     "lang": "en",
+     "title": "1993 Sopore massacre",
+     "missing": false
+    },
+    {
+     "text": "Sopore",
+     "lang": "en",
+     "title": "Sopore",
+     "missing": false
+    },
+    {
+     "text": "Jammu and Kashmir",
+     "lang": "en",
+     "title": "Jammu and Kashmir (state)",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1993",
+   "year_num": 1993,
+   "html": "Four people are killed when <a data-lang=\"en\" data-title=\"Lufthansa CityLine Flight 5634\">Lufthansa CityLine Flight 5634</a> crashes on approach to <a data-lang=\"en\" data-title=\"Paris Charles de Gaulle Airport\">Charles de Gaulle Airport</a> in <a data-lang=\"en\" data-title=\"Roissy-en-France\">Roissy-en-France</a>, France.",
+   "text": "Four people are killed when Lufthansa CityLine Flight 5634 crashes on approach to Charles de Gaulle Airport in Roissy-en-France, France.",
+   "links": [
+    {
+     "text": "Lufthansa CityLine Flight 5634",
+     "lang": "en",
+     "title": "Lufthansa CityLine Flight 5634",
+     "missing": false
+    },
+    {
+     "text": "Charles de Gaulle Airport",
+     "lang": "en",
+     "title": "Paris Charles de Gaulle Airport",
+     "missing": false
+    },
+    {
+     "text": "Roissy-en-France",
+     "lang": "en",
+     "title": "Roissy-en-France",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1994",
+   "year_num": 1994,
+   "html": "U.S. figure skater <a data-lang=\"en\" data-title=\"Nancy Kerrigan\">Nancy Kerrigan</a> is <a data-lang=\"en\" data-title=\"Assault of Nancy Kerrigan\">attacked</a> and injured by an assailant hired by her rival <a data-lang=\"en\" data-title=\"Tonya Harding\">Tonya Harding</a>'s ex-husband during the <a data-lang=\"en\" data-title=\"1994 U.S. Figure Skating Championships\">U.S. Figure Skating Championships</a>.",
+   "text": "U.S. figure skater Nancy Kerrigan is attacked and injured by an assailant hired by her rival Tonya Harding's ex-husband during the U.S. Figure Skating Championships.",
+   "links": [
+    {
+     "text": "Nancy Kerrigan",
+     "lang": "en",
+     "title": "Nancy Kerrigan",
+     "missing": false
+    },
+    {
+     "text": "attacked",
+     "lang": "en",
+     "title": "Assault of Nancy Kerrigan",
+     "missing": false
+    },
+    {
+     "text": "Tonya Harding",
+     "lang": "en",
+     "title": "Tonya Harding",
+     "missing": false
+    },
+    {
+     "text": "U.S. Figure Skating Championships",
+     "lang": "en",
+     "title": "1994 U.S. Figure Skating Championships",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1995",
+   "year_num": 1995,
+   "html": "A chemical fire in an apartment complex in <a data-lang=\"en\" data-title=\"Manila\">Manila, Philippines</a>, leads to the discovery of plans for <a data-lang=\"en\" data-title=\"Bojinka plot\">Project Bojinka</a>, a mass-terrorist attack.",
+   "text": "A chemical fire in an apartment complex in Manila, Philippines, leads to the discovery of plans for Project Bojinka, a mass-terrorist attack.",
+   "links": [
+    {
+     "text": "Manila, Philippines",
+     "lang": "en",
+     "title": "Manila",
+     "missing": false
+    },
+    {
+     "text": "Project Bojinka",
+     "lang": "en",
+     "title": "Bojinka plot",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "2005",
+   "year_num": 2005,
+   "html": "<a data-lang=\"en\" data-title=\"Edgar Ray Killen\">Edgar Ray Killen</a> is indicted for the 1964 <a data-lang=\"en\" data-title=\"Murders of Chaney, Goodman, and Schwerner\">murders of Chaney, Goodman, and Schwerner</a> during the <a data-lang=\"en\" data-title=\"Civil rights movement\">American Civil Rights Movement</a>.",
+   "text": "Edgar Ray Killen is indicted for the 1964 murders of Chaney, Goodman, and Schwerner during the American Civil Rights Movement.",
+   "links": [
+    {
+     "text": "Edgar Ray Killen",
+     "lang": "en",
+     "title": "Edgar Ray Killen",
+     "missing": false
+    },
+    {
+     "text": "murders of Chaney, Goodman, and Schwerner",
+     "lang": "en",
+     "title": "Murders of Chaney, Goodman, and Schwerner",
+     "missing": false
+    },
+    {
+     "text": "American Civil Rights Movement",
+     "lang": "en",
+     "title": "Civil rights movement",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "2005",
+   "year_num": 2005,
+   "html": "A <a data-lang=\"en\" data-title=\"Graniteville train crash\">train collision</a> in <a data-lang=\"en\" data-title=\"Graniteville, South Carolina\">Graniteville</a>, South Carolina, United States, releases about 60 tons of <a data-lang=\"en\" data-title=\"Chlorine\">chlorine</a> gas.",
+   "text": "A train collision in Graniteville, South Carolina, United States, releases about 60 tons of chlorine gas.",
+   "links": [
+    {
+     "text": "train collision",
+     "lang": "en",
+     "title": "Graniteville train crash",
+     "missing": false
+    },
+    {
+     "text": "Graniteville",
+     "lang": "en",
+     "title": "Graniteville, South Carolina",
+     "missing": false
+    },
+    {
+     "text": "chlorine",
+     "lang": "en",
+     "title": "Chlorine",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "2012",
+   "year_num": 2012,
+   "html": "Twenty-six people are killed and 63 wounded when a suicide bomber <a data-lang=\"en\" data-title=\"January 2012 al-Midan bombing\">blows himself up</a> at a police station in <a data-lang=\"en\" data-title=\"Damascus\">Damascus</a>.",
+   "text": "Twenty-six people are killed and 63 wounded when a suicide bomber blows himself up at a police station in Damascus.",
+   "links": [
+    {
+     "text": "blows himself up",
+     "lang": "en",
+     "title": "January 2012 al-Midan bombing",
+     "missing": false
+    },
+    {
+     "text": "Damascus",
+     "lang": "en",
+     "title": "Damascus",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "2017",
+   "year_num": 2017,
+   "html": "Five people are killed and six others injured in a <a data-lang=\"en\" data-title=\"Fort Lauderdale airport shooting\">mass shooting</a> at <a data-lang=\"en\" data-title=\"Fort Lauderdale–Hollywood International Airport\">Fort Lauderdale–Hollywood International Airport</a> in <a data-lang=\"en\" data-title=\"Broward County, Florida\">Broward County</a>, Florida.",
+   "text": "Five people are killed and six others injured in a mass shooting at Fort Lauderdale–Hollywood International Airport in Broward County, Florida.",
+   "links": [
+    {
+     "text": "mass shooting",
+     "lang": "en",
+     "title": "Fort Lauderdale airport shooting",
+     "missing": false
+    },
+    {
+     "text": "Fort Lauderdale–Hollywood International Airport",
+     "lang": "en",
+     "title": "Fort Lauderdale–Hollywood International Airport",
+     "missing": false
+    },
+    {
+     "text": "Broward County",
+     "lang": "en",
+     "title": "Broward County, Florida",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "2019",
+   "year_num": 2019,
+   "html": "<a data-lang=\"en\" data-title=\"Muhammad V of Kelantan\">Muhammad V of Kelantan</a> resigns as the <a data-lang=\"en\" data-title=\"King of Malaysia\">Yang di-Pertuan Agong</a> of Malaysia, becoming the first monarch to do so.",
+   "text": "Muhammad V of Kelantan resigns as the Yang di-Pertuan Agong of Malaysia, becoming the first monarch to do so.",
+   "links": [
+    {
+     "text": "Muhammad V of Kelantan",
+     "lang": "en",
+     "title": "Muhammad V of Kelantan",
+     "missing": false
+    },
+    {
+     "text": "Yang di-Pertuan Agong",
+     "lang": "en",
+     "title": "King of Malaysia",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "2021",
+   "year_num": 2021,
+   "html": "Supporters of U.S. president <a data-lang=\"en\" data-title=\"Donald Trump\">Donald Trump</a> <a data-lang=\"en\" data-title=\"January 6 United States Capitol attack\">storm the United States Capitol Building</a> to <a data-lang=\"en\" data-title=\"Attempts to overturn the 2020 United States presidential election\">disrupt</a> <a data-lang=\"en\" data-title=\"2021 United States Electoral College vote count\">certification</a> of the <a data-lang=\"en\" data-title=\"2020 United States presidential election\">2020 presidential election</a>, resulting in four deaths and evacuation of the <a data-lang=\"en\" data-title=\"United States Congress\">U.S. Congress</a>.",
+   "text": "Supporters of U.S. president Donald Trump storm the United States Capitol Building to disrupt certification of the 2020 presidential election, resulting in four deaths and evacuation of the U.S. Congress.",
+   "links": [
+    {
+     "text": "Donald Trump",
+     "lang": "en",
+     "title": "Donald Trump",
+     "missing": false
+    },
+    {
+     "text": "storm the United States Capitol Building",
+     "lang": "en",
+     "title": "January 6 United States Capitol attack",
+     "missing": false
+    },
+    {
+     "text": "disrupt",
+     "lang": "en",
+     "title": "Attempts to overturn the 2020 United States presidential election",
+     "missing": false
+    },
+    {
+     "text": "certification",
+     "lang": "en",
+     "title": "2021 United States Electoral College vote count",
+     "missing": false
+    },
+    {
+     "text": "2020 presidential election",
+     "lang": "en",
+     "title": "2020 United States presidential election",
+     "missing": false
+    },
+    {
+     "text": "U.S. Congress",
+     "lang": "en",
+     "title": "United States Congress",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "2025",
+   "year_num": 2025,
+   "html": "<a data-lang=\"en\" data-title=\"Justin Trudeau\">Justin Trudeau</a> announces his <a data-lang=\"en\" data-title=\"2024–2025 Canadian political crisis\">resignation</a> as leader of the <a data-lang=\"en\" data-title=\"Liberal Party of Canada\">Liberal Party of Canada</a> and <a data-lang=\"en\" data-title=\"Prime Minister of Canada\">Prime Minister of Canada</a> after nine years in office.",
+   "text": "Justin Trudeau announces his resignation as leader of the Liberal Party of Canada and Prime Minister of Canada after nine years in office.",
+   "links": [
+    {
+     "text": "Justin Trudeau",
+     "lang": "en",
+     "title": "Justin Trudeau",
+     "missing": false
+    },
+    {
+     "text": "resignation",
+     "lang": "en",
+     "title": "2024–2025 Canadian political crisis",
+     "missing": false
+    },
+    {
+     "text": "Liberal Party of Canada",
+     "lang": "en",
+     "title": "Liberal Party of Canada",
+     "missing": false
+    },
+    {
+     "text": "Prime Minister of Canada",
+     "lang": "en",
+     "title": "Prime Minister of Canada",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  }
+ ],
+ "births": [
+  {
+   "year": "1256",
+   "year_num": 1256,
+   "html": "<a data-lang=\"en\" data-title=\"Gertrude the Great\">Gertrude the Great</a>, <a data-lang=\"en\" data-title=\"Rheno-Flemish mysticism\">German mystic</a> (died 1302)",
+   "text": "Gertrude the Great, German mystic (died 1302)",
+   "links": [
+    {
+     "text": "Gertrude the Great",
+     "lang": "en",
+     "title": "Gertrude the Great",
+     "missing": false
+    },
+    {
+     "text": "German mystic",
+     "lang": "en",
+     "title": "Rheno-Flemish mysticism",
+     "missing": false
+    }
+   ],
+   "group": "Pre-1600"
+  },
+  {
+   "year": "1367",
+   "year_num": 1367,
+   "html": "<a data-lang=\"en\" data-title=\"Richard II of England\">Richard II of England</a> (died 1400)",
+   "text": "Richard II of England (died 1400)",
+   "links": [
+    {
+     "text": "Richard II of England",
+     "lang": "en",
+     "title": "Richard II of England",
+     "missing": false
+    }
+   ],
+   "group": "Pre-1600"
+  },
+  {
+   "year": "1384",
+   "year_num": 1384,
+   "html": "<a data-lang=\"en\" data-title=\"Edmund Holland, 4th Earl of Kent\">Edmund Holland, 4th Earl of Kent</a> (died 1408)",
+   "text": "Edmund Holland, 4th Earl of Kent (died 1408)",
+   "links": [
+    {
+     "text": "Edmund Holland, 4th Earl of Kent",
+     "lang": "en",
+     "title": "Edmund Holland, 4th Earl of Kent",
+     "missing": false
+    }
+   ],
+   "group": "Pre-1600"
+  },
+  {
+   "year": "1412",
+   "year_num": 1412,
+   "html": "<a data-lang=\"en\" data-title=\"Joan of Arc\">Joan of Arc</a>, French martyr and saint (died 1431)",
+   "text": "Joan of Arc, French martyr and saint (died 1431)",
+   "links": [
+    {
+     "text": "Joan of Arc",
+     "lang": "en",
+     "title": "Joan of Arc",
+     "missing": false
+    }
+   ],
+   "group": "Pre-1600"
+  },
+  {
+   "year": "1486",
+   "year_num": 1486,
+   "html": "<a data-lang=\"en\" data-title=\"Martin Agricola\">Martin Agricola</a>, German composer and theorist (died 1556)",
+   "text": "Martin Agricola, German composer and theorist (died 1556)",
+   "links": [
+    {
+     "text": "Martin Agricola",
+     "lang": "en",
+     "title": "Martin Agricola",
+     "missing": false
+    }
+   ],
+   "group": "Pre-1600"
+  },
+  {
+   "year": "1488",
+   "year_num": 1488,
+   "html": "<a data-lang=\"en\" data-title=\"Helius Eobanus Hessus\">Helius Eobanus Hessus</a>, German poet (died 1540)",
+   "text": "Helius Eobanus Hessus, German poet (died 1540)",
+   "links": [
+    {
+     "text": "Helius Eobanus Hessus",
+     "lang": "en",
+     "title": "Helius Eobanus Hessus",
+     "missing": false
+    }
+   ],
+   "group": "Pre-1600"
+  },
+  {
+   "year": "1493",
+   "year_num": 1493,
+   "html": "<a data-lang=\"en\" data-title=\"Olaus Petri\">Olaus Petri</a>, Swedish clergyman (died 1552)",
+   "text": "Olaus Petri, Swedish clergyman (died 1552)",
+   "links": [
+    {
+     "text": "Olaus Petri",
+     "lang": "en",
+     "title": "Olaus Petri",
+     "missing": false
+    }
+   ],
+   "group": "Pre-1600"
+  },
+  {
+   "year": "1500",
+   "year_num": 1500,
+   "html": "<a data-lang=\"en\" data-title=\"John of Ávila\">John of Ávila</a>, Spanish mystic and saint (died 1569)",
+   "text": "John of Ávila, Spanish mystic and saint (died 1569)",
+   "links": [
+    {
+     "text": "John of Ávila",
+     "lang": "en",
+     "title": "John of Ávila",
+     "missing": false
+    }
+   ],
+   "group": "Pre-1600"
+  },
+  {
+   "year": "1525",
+   "year_num": 1525,
+   "html": "<a data-lang=\"en\" data-title=\"Caspar Peucer\">Caspar Peucer</a>, German physician and scholar (died 1602)",
+   "text": "Caspar Peucer, German physician and scholar (died 1602)",
+   "links": [
+    {
+     "text": "Caspar Peucer",
+     "lang": "en",
+     "title": "Caspar Peucer",
+     "missing": false
+    }
+   ],
+   "group": "Pre-1600"
+  },
+  {
+   "year": "1538",
+   "year_num": 1538,
+   "html": "<a data-lang=\"en\" data-title=\"Jane Dormer\">Jane Dormer</a>, <a data-lang=\"en\" data-title=\"Duke of Feria\">Duchess of Feria</a> (died 1612)",
+   "text": "Jane Dormer, Duchess of Feria (died 1612)",
+   "links": [
+    {
+     "text": "Jane Dormer",
+     "lang": "en",
+     "title": "Jane Dormer",
+     "missing": false
+    },
+    {
+     "text": "Duchess of Feria",
+     "lang": "en",
+     "title": "Duke of Feria",
+     "missing": false
+    }
+   ],
+   "group": "Pre-1600"
+  },
+  {
+   "year": "1561",
+   "year_num": 1561,
+   "html": "<a data-lang=\"en\" data-title=\"Thomas Fincke\">Thomas Fincke</a>, Danish mathematician and physicist (died 1656)",
+   "text": "Thomas Fincke, Danish mathematician and physicist (died 1656)",
+   "links": [
+    {
+     "text": "Thomas Fincke",
+     "lang": "en",
+     "title": "Thomas Fincke",
+     "missing": false
+    }
+   ],
+   "group": "Pre-1600"
+  },
+  {
+   "year": "1587",
+   "year_num": 1587,
+   "html": "<a data-lang=\"en\" data-title=\"Gaspar de Guzmán, Count-Duke of Olivares\">Gaspar de Guzmán, Count-Duke of Olivares</a> (died 1645)",
+   "text": "Gaspar de Guzmán, Count-Duke of Olivares (died 1645)",
+   "links": [
+    {
+     "text": "Gaspar de Guzmán, Count-Duke of Olivares",
+     "lang": "en",
+     "title": "Gaspar de Guzmán, Count-Duke of Olivares",
+     "missing": false
+    }
+   ],
+   "group": "Pre-1600"
+  },
+  {
+   "year": "1595",
+   "year_num": 1595,
+   "html": "<a data-lang=\"en\" data-title=\"Claude Favre de Vaugelas\">Claude Favre de Vaugelas</a>, French educator and courtier (died 1650)",
+   "text": "Claude Favre de Vaugelas, French educator and courtier (died 1650)",
+   "links": [
+    {
+     "text": "Claude Favre de Vaugelas",
+     "lang": "en",
+     "title": "Claude Favre de Vaugelas",
+     "missing": false
+    }
+   ],
+   "group": "Pre-1600"
+  },
+  {
+   "year": "1617",
+   "year_num": 1617,
+   "html": "<a data-lang=\"en\" data-title=\"Christoffer Gabel\">Christoffer Gabel</a>, Danish politician (died 1673)",
+   "text": "Christoffer Gabel, Danish politician (died 1673)",
+   "links": [
+    {
+     "text": "Christoffer Gabel",
+     "lang": "en",
+     "title": "Christoffer Gabel",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1632",
+   "year_num": 1632,
+   "html": "<a data-lang=\"en\" data-title=\"Anne Hamilton, 3rd Duchess of Hamilton\">Anne Hamilton, 3rd Duchess of Hamilton</a>, Scottish peeress (died 1716)",
+   "text": "Anne Hamilton, 3rd Duchess of Hamilton, Scottish peeress (died 1716)",
+   "links": [
+    {
+     "text": "Anne Hamilton, 3rd Duchess of Hamilton",
+     "lang": "en",
+     "title": "Anne Hamilton, 3rd Duchess of Hamilton",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1655",
+   "year_num": 1655,
+   "html": "<a data-lang=\"en\" data-title=\"Eleonore Magdalene of Neuburg\">Eleonor Magdalene of Neuburg</a> (died 1720)",
+   "text": "Eleonor Magdalene of Neuburg (died 1720)",
+   "links": [
+    {
+     "text": "Eleonor Magdalene of Neuburg",
+     "lang": "en",
+     "title": "Eleonore Magdalene of Neuburg",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1673",
+   "year_num": 1673,
+   "html": "<a data-lang=\"en\" data-title=\"James Brydges, 1st Duke of Chandos\">James Brydges, 1st Duke of Chandos</a>, English academic and politician, <a data-lang=\"en\" data-title=\"Lord Lieutenant of Radnorshire\">Lord Lieutenant of Radnorshire</a> (died 1744)",
+   "text": "James Brydges, 1st Duke of Chandos, English academic and politician, Lord Lieutenant of Radnorshire (died 1744)",
+   "links": [
+    {
+     "text": "James Brydges, 1st Duke of Chandos",
+     "lang": "en",
+     "title": "James Brydges, 1st Duke of Chandos",
+     "missing": false
+    },
+    {
+     "text": "Lord Lieutenant of Radnorshire",
+     "lang": "en",
+     "title": "Lord Lieutenant of Radnorshire",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1695",
+   "year_num": 1695,
+   "html": "<a data-lang=\"en\" data-title=\"Giuseppe Sammartini\">Giuseppe Sammartini</a>, Italian <a data-lang=\"en\" data-title=\"Oboe\">oboe</a> player and composer (died 1750)",
+   "text": "Giuseppe Sammartini, Italian oboe player and composer (died 1750)",
+   "links": [
+    {
+     "text": "Giuseppe Sammartini",
+     "lang": "en",
+     "title": "Giuseppe Sammartini",
+     "missing": false
+    },
+    {
+     "text": "oboe",
+     "lang": "en",
+     "title": "Oboe",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1702",
+   "year_num": 1702,
+   "html": "<a data-lang=\"en\" data-title=\"José de Nebra\">José de Nebra</a>, Spanish composer (died 1768)",
+   "text": "José de Nebra, Spanish composer (died 1768)",
+   "links": [
+    {
+     "text": "José de Nebra",
+     "lang": "en",
+     "title": "José de Nebra",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1714",
+   "year_num": 1714,
+   "html": "<a data-lang=\"en\" data-title=\"Percivall Pott\">Percivall Pott</a>, English surgeon (died 1788)",
+   "text": "Percivall Pott, English surgeon (died 1788)",
+   "links": [
+    {
+     "text": "Percivall Pott",
+     "lang": "en",
+     "title": "Percivall Pott",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1745",
+   "year_num": 1745,
+   "html": "<a data-lang=\"en\" data-title=\"Montgolfier brothers\">Jacques-Etienne Montgolfier</a>, French co-inventor of the hot air balloon (died 1799)",
+   "text": "Jacques-Etienne Montgolfier, French co-inventor of the hot air balloon (died 1799)",
+   "links": [
+    {
+     "text": "Jacques-Etienne Montgolfier",
+     "lang": "en",
+     "title": "Montgolfier brothers",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1766",
+   "year_num": 1766,
+   "html": "<a data-lang=\"en\" data-title=\"José Gaspar Rodríguez de Francia\">José Gaspar Rodríguez de Francia</a>, Paraguayan lawyer and politician, first dictator of Paraguay (died 1840)",
+   "text": "José Gaspar Rodríguez de Francia, Paraguayan lawyer and politician, first dictator of Paraguay (died 1840)",
+   "links": [
+    {
+     "text": "José Gaspar Rodríguez de Francia",
+     "lang": "en",
+     "title": "José Gaspar Rodríguez de Francia",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1785",
+   "year_num": 1785,
+   "html": "<a data-lang=\"en\" data-title=\"Andreas Moustoxydis\">Andreas Moustoxydis</a>, Greek historian and philologist (died 1860)",
+   "text": "Andreas Moustoxydis, Greek historian and philologist (died 1860)",
+   "links": [
+    {
+     "text": "Andreas Moustoxydis",
+     "lang": "en",
+     "title": "Andreas Moustoxydis",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1793",
+   "year_num": 1793,
+   "html": "<a data-lang=\"en\" data-title=\"James Madison Porter\">James Madison Porter</a>, American lawyer and politician, 18th <a data-lang=\"en\" data-title=\"United States Secretary of War\">United States Secretary of War</a> (died 1862)",
+   "text": "James Madison Porter, American lawyer and politician, 18th United States Secretary of War (died 1862)",
+   "links": [
+    {
+     "text": "James Madison Porter",
+     "lang": "en",
+     "title": "James Madison Porter",
+     "missing": false
+    },
+    {
+     "text": "United States Secretary of War",
+     "lang": "en",
+     "title": "United States Secretary of War",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1795",
+   "year_num": 1795,
+   "html": "<a data-lang=\"en\" data-title=\"Anselme Payen\">Anselme Payen</a>, French chemist and academic (died 1871)",
+   "text": "Anselme Payen, French chemist and academic (died 1871)",
+   "links": [
+    {
+     "text": "Anselme Payen",
+     "lang": "en",
+     "title": "Anselme Payen",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1799",
+   "year_num": 1799,
+   "html": "<a data-lang=\"en\" data-title=\"Jedediah Smith\">Jedediah Smith</a>, American hunter, explorer, and author (died 1831)",
+   "text": "Jedediah Smith, American hunter, explorer, and author (died 1831)",
+   "links": [
+    {
+     "text": "Jedediah Smith",
+     "lang": "en",
+     "title": "Jedediah Smith",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1803",
+   "year_num": 1803,
+   "html": "<a data-lang=\"en\" data-title=\"Henri Herz\">Henri Herz</a>, Austrian pianist and composer (died 1888)",
+   "text": "Henri Herz, Austrian pianist and composer (died 1888)",
+   "links": [
+    {
+     "text": "Henri Herz",
+     "lang": "en",
+     "title": "Henri Herz",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1807",
+   "year_num": 1807,
+   "html": "<a data-lang=\"en\" data-title=\"Joseph Petzval\">Joseph Petzval</a>, German-Hungarian mathematician and physicist (died 1891)",
+   "text": "Joseph Petzval, German-Hungarian mathematician and physicist (died 1891)",
+   "links": [
+    {
+     "text": "Joseph Petzval",
+     "lang": "en",
+     "title": "Joseph Petzval",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1808",
+   "year_num": 1808,
+   "html": "<a data-lang=\"en\" data-title=\"Joseph Pitty Couthouy\">Joseph Pitty Couthouy</a>, American conchologist and paleontologist (died 1864)",
+   "text": "Joseph Pitty Couthouy, American conchologist and paleontologist (died 1864)",
+   "links": [
+    {
+     "text": "Joseph Pitty Couthouy",
+     "lang": "en",
+     "title": "Joseph Pitty Couthouy",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1811",
+   "year_num": 1811,
+   "html": "<a data-lang=\"en\" data-title=\"Charles Sumner\">Charles Sumner</a>, American lawyer and politician (died 1874)",
+   "text": "Charles Sumner, American lawyer and politician (died 1874)",
+   "links": [
+    {
+     "text": "Charles Sumner",
+     "lang": "en",
+     "title": "Charles Sumner",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1822",
+   "year_num": 1822,
+   "html": "<a data-lang=\"en\" data-title=\"Heinrich Schliemann\">Heinrich Schliemann</a>, German archaeologist and businessman (died 1890)",
+   "text": "Heinrich Schliemann, German archaeologist and businessman (died 1890)",
+   "links": [
+    {
+     "text": "Heinrich Schliemann",
+     "lang": "en",
+     "title": "Heinrich Schliemann",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1832",
+   "year_num": 1832,
+   "html": "<a data-lang=\"en\" data-title=\"Gustave Doré\">Gustave Doré</a>, French painter and sculptor (died 1883)",
+   "text": "Gustave Doré, French painter and sculptor (died 1883)",
+   "links": [
+    {
+     "text": "Gustave Doré",
+     "lang": "en",
+     "title": "Gustave Doré",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1838",
+   "year_num": 1838,
+   "html": "<a data-lang=\"en\" data-title=\"Max Bruch\">Max Bruch</a>, German composer and conductor (died 1920)",
+   "text": "Max Bruch, German composer and conductor (died 1920)",
+   "links": [
+    {
+     "text": "Max Bruch",
+     "lang": "en",
+     "title": "Max Bruch",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1842",
+   "year_num": 1842,
+   "html": "<a data-lang=\"en\" data-title=\"Clarence King\">Clarence King</a>, American geologist, mountaineer, and critic (died 1901)",
+   "text": "Clarence King, American geologist, mountaineer, and critic (died 1901)",
+   "links": [
+    {
+     "text": "Clarence King",
+     "lang": "en",
+     "title": "Clarence King",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1856",
+   "year_num": 1856,
+   "html": "<a data-lang=\"en\" data-title=\"Giuseppe Martucci\">Giuseppe Martucci</a>, Italian pianist, composer, and conductor (died 1909)",
+   "text": "Giuseppe Martucci, Italian pianist, composer, and conductor (died 1909)",
+   "links": [
+    {
+     "text": "Giuseppe Martucci",
+     "lang": "en",
+     "title": "Giuseppe Martucci",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1857",
+   "year_num": 1857,
+   "html": "<a data-lang=\"en\" data-title=\"Hugh Mahon\">Hugh Mahon</a>, Irish-Australian publisher and politician, 10th <a data-lang=\"en\" data-title=\"Minister for Foreign Affairs (Australia)\">Australian Minister for Foreign Affairs</a> (died 1931)",
+   "text": "Hugh Mahon, Irish-Australian publisher and politician, 10th Australian Minister for Foreign Affairs (died 1931)",
+   "links": [
+    {
+     "text": "Hugh Mahon",
+     "lang": "en",
+     "title": "Hugh Mahon",
+     "missing": false
+    },
+    {
+     "text": "Australian Minister for Foreign Affairs",
+     "lang": "en",
+     "title": "Minister for Foreign Affairs (Australia)",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1857",
+   "year_num": 1857,
+   "html": "<a data-lang=\"en\" data-title=\"William E. Russell (politician)\">William Russell</a>, American lawyer and politician, <a data-lang=\"en\" data-title=\"Governor of Massachusetts\">Governor of Massachusetts</a> (died 1896)",
+   "text": "William Russell, American lawyer and politician, Governor of Massachusetts (died 1896)",
+   "links": [
+    {
+     "text": "William Russell",
+     "lang": "en",
+     "title": "William E. Russell (politician)",
+     "missing": false
+    },
+    {
+     "text": "Governor of Massachusetts",
+     "lang": "en",
+     "title": "Governor of Massachusetts",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1859",
+   "year_num": 1859,
+   "html": "<a data-lang=\"en\" data-title=\"Samuel Alexander\">Samuel Alexander</a>, Australian-English philosopher and academic (died 1938)",
+   "text": "Samuel Alexander, Australian-English philosopher and academic (died 1938)",
+   "links": [
+    {
+     "text": "Samuel Alexander",
+     "lang": "en",
+     "title": "Samuel Alexander",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1860",
+   "year_num": 1860,
+   "html": "<a data-lang=\"en\" data-title=\"Morton Selten\">Morton Selten</a>, British actor (died 1939)",
+   "text": "Morton Selten, British actor (died 1939)",
+   "links": [
+    {
+     "text": "Morton Selten",
+     "lang": "en",
+     "title": "Morton Selten",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1861",
+   "year_num": 1861,
+   "html": "<a data-lang=\"en\" data-title=\"Victor Horta\">Victor Horta</a>, Belgian architect, designed <a data-lang=\"en\" data-title=\"Hôtel van Eetvelde\">Hôtel van Eetvelde</a> (died 1947)",
+   "text": "Victor Horta, Belgian architect, designed Hôtel van Eetvelde (died 1947)",
+   "links": [
+    {
+     "text": "Victor Horta",
+     "lang": "en",
+     "title": "Victor Horta",
+     "missing": false
+    },
+    {
+     "text": "Hôtel van Eetvelde",
+     "lang": "en",
+     "title": "Hôtel van Eetvelde",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1861",
+   "year_num": 1861,
+   "html": "<a data-lang=\"en\" data-title=\"George Exton Lloyd\">George Lloyd</a>, English-Canadian bishop and theologian (died 1940)",
+   "text": "George Lloyd, English-Canadian bishop and theologian (died 1940)",
+   "links": [
+    {
+     "text": "George Lloyd",
+     "lang": "en",
+     "title": "George Exton Lloyd",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1870",
+   "year_num": 1870,
+   "html": "<a data-lang=\"en\" data-title=\"Gustav Bauer\">Gustav Bauer</a>, German journalist and politician, 11th <a data-lang=\"en\" data-title=\"Chancellor of Germany\">Chancellor of Germany</a> (died 1944)",
+   "text": "Gustav Bauer, German journalist and politician, 11th Chancellor of Germany (died 1944)",
+   "links": [
+    {
+     "text": "Gustav Bauer",
+     "lang": "en",
+     "title": "Gustav Bauer",
+     "missing": false
+    },
+    {
+     "text": "Chancellor of Germany",
+     "lang": "en",
+     "title": "Chancellor of Germany",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1872",
+   "year_num": 1872,
+   "html": "<a data-lang=\"en\" data-title=\"Alexander Scriabin\">Alexander Scriabin</a>, Russian pianist and composer (died 1915)",
+   "text": "Alexander Scriabin, Russian pianist and composer (died 1915)",
+   "links": [
+    {
+     "text": "Alexander Scriabin",
+     "lang": "en",
+     "title": "Alexander Scriabin",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1874",
+   "year_num": 1874,
+   "html": "<a data-lang=\"en\" data-title=\"Fred Niblo\">Fred Niblo</a>, American actor, director, and producer (died 1948)",
+   "text": "Fred Niblo, American actor, director, and producer (died 1948)",
+   "links": [
+    {
+     "text": "Fred Niblo",
+     "lang": "en",
+     "title": "Fred Niblo",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1878",
+   "year_num": 1878,
+   "html": "<a data-lang=\"en\" data-title=\"Adeline Genée\">Adeline Genée</a>, Danish-born British ballerina (died 1970)",
+   "text": "Adeline Genée, Danish-born British ballerina (died 1970)",
+   "links": [
+    {
+     "text": "Adeline Genée",
+     "lang": "en",
+     "title": "Adeline Genée",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1878",
+   "year_num": 1878,
+   "html": "<a data-lang=\"en\" data-title=\"Carl Sandburg\">Carl Sandburg</a>, American poet and historian (died 1967)",
+   "text": "Carl Sandburg, American poet and historian (died 1967)",
+   "links": [
+    {
+     "text": "Carl Sandburg",
+     "lang": "en",
+     "title": "Carl Sandburg",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1880",
+   "year_num": 1880,
+   "html": "<a data-lang=\"en\" data-title=\"Tom Mix\">Tom Mix</a>, American cowboy and actor (died 1940)",
+   "text": "Tom Mix, American cowboy and actor (died 1940)",
+   "links": [
+    {
+     "text": "Tom Mix",
+     "lang": "en",
+     "title": "Tom Mix",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1881",
+   "year_num": 1881,
+   "html": "<a data-lang=\"en\" data-title=\"Ion Minulescu\">Ion Minulescu</a>, Romanian author, poet, and critic (died 1944)",
+   "text": "Ion Minulescu, Romanian author, poet, and critic (died 1944)",
+   "links": [
+    {
+     "text": "Ion Minulescu",
+     "lang": "en",
+     "title": "Ion Minulescu",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1882",
+   "year_num": 1882,
+   "html": "<a data-lang=\"en\" data-title=\"Fan Noli\">Fan S. Noli</a>, Albanian-American bishop and politician, 13th <a data-lang=\"en\" data-title=\"Prime Minister of Albania\">Prime Minister of Albania</a> (died 1965)",
+   "text": "Fan S. Noli, Albanian-American bishop and politician, 13th Prime Minister of Albania (died 1965)",
+   "links": [
+    {
+     "text": "Fan S. Noli",
+     "lang": "en",
+     "title": "Fan Noli",
+     "missing": false
+    },
+    {
+     "text": "Prime Minister of Albania",
+     "lang": "en",
+     "title": "Prime Minister of Albania",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1882",
+   "year_num": 1882,
+   "html": "<a data-lang=\"en\" data-title=\"Sam Rayburn\">Sam Rayburn</a>, American lawyer and politician, 48th <a data-lang=\"en\" data-title=\"Speaker of the United States House of Representatives\">Speaker of the United States House of Representatives</a> (died 1961)",
+   "text": "Sam Rayburn, American lawyer and politician, 48th Speaker of the United States House of Representatives (died 1961)",
+   "links": [
+    {
+     "text": "Sam Rayburn",
+     "lang": "en",
+     "title": "Sam Rayburn",
+     "missing": false
+    },
+    {
+     "text": "Speaker of the United States House of Representatives",
+     "lang": "en",
+     "title": "Speaker of the United States House of Representatives",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1883",
+   "year_num": 1883,
+   "html": "<a data-lang=\"en\" data-title=\"Kahlil Gibran\">Kahlil Gibran</a>, Lebanese-American poet, painter, and philosopher (died 1931)",
+   "text": "Kahlil Gibran, Lebanese-American poet, painter, and philosopher (died 1931)",
+   "links": [
+    {
+     "text": "Kahlil Gibran",
+     "lang": "en",
+     "title": "Kahlil Gibran",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1889",
+   "year_num": 1889,
+   "html": "<a data-lang=\"en\" data-title=\"Dida Dederding\">Dida Dederding</a>, Danish doctor and academic (died 1955)",
+   "text": "Dida Dederding, Danish doctor and academic (died 1955)",
+   "links": [
+    {
+     "text": "Dida Dederding",
+     "lang": "en",
+     "title": "Dida Dederding",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1891",
+   "year_num": 1891,
+   "html": "<a data-lang=\"en\" data-title=\"Ted McDonald\">Ted McDonald</a>, Australian cricketer (died 1937)",
+   "text": "Ted McDonald, Australian cricketer (died 1937)",
+   "links": [
+    {
+     "text": "Ted McDonald",
+     "lang": "en",
+     "title": "Ted McDonald",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1898",
+   "year_num": 1898,
+   "html": "<a data-lang=\"en\" data-title=\"James Fitzmaurice (pilot)\">James Fitzmaurice</a>, Irish soldier and pilot (died 1965)",
+   "text": "James Fitzmaurice, Irish soldier and pilot (died 1965)",
+   "links": [
+    {
+     "text": "James Fitzmaurice",
+     "lang": "en",
+     "title": "James Fitzmaurice (pilot)",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1899",
+   "year_num": 1899,
+   "html": "<a data-lang=\"en\" data-title=\"Heinrich Nordhoff\">Heinrich Nordhoff</a>, German engineer (died 1968)",
+   "text": "Heinrich Nordhoff, German engineer (died 1968)",
+   "links": [
+    {
+     "text": "Heinrich Nordhoff",
+     "lang": "en",
+     "title": "Heinrich Nordhoff",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1900",
+   "year_num": 1900,
+   "html": "<a data-lang=\"en\" data-title=\"Maria of Yugoslavia\">Maria of Yugoslavia</a>, Queen of Yugoslavia (died 1961)",
+   "text": "Maria of Yugoslavia, Queen of Yugoslavia (died 1961)",
+   "links": [
+    {
+     "text": "Maria of Yugoslavia",
+     "lang": "en",
+     "title": "Maria of Yugoslavia",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1903",
+   "year_num": 1903,
+   "html": "<a data-lang=\"en\" data-title=\"Maurice Abravanel\">Maurice Abravanel</a>, Greek-American pianist and conductor (died 1993)",
+   "text": "Maurice Abravanel, Greek-American pianist and conductor (died 1993)",
+   "links": [
+    {
+     "text": "Maurice Abravanel",
+     "lang": "en",
+     "title": "Maurice Abravanel",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1910",
+   "year_num": 1910,
+   "html": "<a data-lang=\"en\" data-title=\"Kid Chocolate\">Kid Chocolate</a>, Cuban boxer (died 1988)",
+   "text": "Kid Chocolate, Cuban boxer (died 1988)",
+   "links": [
+    {
+     "text": "Kid Chocolate",
+     "lang": "en",
+     "title": "Kid Chocolate",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1910",
+   "year_num": 1910,
+   "html": "<a data-lang=\"en\" data-title=\"Wright Morris\">Wright Morris</a>, American author and photographer (died 1998)",
+   "text": "Wright Morris, American author and photographer (died 1998)",
+   "links": [
+    {
+     "text": "Wright Morris",
+     "lang": "en",
+     "title": "Wright Morris",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1912",
+   "year_num": 1912,
+   "html": "<a data-lang=\"en\" data-title=\"Jacques Ellul\">Jacques Ellul</a>, French philosopher and critic (died 1994)",
+   "text": "Jacques Ellul, French philosopher and critic (died 1994)",
+   "links": [
+    {
+     "text": "Jacques Ellul",
+     "lang": "en",
+     "title": "Jacques Ellul",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1912",
+   "year_num": 1912,
+   "html": "<a data-lang=\"en\" data-title=\"Danny Thomas\">Danny Thomas</a>, American actor, comedian, producer, and humanitarian (died 1991)",
+   "text": "Danny Thomas, American actor, comedian, producer, and humanitarian (died 1991)",
+   "links": [
+    {
+     "text": "Danny Thomas",
+     "lang": "en",
+     "title": "Danny Thomas",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1913",
+   "year_num": 1913,
+   "html": "<a data-lang=\"en\" data-title=\"Edward Gierek\">Edward Gierek</a>, Polish lawyer and politician (died 2001)",
+   "text": "Edward Gierek, Polish lawyer and politician (died 2001)",
+   "links": [
+    {
+     "text": "Edward Gierek",
+     "lang": "en",
+     "title": "Edward Gierek",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1913",
+   "year_num": 1913,
+   "html": "<a data-lang=\"en\" data-title=\"Loretta Young\">Loretta Young</a>, American actress (died 2000)",
+   "text": "Loretta Young, American actress (died 2000)",
+   "links": [
+    {
+     "text": "Loretta Young",
+     "lang": "en",
+     "title": "Loretta Young",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1914",
+   "year_num": 1914,
+   "html": "<a data-lang=\"en\" data-title=\"Godfrey Edward Arnold\">Godfrey Edward Arnold</a>, Austrian-American physician and academic (died 1989)",
+   "text": "Godfrey Edward Arnold, Austrian-American physician and academic (died 1989)",
+   "links": [
+    {
+     "text": "Godfrey Edward Arnold",
+     "lang": "en",
+     "title": "Godfrey Edward Arnold",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1915",
+   "year_num": 1915,
+   "html": "<a data-lang=\"en\" data-title=\"Don Edwards\">Don Edwards</a>, American soldier, lawyer, and politician (died 2015)",
+   "text": "Don Edwards, American soldier, lawyer, and politician (died 2015)",
+   "links": [
+    {
+     "text": "Don Edwards",
+     "lang": "en",
+     "title": "Don Edwards",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1915",
+   "year_num": 1915,
+   "html": "<a data-lang=\"en\" data-title=\"John C. Lilly\">John C. Lilly</a>, American psychoanalyst, physician, and philosopher (died 2001)",
+   "text": "John C. Lilly, American psychoanalyst, physician, and philosopher (died 2001)",
+   "links": [
+    {
+     "text": "John C. Lilly",
+     "lang": "en",
+     "title": "John C. Lilly",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1915",
+   "year_num": 1915,
+   "html": "<a data-lang=\"en\" data-title=\"Alan Watts\">Alan Watts</a>, English-American philosopher and author (died 1973)",
+   "text": "Alan Watts, English-American philosopher and author (died 1973)",
+   "links": [
+    {
+     "text": "Alan Watts",
+     "lang": "en",
+     "title": "Alan Watts",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1916",
+   "year_num": 1916,
+   "html": "<a data-lang=\"en\" data-title=\"Pak Mok-wol\">Park Mok-wol</a>, influential Korean poet and academic (died 1978)",
+   "text": "Park Mok-wol, influential Korean poet and academic (died 1978)",
+   "links": [
+    {
+     "text": "Park Mok-wol",
+     "lang": "en",
+     "title": "Pak Mok-wol",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1917",
+   "year_num": 1917,
+   "html": "<a data-lang=\"en\" data-title=\"Koo Chen-fu\">Koo Chen-fu</a>, Taiwanese businessman and diplomat (died 2005)",
+   "text": "Koo Chen-fu, Taiwanese businessman and diplomat (died 2005)",
+   "links": [
+    {
+     "text": "Koo Chen-fu",
+     "lang": "en",
+     "title": "Koo Chen-fu",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1920",
+   "year_num": 1920,
+   "html": "<a data-lang=\"en\" data-title=\"Henry Corden\">Henry Corden</a>, Canadian-born American actor (died 2005)",
+   "text": "Henry Corden, Canadian-born American actor (died 2005)",
+   "links": [
+    {
+     "text": "Henry Corden",
+     "lang": "en",
+     "title": "Henry Corden",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1920",
+   "year_num": 1920,
+   "html": "<a data-lang=\"en\" data-title=\"John Maynard Smith\">John Maynard Smith</a>, English biologist and geneticist (died 2004)",
+   "text": "John Maynard Smith, English biologist and geneticist (died 2004)",
+   "links": [
+    {
+     "text": "John Maynard Smith",
+     "lang": "en",
+     "title": "John Maynard Smith",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1920",
+   "year_num": 1920,
+   "html": "<a data-lang=\"en\" data-title=\"Sun Myung Moon\">Sun Myung Moon</a>, Korean religious leader; founder of the <a data-lang=\"en\" data-title=\"Unification Church\">Unification Church</a> (died 2012)",
+   "text": "Sun Myung Moon, Korean religious leader; founder of the Unification Church (died 2012)",
+   "links": [
+    {
+     "text": "Sun Myung Moon",
+     "lang": "en",
+     "title": "Sun Myung Moon",
+     "missing": false
+    },
+    {
+     "text": "Unification Church",
+     "lang": "en",
+     "title": "Unification Church",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1920",
+   "year_num": 1920,
+   "html": "<a data-lang=\"en\" data-title=\"Early Wynn\">Early Wynn</a>, American baseball player, coach, and sportscaster (died 1999)",
+   "text": "Early Wynn, American baseball player, coach, and sportscaster (died 1999)",
+   "links": [
+    {
+     "text": "Early Wynn",
+     "lang": "en",
+     "title": "Early Wynn",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1921",
+   "year_num": 1921,
+   "html": "<a data-lang=\"en\" data-title=\"Marianne Grunberg-Manago\">Marianne Grunberg-Manago</a>, Russian-French biochemist and academic (died 2013)",
+   "text": "Marianne Grunberg-Manago, Russian-French biochemist and academic (died 2013)",
+   "links": [
+    {
+     "text": "Marianne Grunberg-Manago",
+     "lang": "en",
+     "title": "Marianne Grunberg-Manago",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1921",
+   "year_num": 1921,
+   "html": "<a data-lang=\"en\" data-title=\"Cary Middlecoff\">Cary Middlecoff</a>, American golfer and sportscaster (died 1998)",
+   "text": "Cary Middlecoff, American golfer and sportscaster (died 1998)",
+   "links": [
+    {
+     "text": "Cary Middlecoff",
+     "lang": "en",
+     "title": "Cary Middlecoff",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1923",
+   "year_num": 1923,
+   "html": "<a data-lang=\"en\" data-title=\"Vladimir Kazantsev (athlete)\">Vladimir Kazantsev</a>, Russian runner (died 2007)",
+   "text": "Vladimir Kazantsev, Russian runner (died 2007)",
+   "links": [
+    {
+     "text": "Vladimir Kazantsev",
+     "lang": "en",
+     "title": "Vladimir Kazantsev (athlete)",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1923",
+   "year_num": 1923,
+   "html": "<a data-lang=\"en\" data-title=\"Norman Kirk\">Norman Kirk</a>, New Zealand engineer and politician, 29th <a data-lang=\"en\" data-title=\"Prime Minister of New Zealand\">Prime Minister of New Zealand</a> (died 1974)",
+   "text": "Norman Kirk, New Zealand engineer and politician, 29th Prime Minister of New Zealand (died 1974)",
+   "links": [
+    {
+     "text": "Norman Kirk",
+     "lang": "en",
+     "title": "Norman Kirk",
+     "missing": false
+    },
+    {
+     "text": "Prime Minister of New Zealand",
+     "lang": "en",
+     "title": "Prime Minister of New Zealand",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1923",
+   "year_num": 1923,
+   "html": "<a data-lang=\"en\" data-title=\"Jacobo Timerman\">Jacobo Timerman</a>, Argentinian journalist and author (died 1999)",
+   "text": "Jacobo Timerman, Argentinian journalist and author (died 1999)",
+   "links": [
+    {
+     "text": "Jacobo Timerman",
+     "lang": "en",
+     "title": "Jacobo Timerman",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1924",
+   "year_num": 1924,
+   "html": "<a data-lang=\"en\" data-title=\"Kim Dae-jung\">Kim Dae-jung</a>, South Korean soldier and politician, 8th <a data-lang=\"en\" data-title=\"President of South Korea\">President of South Korea</a>, <a data-lang=\"en\" data-title=\"Nobel Peace Prize\">Nobel Prize</a> laureate (died 2009)",
+   "text": "Kim Dae-jung, South Korean soldier and politician, 8th President of South Korea, Nobel Prize laureate (died 2009)",
+   "links": [
+    {
+     "text": "Kim Dae-jung",
+     "lang": "en",
+     "title": "Kim Dae-jung",
+     "missing": false
+    },
+    {
+     "text": "President of South Korea",
+     "lang": "en",
+     "title": "President of South Korea",
+     "missing": false
+    },
+    {
+     "text": "Nobel Prize",
+     "lang": "en",
+     "title": "Nobel Peace Prize",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1924",
+   "year_num": 1924,
+   "html": "<a data-lang=\"en\" data-title=\"Earl Scruggs\">Earl Scruggs</a>, American banjo player (died 2012)",
+   "text": "Earl Scruggs, American banjo player (died 2012)",
+   "links": [
+    {
+     "text": "Earl Scruggs",
+     "lang": "en",
+     "title": "Earl Scruggs",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1925",
+   "year_num": 1925,
+   "html": "<a data-lang=\"en\" data-title=\"John DeLorean\">John DeLorean</a>, American engineer and businessman, founded the <a data-lang=\"en\" data-title=\"DeLorean Motor Company\">DeLorean Motor Company</a> (died 2005)",
+   "text": "John DeLorean, American engineer and businessman, founded the DeLorean Motor Company (died 2005)",
+   "links": [
+    {
+     "text": "John DeLorean",
+     "lang": "en",
+     "title": "John DeLorean",
+     "missing": false
+    },
+    {
+     "text": "DeLorean Motor Company",
+     "lang": "en",
+     "title": "DeLorean Motor Company",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1926",
+   "year_num": 1926,
+   "html": "<a data-lang=\"en\" data-title=\"Ralph Branca\">Ralph Branca</a>, American baseball player (died 2016)",
+   "text": "Ralph Branca, American baseball player (died 2016)",
+   "links": [
+    {
+     "text": "Ralph Branca",
+     "lang": "en",
+     "title": "Ralph Branca",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1926",
+   "year_num": 1926,
+   "html": "<a data-lang=\"en\" data-title=\"Pat Flaherty (racing driver)\">Pat Flaherty</a>, American race car driver (died 2002)",
+   "text": "Pat Flaherty, American race car driver (died 2002)",
+   "links": [
+    {
+     "text": "Pat Flaherty",
+     "lang": "en",
+     "title": "Pat Flaherty (racing driver)",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1926",
+   "year_num": 1926,
+   "html": "<a data-lang=\"en\" data-title=\"Mickey Hargitay\">Mickey Hargitay</a>, Hungarian-American actor and bodybuilder (died 2006)",
+   "text": "Mickey Hargitay, Hungarian-American actor and bodybuilder (died 2006)",
+   "links": [
+    {
+     "text": "Mickey Hargitay",
+     "lang": "en",
+     "title": "Mickey Hargitay",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1927",
+   "year_num": 1927,
+   "html": "<a data-lang=\"en\" data-title=\"Jesse Leonard Steinfeld\">Jesse Leonard Steinfeld</a>, American physician and academic, 11th <a data-lang=\"en\" data-title=\"Surgeon General of the United States\">Surgeon General of the United States</a> (died 2014)",
+   "text": "Jesse Leonard Steinfeld, American physician and academic, 11th Surgeon General of the United States (died 2014)",
+   "links": [
+    {
+     "text": "Jesse Leonard Steinfeld",
+     "lang": "en",
+     "title": "Jesse Leonard Steinfeld",
+     "missing": false
+    },
+    {
+     "text": "Surgeon General of the United States",
+     "lang": "en",
+     "title": "Surgeon General of the United States",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1928",
+   "year_num": 1928,
+   "html": "<a data-lang=\"en\" data-title=\"Capucine\">Capucine</a>, French actress and model (died 1990)",
+   "text": "Capucine, French actress and model (died 1990)",
+   "links": [
+    {
+     "text": "Capucine",
+     "lang": "en",
+     "title": "Capucine",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1930",
+   "year_num": 1930,
+   "html": "<a data-lang=\"en\" data-title=\"Vic Tayback\">Vic Tayback</a>, American actor (died 1990)",
+   "text": "Vic Tayback, American actor (died 1990)",
+   "links": [
+    {
+     "text": "Vic Tayback",
+     "lang": "en",
+     "title": "Vic Tayback",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1931",
+   "year_num": 1931,
+   "html": "<a data-lang=\"en\" data-title=\"E. L. Doctorow\">E. L. Doctorow</a>, American novelist, playwright, and short story writer (died 2015)",
+   "text": "E. L. Doctorow, American novelist, playwright, and short story writer (died 2015)",
+   "links": [
+    {
+     "text": "E. L. Doctorow",
+     "lang": "en",
+     "title": "E. L. Doctorow",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1932",
+   "year_num": 1932,
+   "html": "<a data-lang=\"en\" data-title=\"Simon Oates\">Simon Oates</a>, English actor (died 2009)",
+   "text": "Simon Oates, English actor (died 2009)",
+   "links": [
+    {
+     "text": "Simon Oates",
+     "lang": "en",
+     "title": "Simon Oates",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1932",
+   "year_num": 1932,
+   "html": "<a data-lang=\"en\" data-title=\"Stuart A. Rice\">Stuart A. Rice</a>, American chemist and academic (died 2024)",
+   "text": "Stuart A. Rice, American chemist and academic (died 2024)",
+   "links": [
+    {
+     "text": "Stuart A. Rice",
+     "lang": "en",
+     "title": "Stuart A. Rice",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1933",
+   "year_num": 1933,
+   "html": "<a data-lang=\"en\" data-title=\"John Clive\">John Clive</a>, English actor and author (died 2012)",
+   "text": "John Clive, English actor and author (died 2012)",
+   "links": [
+    {
+     "text": "John Clive",
+     "lang": "en",
+     "title": "John Clive",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1933",
+   "year_num": 1933,
+   "html": "<a data-lang=\"en\" data-title=\"Oleg Makarov (cosmonaut)\">Oleg Grigoryevich Makarov</a>, Russian engineer and astronaut (died 2003)",
+   "text": "Oleg Grigoryevich Makarov, Russian engineer and astronaut (died 2003)",
+   "links": [
+    {
+     "text": "Oleg Grigoryevich Makarov",
+     "lang": "en",
+     "title": "Oleg Makarov (cosmonaut)",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1934",
+   "year_num": 1934,
+   "html": "<a data-lang=\"en\" data-title=\"Harry M. Miller\">Harry M. Miller</a>, New Zealand-Australian talent agent and publicist (died 2018)",
+   "text": "Harry M. Miller, New Zealand-Australian talent agent and publicist (died 2018)",
+   "links": [
+    {
+     "text": "Harry M. Miller",
+     "lang": "en",
+     "title": "Harry M. Miller",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1934",
+   "year_num": 1934,
+   "html": "<a data-lang=\"en\" data-title=\"Sylvia Syms\">Sylvia Syms</a>, English actress (died 2023)",
+   "text": "Sylvia Syms, English actress (died 2023)",
+   "links": [
+    {
+     "text": "Sylvia Syms",
+     "lang": "en",
+     "title": "Sylvia Syms",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1935",
+   "year_num": 1935,
+   "html": "<a data-lang=\"en\" data-title=\"Ian Meckiff\">Ian Meckiff</a>, Australian cricketer",
+   "text": "Ian Meckiff, Australian cricketer",
+   "links": [
+    {
+     "text": "Ian Meckiff",
+     "lang": "en",
+     "title": "Ian Meckiff",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1935",
+   "year_num": 1935,
+   "html": "<a data-lang=\"en\" data-title=\"Nino Tempo\">Nino Tempo</a>, American musician, singer, and actor (died 2025)",
+   "text": "Nino Tempo, American musician, singer, and actor (died 2025)",
+   "links": [
+    {
+     "text": "Nino Tempo",
+     "lang": "en",
+     "title": "Nino Tempo",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1936",
+   "year_num": 1936,
+   "html": "<a data-lang=\"en\" data-title=\"Darlene Hard\">Darlene Hard</a>, American tennis player (died 2021)",
+   "text": "Darlene Hard, American tennis player (died 2021)",
+   "links": [
+    {
+     "text": "Darlene Hard",
+     "lang": "en",
+     "title": "Darlene Hard",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1936",
+   "year_num": 1936,
+   "html": "<a data-lang=\"en\" data-title=\"Julio María Sanguinetti\">Julio María Sanguinetti</a>, Uruguayan journalist, lawyer, and politician, 29th <a data-lang=\"en\" data-title=\"President of Uruguay\">President of Uruguay</a>",
+   "text": "Julio María Sanguinetti, Uruguayan journalist, lawyer, and politician, 29th President of Uruguay",
+   "links": [
+    {
+     "text": "Julio María Sanguinetti",
+     "lang": "en",
+     "title": "Julio María Sanguinetti",
+     "missing": false
+    },
+    {
+     "text": "President of Uruguay",
+     "lang": "en",
+     "title": "President of Uruguay",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1937",
+   "year_num": 1937,
+   "html": "<a data-lang=\"en\" data-title=\"Ludvík Daněk\">Ludvík Daněk</a>, Czech discus thrower (died 1998)",
+   "text": "Ludvík Daněk, Czech discus thrower (died 1998)",
+   "links": [
+    {
+     "text": "Ludvík Daněk",
+     "lang": "en",
+     "title": "Ludvík Daněk",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1937",
+   "year_num": 1937,
+   "html": "<a data-lang=\"en\" data-title=\"Lou Holtz\">Lou Holtz</a>, American football player, coach, and sportscaster (died 2026)",
+   "text": "Lou Holtz, American football player, coach, and sportscaster (died 2026)",
+   "links": [
+    {
+     "text": "Lou Holtz",
+     "lang": "en",
+     "title": "Lou Holtz",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1937",
+   "year_num": 1937,
+   "html": "<a data-lang=\"en\" data-title=\"Doris Troy\">Doris Troy</a>, American singer-songwriter (died 2004)",
+   "text": "Doris Troy, American singer-songwriter (died 2004)",
+   "links": [
+    {
+     "text": "Doris Troy",
+     "lang": "en",
+     "title": "Doris Troy",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1938",
+   "year_num": 1938,
+   "html": "<a data-lang=\"en\" data-title=\"Adriano Celentano\">Adriano Celentano</a>, Italian singer-songwriter, actor, and director",
+   "text": "Adriano Celentano, Italian singer-songwriter, actor, and director",
+   "links": [
+    {
+     "text": "Adriano Celentano",
+     "lang": "en",
+     "title": "Adriano Celentano",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1938",
+   "year_num": 1938,
+   "html": "<a data-lang=\"en\" data-title=\"Adrienne Clarke\">Adrienne Clarke</a>, Australian botanist and academic",
+   "text": "Adrienne Clarke, Australian botanist and academic",
+   "links": [
+    {
+     "text": "Adrienne Clarke",
+     "lang": "en",
+     "title": "Adrienne Clarke",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1938",
+   "year_num": 1938,
+   "html": "<a data-lang=\"en\" data-title=\"Rajnikumar Pandya\">Rajnikumar Pandya</a>, Indian writer, journalist (died 2025)",
+   "text": "Rajnikumar Pandya, Indian writer, journalist (died 2025)",
+   "links": [
+    {
+     "text": "Rajnikumar Pandya",
+     "lang": "en",
+     "title": "Rajnikumar Pandya",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1938",
+   "year_num": 1938,
+   "html": "<a data-lang=\"en\" data-title=\"Larisa Shepitko\">Larisa Shepitko</a>, Soviet film director, screenwriter, and actress (died 1979)",
+   "text": "Larisa Shepitko, Soviet film director, screenwriter, and actress (died 1979)",
+   "links": [
+    {
+     "text": "Larisa Shepitko",
+     "lang": "en",
+     "title": "Larisa Shepitko",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1939",
+   "year_num": 1939,
+   "html": "<a data-lang=\"en\" data-title=\"Valeriy Lobanovskyi\">Valeriy Lobanovskyi</a>, Ukrainian footballer and manager (died 2002)",
+   "text": "Valeriy Lobanovskyi, Ukrainian footballer and manager (died 2002)",
+   "links": [
+    {
+     "text": "Valeriy Lobanovskyi",
+     "lang": "en",
+     "title": "Valeriy Lobanovskyi",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1939",
+   "year_num": 1939,
+   "html": "<a data-lang=\"en\" data-title=\"Murray Rose\">Murray Rose</a>, English-Australian swimmer and sportscaster (died 2012)",
+   "text": "Murray Rose, English-Australian swimmer and sportscaster (died 2012)",
+   "links": [
+    {
+     "text": "Murray Rose",
+     "lang": "en",
+     "title": "Murray Rose",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1940",
+   "year_num": 1940,
+   "html": "<a data-lang=\"en\" data-title=\"Van McCoy\">Van McCoy</a>, American singer-songwriter and producer (died 1979)",
+   "text": "Van McCoy, American singer-songwriter and producer (died 1979)",
+   "links": [
+    {
+     "text": "Van McCoy",
+     "lang": "en",
+     "title": "Van McCoy",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1943",
+   "year_num": 1943,
+   "html": "<a data-lang=\"en\" data-title=\"Terry Venables\">Terry Venables</a>, English footballer and manager (died 2023)",
+   "text": "Terry Venables, English footballer and manager (died 2023)",
+   "links": [
+    {
+     "text": "Terry Venables",
+     "lang": "en",
+     "title": "Terry Venables",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1944",
+   "year_num": 1944,
+   "html": "<a data-lang=\"en\" data-title=\"Bonnie Franklin\">Bonnie Franklin</a>, American actress and singer (died 2013)",
+   "text": "Bonnie Franklin, American actress and singer (died 2013)",
+   "links": [
+    {
+     "text": "Bonnie Franklin",
+     "lang": "en",
+     "title": "Bonnie Franklin",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1944",
+   "year_num": 1944,
+   "html": "<a data-lang=\"en\" data-title=\"Alan Stivell\">Alan Stivell</a>, French singer-songwriter and harp player",
+   "text": "Alan Stivell, French singer-songwriter and harp player",
+   "links": [
+    {
+     "text": "Alan Stivell",
+     "lang": "en",
+     "title": "Alan Stivell",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1944",
+   "year_num": 1944,
+   "html": "<a data-lang=\"en\" data-title=\"Rolf M. Zinkernagel\">Rolf M. Zinkernagel</a>, Swiss immunologist and academic, <a data-lang=\"en\" data-title=\"Nobel Prize in Physiology or Medicine\">Nobel Prize</a> laureate",
+   "text": "Rolf M. Zinkernagel, Swiss immunologist and academic, Nobel Prize laureate",
+   "links": [
+    {
+     "text": "Rolf M. Zinkernagel",
+     "lang": "en",
+     "title": "Rolf M. Zinkernagel",
+     "missing": false
+    },
+    {
+     "text": "Nobel Prize",
+     "lang": "en",
+     "title": "Nobel Prize in Physiology or Medicine",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1945",
+   "year_num": 1945,
+   "html": "<a data-lang=\"en\" data-title=\"Barry John\">Barry John</a>, Welsh rugby player (died 2024)",
+   "text": "Barry John, Welsh rugby player (died 2024)",
+   "links": [
+    {
+     "text": "Barry John",
+     "lang": "en",
+     "title": "Barry John",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1945",
+   "year_num": 1945,
+   "html": "<a data-lang=\"en\" data-title=\"Jayanthi (actress)\">Jayanthi (actress)</a>, Indian film actress (died 2021)",
+   "text": "Jayanthi (actress), Indian film actress (died 2021)",
+   "links": [
+    {
+     "text": "Jayanthi (actress)",
+     "lang": "en",
+     "title": "Jayanthi (actress)",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1946",
+   "year_num": 1946,
+   "html": "<a data-lang=\"en\" data-title=\"Syd Barrett\">Syd Barrett</a>, English singer-songwriter and guitarist (died 2006)",
+   "text": "Syd Barrett, English singer-songwriter and guitarist (died 2006)",
+   "links": [
+    {
+     "text": "Syd Barrett",
+     "lang": "en",
+     "title": "Syd Barrett",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1947",
+   "year_num": 1947,
+   "html": "<a data-lang=\"en\" data-title=\"Sandy Denny\">Sandy Denny</a>, English folk-rock singer-songwriter (died 1978)",
+   "text": "Sandy Denny, English folk-rock singer-songwriter (died 1978)",
+   "links": [
+    {
+     "text": "Sandy Denny",
+     "lang": "en",
+     "title": "Sandy Denny",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1948",
+   "year_num": 1948,
+   "html": "<a data-lang=\"en\" data-title=\"Guy Gardner (astronaut)\">Guy Gardner</a>, American colonel and astronaut",
+   "text": "Guy Gardner, American colonel and astronaut",
+   "links": [
+    {
+     "text": "Guy Gardner",
+     "lang": "en",
+     "title": "Guy Gardner (astronaut)",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1948",
+   "year_num": 1948,
+   "html": "<a data-lang=\"en\" data-title=\"Dayle Hadlee\">Dayle Hadlee</a>, New Zealand cricketer",
+   "text": "Dayle Hadlee, New Zealand cricketer",
+   "links": [
+    {
+     "text": "Dayle Hadlee",
+     "lang": "en",
+     "title": "Dayle Hadlee",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1949",
+   "year_num": 1949,
+   "html": "<a data-lang=\"en\" data-title=\"Mike Boit\">Mike Boit</a>, Kenyan runner and academic",
+   "text": "Mike Boit, Kenyan runner and academic",
+   "links": [
+    {
+     "text": "Mike Boit",
+     "lang": "en",
+     "title": "Mike Boit",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1949",
+   "year_num": 1949,
+   "html": "<a data-lang=\"en\" data-title=\"Carolyn D. Wright\">Carolyn D. Wright</a>, American poet and academic (died 2016)",
+   "text": "Carolyn D. Wright, American poet and academic (died 2016)",
+   "links": [
+    {
+     "text": "Carolyn D. Wright",
+     "lang": "en",
+     "title": "Carolyn D. Wright",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1950",
+   "year_num": 1950,
+   "html": "<a data-lang=\"en\" data-title=\"Louis Freeh\">Louis Freeh</a>, American lawyer and jurist, 10th <a data-lang=\"en\" data-title=\"Director of the Federal Bureau of Investigation\">Director of the Federal Bureau of Investigation</a>",
+   "text": "Louis Freeh, American lawyer and jurist, 10th Director of the Federal Bureau of Investigation",
+   "links": [
+    {
+     "text": "Louis Freeh",
+     "lang": "en",
+     "title": "Louis Freeh",
+     "missing": false
+    },
+    {
+     "text": "Director of the Federal Bureau of Investigation",
+     "lang": "en",
+     "title": "Director of the Federal Bureau of Investigation",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1951",
+   "year_num": 1951,
+   "html": "<a data-lang=\"en\" data-title=\"Don Gullett\">Don Gullett</a>, American baseball player and coach (died 2024)",
+   "text": "Don Gullett, American baseball player and coach (died 2024)",
+   "links": [
+    {
+     "text": "Don Gullett",
+     "lang": "en",
+     "title": "Don Gullett",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1951",
+   "year_num": 1951,
+   "html": "<a data-lang=\"en\" data-title=\"Kim Wilson\">Kim Wilson</a>, American singer-songwriter and harmonica player",
+   "text": "Kim Wilson, American singer-songwriter and harmonica player",
+   "links": [
+    {
+     "text": "Kim Wilson",
+     "lang": "en",
+     "title": "Kim Wilson",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1953",
+   "year_num": 1953,
+   "html": "<a data-lang=\"en\" data-title=\"Malcolm Young\">Malcolm Young</a>, Scottish-Australian singer-songwriter, guitarist, and producer (died 2017)",
+   "text": "Malcolm Young, Scottish-Australian singer-songwriter, guitarist, and producer (died 2017)",
+   "links": [
+    {
+     "text": "Malcolm Young",
+     "lang": "en",
+     "title": "Malcolm Young",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1954",
+   "year_num": 1954,
+   "html": "<a data-lang=\"en\" data-title=\"Anthony Minghella\">Anthony Minghella</a>, English director and screenwriter (died 2008)",
+   "text": "Anthony Minghella, English director and screenwriter (died 2008)",
+   "links": [
+    {
+     "text": "Anthony Minghella",
+     "lang": "en",
+     "title": "Anthony Minghella",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1955",
+   "year_num": 1955,
+   "html": "<a data-lang=\"en\" data-title=\"Rowan Atkinson\">Rowan Atkinson</a>, English actor, producer, and screenwriter",
+   "text": "Rowan Atkinson, English actor, producer, and screenwriter",
+   "links": [
+    {
+     "text": "Rowan Atkinson",
+     "lang": "en",
+     "title": "Rowan Atkinson",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1955",
+   "year_num": 1955,
+   "html": "<a data-lang=\"en\" data-title=\"Eminem\">Debbie Mathers</a>, Mother of Eminem (died 2024)",
+   "text": "Debbie Mathers, Mother of Eminem (died 2024)",
+   "links": [
+    {
+     "text": "Debbie Mathers",
+     "lang": "en",
+     "title": "Eminem",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1956",
+   "year_num": 1956,
+   "html": "<a data-lang=\"en\" data-title=\"Elizabeth Strout\">Elizabeth Strout</a>, American novelist and short story writer",
+   "text": "Elizabeth Strout, American novelist and short story writer",
+   "links": [
+    {
+     "text": "Elizabeth Strout",
+     "lang": "en",
+     "title": "Elizabeth Strout",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1956",
+   "year_num": 1956,
+   "html": "<a data-lang=\"en\" data-title=\"Justin Welby\">Justin Welby</a>, English archbishop",
+   "text": "Justin Welby, English archbishop",
+   "links": [
+    {
+     "text": "Justin Welby",
+     "lang": "en",
+     "title": "Justin Welby",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1956",
+   "year_num": 1956,
+   "html": "<a data-lang=\"en\" data-title=\"Clive Woodward\">Clive Woodward</a>, English rugby player and coach",
+   "text": "Clive Woodward, English rugby player and coach",
+   "links": [
+    {
+     "text": "Clive Woodward",
+     "lang": "en",
+     "title": "Clive Woodward",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1957",
+   "year_num": 1957,
+   "html": "<a data-lang=\"en\" data-title=\"Michael Foale\">Michael Foale</a>, British-American astrophysicist and astronaut",
+   "text": "Michael Foale, British-American astrophysicist and astronaut",
+   "links": [
+    {
+     "text": "Michael Foale",
+     "lang": "en",
+     "title": "Michael Foale",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1957",
+   "year_num": 1957,
+   "html": "<a data-lang=\"en\" data-title=\"Nancy Lopez\">Nancy Lopez</a>, American golfer and sportscaster",
+   "text": "Nancy Lopez, American golfer and sportscaster",
+   "links": [
+    {
+     "text": "Nancy Lopez",
+     "lang": "en",
+     "title": "Nancy Lopez",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1958",
+   "year_num": 1958,
+   "html": "<a data-lang=\"en\" data-title=\"Shlomo Glickstein\">Shlomo Glickstein</a>, Israeli tennis player",
+   "text": "Shlomo Glickstein, Israeli tennis player",
+   "links": [
+    {
+     "text": "Shlomo Glickstein",
+     "lang": "en",
+     "title": "Shlomo Glickstein",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1959",
+   "year_num": 1959,
+   "html": "<a data-lang=\"en\" data-title=\"Kapil Dev\">Kapil Dev</a>, Indian cricketer",
+   "text": "Kapil Dev, Indian cricketer",
+   "links": [
+    {
+     "text": "Kapil Dev",
+     "lang": "en",
+     "title": "Kapil Dev",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1960",
+   "year_num": 1960,
+   "html": "<a data-lang=\"en\" data-title=\"Paul Azinger\">Paul Azinger</a>, American golfer and sportscaster",
+   "text": "Paul Azinger, American golfer and sportscaster",
+   "links": [
+    {
+     "text": "Paul Azinger",
+     "lang": "en",
+     "title": "Paul Azinger",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1960",
+   "year_num": 1960,
+   "html": "<a data-lang=\"en\" data-title=\"Kari Jalonen\">Kari Jalonen</a>, Finnish ice hockey player and coach",
+   "text": "Kari Jalonen, Finnish ice hockey player and coach",
+   "links": [
+    {
+     "text": "Kari Jalonen",
+     "lang": "en",
+     "title": "Kari Jalonen",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1960",
+   "year_num": 1960,
+   "html": "<a data-lang=\"en\" data-title=\"Nigella Lawson\">Nigella Lawson</a>, English chef and author",
+   "text": "Nigella Lawson, English chef and author",
+   "links": [
+    {
+     "text": "Nigella Lawson",
+     "lang": "en",
+     "title": "Nigella Lawson",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1960",
+   "year_num": 1960,
+   "html": "<a data-lang=\"en\" data-title=\"Howie Long\">Howie Long</a>, American football player and sports commentator",
+   "text": "Howie Long, American football player and sports commentator",
+   "links": [
+    {
+     "text": "Howie Long",
+     "lang": "en",
+     "title": "Howie Long",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1961",
+   "year_num": 1961,
+   "html": "<a data-lang=\"en\" data-title=\"Georges Jobé\">Georges Jobé</a>, Belgian motocross racer (died 2012)",
+   "text": "Georges Jobé, Belgian motocross racer (died 2012)",
+   "links": [
+    {
+     "text": "Georges Jobé",
+     "lang": "en",
+     "title": "Georges Jobé",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1961",
+   "year_num": 1961,
+   "html": "<a data-lang=\"en\" data-title=\"Nigel Melville\">Nigel Melville</a>, English rugby player",
+   "text": "Nigel Melville, English rugby player",
+   "links": [
+    {
+     "text": "Nigel Melville",
+     "lang": "en",
+     "title": "Nigel Melville",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1961",
+   "year_num": 1961,
+   "html": "<a data-lang=\"en\" data-title=\"Peter Whittle (politician)\">Peter Whittle</a>, British politician, author, journalist, and broadcaster (died 2025)",
+   "text": "Peter Whittle, British politician, author, journalist, and broadcaster (died 2025)",
+   "links": [
+    {
+     "text": "Peter Whittle",
+     "lang": "en",
+     "title": "Peter Whittle (politician)",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1963",
+   "year_num": 1963,
+   "html": "<a data-lang=\"en\" data-title=\"Norm Charlton\">Norm Charlton</a>, American baseball player and coach",
+   "text": "Norm Charlton, American baseball player and coach",
+   "links": [
+    {
+     "text": "Norm Charlton",
+     "lang": "en",
+     "title": "Norm Charlton",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1963",
+   "year_num": 1963,
+   "html": "<a data-lang=\"en\" data-title=\"Paul Kipkoech\">Paul Kipkoech</a>, Kenyan runner (died 1995)",
+   "text": "Paul Kipkoech, Kenyan runner (died 1995)",
+   "links": [
+    {
+     "text": "Paul Kipkoech",
+     "lang": "en",
+     "title": "Paul Kipkoech",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1964",
+   "year_num": 1964,
+   "html": "<a data-lang=\"en\" data-title=\"Charles Haley\">Charles Haley</a>, American football player",
+   "text": "Charles Haley, American football player",
+   "links": [
+    {
+     "text": "Charles Haley",
+     "lang": "en",
+     "title": "Charles Haley",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1964",
+   "year_num": 1964,
+   "html": "<a data-lang=\"en\" data-title=\"Jyrki Kasvi\">Jyrki Kasvi</a>, Finnish journalist and politician (died 2021)",
+   "text": "Jyrki Kasvi, Finnish journalist and politician (died 2021)",
+   "links": [
+    {
+     "text": "Jyrki Kasvi",
+     "lang": "en",
+     "title": "Jyrki Kasvi",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1964",
+   "year_num": 1964,
+   "html": "<a data-lang=\"en\" data-title=\"Jacqueline Moore\">Jacqueline Moore</a>, American wrestler and manager",
+   "text": "Jacqueline Moore, American wrestler and manager",
+   "links": [
+    {
+     "text": "Jacqueline Moore",
+     "lang": "en",
+     "title": "Jacqueline Moore",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1965",
+   "year_num": 1965,
+   "html": "<a data-lang=\"en\" data-title=\"Bjørn Lomborg\">Bjørn Lomborg</a>, Danish author and academic",
+   "text": "Bjørn Lomborg, Danish author and academic",
+   "links": [
+    {
+     "text": "Bjørn Lomborg",
+     "lang": "en",
+     "title": "Bjørn Lomborg",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1966",
+   "year_num": 1966,
+   "html": "<a data-lang=\"en\" data-title=\"Sharon Cuneta\">Sharon Cuneta</a>, Filipino singer and actress",
+   "text": "Sharon Cuneta, Filipino singer and actress",
+   "links": [
+    {
+     "text": "Sharon Cuneta",
+     "lang": "en",
+     "title": "Sharon Cuneta",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1966",
+   "year_num": 1966,
+   "html": "<a data-lang=\"en\" data-title=\"Attilio Lombardo\">Attilio Lombardo</a>, Italian footballer and manager",
+   "text": "Attilio Lombardo, Italian footballer and manager",
+   "links": [
+    {
+     "text": "Attilio Lombardo",
+     "lang": "en",
+     "title": "Attilio Lombardo",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1967",
+   "year_num": 1967,
+   "html": "<a data-lang=\"en\" data-title=\"A. R. Rahman\">A. R. Rahman</a>, Indian composer, singer-songwriter, music producer, musician, and philanthropist",
+   "text": "A. R. Rahman, Indian composer, singer-songwriter, music producer, musician, and philanthropist",
+   "links": [
+    {
+     "text": "A. R. Rahman",
+     "lang": "en",
+     "title": "A. R. Rahman",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1968",
+   "year_num": 1968,
+   "html": "<a data-lang=\"en\" data-title=\"John Singleton\">John Singleton</a>, American director, producer, and screenwriter (died 2019)",
+   "text": "John Singleton, American director, producer, and screenwriter (died 2019)",
+   "links": [
+    {
+     "text": "John Singleton",
+     "lang": "en",
+     "title": "John Singleton",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1969",
+   "year_num": 1969,
+   "html": "<a data-lang=\"en\" data-title=\"Norman Reedus\">Norman Reedus</a>, American actor and model",
+   "text": "Norman Reedus, American actor and model",
+   "links": [
+    {
+     "text": "Norman Reedus",
+     "lang": "en",
+     "title": "Norman Reedus",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1969",
+   "year_num": 1969,
+   "html": "<a data-lang=\"en\" data-title=\"Aron Eisenberg\">Aron Eisenberg</a>, American actor and podcaster (died 2019)",
+   "text": "Aron Eisenberg, American actor and podcaster (died 2019)",
+   "links": [
+    {
+     "text": "Aron Eisenberg",
+     "lang": "en",
+     "title": "Aron Eisenberg",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1970",
+   "year_num": 1970,
+   "html": "<a data-lang=\"en\" data-title=\"Leonardo Astrada\">Leonardo Astrada</a>, Argentine footballer and manager",
+   "text": "Leonardo Astrada, Argentine footballer and manager",
+   "links": [
+    {
+     "text": "Leonardo Astrada",
+     "lang": "en",
+     "title": "Leonardo Astrada",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1970",
+   "year_num": 1970,
+   "html": "<a data-lang=\"en\" data-title=\"Julie Chen Moonves\">Julie Chen Moonves</a>, American television personality, presenter, and producer",
+   "text": "Julie Chen Moonves, American television personality, presenter, and producer",
+   "links": [
+    {
+     "text": "Julie Chen Moonves",
+     "lang": "en",
+     "title": "Julie Chen Moonves",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1970",
+   "year_num": 1970,
+   "html": "<a data-lang=\"en\" data-title=\"Radoslav Látal\">Radoslav Látal</a>, Czech footballer and manager",
+   "text": "Radoslav Látal, Czech footballer and manager",
+   "links": [
+    {
+     "text": "Radoslav Látal",
+     "lang": "en",
+     "title": "Radoslav Látal",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1970",
+   "year_num": 1970,
+   "html": "<a data-lang=\"en\" data-title=\"Gabrielle Reece\">Gabrielle Reece</a>, American volleyball player, sportscaster, and actress",
+   "text": "Gabrielle Reece, American volleyball player, sportscaster, and actress",
+   "links": [
+    {
+     "text": "Gabrielle Reece",
+     "lang": "en",
+     "title": "Gabrielle Reece",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1971",
+   "year_num": 1971,
+   "html": "<a data-lang=\"en\" data-title=\"Irwin Thomas\">Irwin Thomas</a>, American-Australian singer-songwriter and guitarist",
+   "text": "Irwin Thomas, American-Australian singer-songwriter and guitarist",
+   "links": [
+    {
+     "text": "Irwin Thomas",
+     "lang": "en",
+     "title": "Irwin Thomas",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1973",
+   "year_num": 1973,
+   "html": "<a data-lang=\"en\" data-title=\"Vasso Karantasiou\">Vasso Karantasiou</a>, Greek beach volleyball player",
+   "text": "Vasso Karantasiou, Greek beach volleyball player",
+   "links": [
+    {
+     "text": "Vasso Karantasiou",
+     "lang": "en",
+     "title": "Vasso Karantasiou",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1974",
+   "year_num": 1974,
+   "html": "<a data-lang=\"en\" data-title=\"Marlon Anderson\">Marlon Anderson</a>, American baseball player and sportscaster",
+   "text": "Marlon Anderson, American baseball player and sportscaster",
+   "links": [
+    {
+     "text": "Marlon Anderson",
+     "lang": "en",
+     "title": "Marlon Anderson",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1974",
+   "year_num": 1974,
+   "html": "<a data-lang=\"en\" data-title=\"Daniel Cordone\">Daniel Cordone</a>, Argentinian footballer",
+   "text": "Daniel Cordone, Argentinian footballer",
+   "links": [
+    {
+     "text": "Daniel Cordone",
+     "lang": "en",
+     "title": "Daniel Cordone",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1974",
+   "year_num": 1974,
+   "html": "<a data-lang=\"en\" data-title=\"Paul Grant (basketball)\">Paul Grant</a>, American basketball player and coach",
+   "text": "Paul Grant, American basketball player and coach",
+   "links": [
+    {
+     "text": "Paul Grant",
+     "lang": "en",
+     "title": "Paul Grant (basketball)",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1975",
+   "year_num": 1975,
+   "html": "<a data-lang=\"en\" data-title=\"James Farrior\">James Farrior</a>, American football player",
+   "text": "James Farrior, American football player",
+   "links": [
+    {
+     "text": "James Farrior",
+     "lang": "en",
+     "title": "James Farrior",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1976",
+   "year_num": 1976,
+   "html": "<a data-lang=\"en\" data-title=\"Johan Davidsson\">Johan Davidsson</a>, Swedish ice hockey player",
+   "text": "Johan Davidsson, Swedish ice hockey player",
+   "links": [
+    {
+     "text": "Johan Davidsson",
+     "lang": "en",
+     "title": "Johan Davidsson",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1976",
+   "year_num": 1976,
+   "html": "<a data-lang=\"en\" data-title=\"Danny Pintauro\">Danny Pintauro</a>, American actor",
+   "text": "Danny Pintauro, American actor",
+   "links": [
+    {
+     "text": "Danny Pintauro",
+     "lang": "en",
+     "title": "Danny Pintauro",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1976",
+   "year_num": 1976,
+   "html": "<a data-lang=\"en\" data-title=\"Richard Zedník\">Richard Zedník</a>, Slovak ice hockey player",
+   "text": "Richard Zedník, Slovak ice hockey player",
+   "links": [
+    {
+     "text": "Richard Zedník",
+     "lang": "en",
+     "title": "Richard Zedník",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1978",
+   "year_num": 1978,
+   "html": "<a data-lang=\"en\" data-title=\"Casey Fossum\">Casey Fossum</a>, American baseball player",
+   "text": "Casey Fossum, American baseball player",
+   "links": [
+    {
+     "text": "Casey Fossum",
+     "lang": "en",
+     "title": "Casey Fossum",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1978",
+   "year_num": 1978,
+   "html": "<a data-lang=\"en\" data-title=\"Bubba Franks\">Bubba Franks</a>, American football player",
+   "text": "Bubba Franks, American football player",
+   "links": [
+    {
+     "text": "Bubba Franks",
+     "lang": "en",
+     "title": "Bubba Franks",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1978",
+   "year_num": 1978,
+   "html": "<a data-lang=\"en\" data-title=\"Agnieszka Stelmaszyk\">Agnieszka Stelmaszyk</a>, Polish writer",
+   "text": "Agnieszka Stelmaszyk, Polish writer",
+   "links": [
+    {
+     "text": "Agnieszka Stelmaszyk",
+     "lang": "en",
+     "title": "Agnieszka Stelmaszyk",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1981",
+   "year_num": 1981,
+   "html": "<a data-lang=\"en\" data-title=\"Rinko Kikuchi\">Rinko Kikuchi</a>, Japanese actress",
+   "text": "Rinko Kikuchi, Japanese actress",
+   "links": [
+    {
+     "text": "Rinko Kikuchi",
+     "lang": "en",
+     "title": "Rinko Kikuchi",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1981",
+   "year_num": 1981,
+   "html": "<a data-lang=\"en\" data-title=\"Asante Samuel\">Asante Samuel</a>, American football player",
+   "text": "Asante Samuel, American football player",
+   "links": [
+    {
+     "text": "Asante Samuel",
+     "lang": "en",
+     "title": "Asante Samuel",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1982",
+   "year_num": 1982,
+   "html": "<a data-lang=\"en\" data-title=\"Gilbert Arenas\">Gilbert Arenas</a>, American basketball player",
+   "text": "Gilbert Arenas, American basketball player",
+   "links": [
+    {
+     "text": "Gilbert Arenas",
+     "lang": "en",
+     "title": "Gilbert Arenas",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1982",
+   "year_num": 1982,
+   "html": "<a data-lang=\"en\" data-title=\"Roy Asotasi\">Roy Asotasi</a>, New Zealand rugby league player",
+   "text": "Roy Asotasi, New Zealand rugby league player",
+   "links": [
+    {
+     "text": "Roy Asotasi",
+     "lang": "en",
+     "title": "Roy Asotasi",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1982",
+   "year_num": 1982,
+   "html": "<a data-lang=\"en\" data-title=\"Tiffany Pollard\">Tiffany Pollard</a>, American television personality",
+   "text": "Tiffany Pollard, American television personality",
+   "links": [
+    {
+     "text": "Tiffany Pollard",
+     "lang": "en",
+     "title": "Tiffany Pollard",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1982",
+   "year_num": 1982,
+   "html": "<a data-lang=\"en\" data-title=\"Israel Damonte\">Israel Damonte</a>, Argentine footballer and manager",
+   "text": "Israel Damonte, Argentine footballer and manager",
+   "links": [
+    {
+     "text": "Israel Damonte",
+     "lang": "en",
+     "title": "Israel Damonte",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1982",
+   "year_num": 1982,
+   "html": "<a data-lang=\"en\" data-title=\"Eddie Redmayne\">Eddie Redmayne</a>, English actor and model",
+   "text": "Eddie Redmayne, English actor and model",
+   "links": [
+    {
+     "text": "Eddie Redmayne",
+     "lang": "en",
+     "title": "Eddie Redmayne",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1983",
+   "year_num": 1983,
+   "html": "<a data-lang=\"en\" data-title=\"Adam Burish\">Adam Burish</a>, American ice hockey player",
+   "text": "Adam Burish, American ice hockey player",
+   "links": [
+    {
+     "text": "Adam Burish",
+     "lang": "en",
+     "title": "Adam Burish",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1983",
+   "year_num": 1983,
+   "html": "<a data-lang=\"en\" data-title=\"Chen Nan\">Chen Nan</a>, Chinese basketball player",
+   "text": "Chen Nan, Chinese basketball player",
+   "links": [
+    {
+     "text": "Chen Nan",
+     "lang": "en",
+     "title": "Chen Nan",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1984",
+   "year_num": 1984,
+   "html": "<a data-lang=\"en\" data-title=\"A. J. Hawk\">A. J. Hawk</a>, American football player and analyst",
+   "text": "A. J. Hawk, American football player and analyst",
+   "links": [
+    {
+     "text": "A. J. Hawk",
+     "lang": "en",
+     "title": "A. J. Hawk",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1984",
+   "year_num": 1984,
+   "html": "<a data-lang=\"en\" data-title=\"Kate McKinnon\">Kate McKinnon</a>, American actress and comedian",
+   "text": "Kate McKinnon, American actress and comedian",
+   "links": [
+    {
+     "text": "Kate McKinnon",
+     "lang": "en",
+     "title": "Kate McKinnon",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1984",
+   "year_num": 1984,
+   "html": "<a data-lang=\"en\" data-title=\"Eric Trump\">Eric Trump</a>, American businessman",
+   "text": "Eric Trump, American businessman",
+   "links": [
+    {
+     "text": "Eric Trump",
+     "lang": "en",
+     "title": "Eric Trump",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1986",
+   "year_num": 1986,
+   "html": "<a data-lang=\"en\" data-title=\"Paul McShane (footballer)\">Paul McShane</a>, Irish footballer",
+   "text": "Paul McShane, Irish footballer",
+   "links": [
+    {
+     "text": "Paul McShane",
+     "lang": "en",
+     "title": "Paul McShane (footballer)",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1986",
+   "year_num": 1986,
+   "html": "<a data-lang=\"en\" data-title=\"Petter Northug\">Petter Northug</a>, Norwegian skier",
+   "text": "Petter Northug, Norwegian skier",
+   "links": [
+    {
+     "text": "Petter Northug",
+     "lang": "en",
+     "title": "Petter Northug",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1986",
+   "year_num": 1986,
+   "html": "<a data-lang=\"en\" data-title=\"Irina Shayk\">Irina Shayk</a>, Russian fashion model",
+   "text": "Irina Shayk, Russian fashion model",
+   "links": [
+    {
+     "text": "Irina Shayk",
+     "lang": "en",
+     "title": "Irina Shayk",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1986",
+   "year_num": 1986,
+   "html": "<a data-lang=\"en\" data-title=\"Alex Turner\">Alex Turner</a>, English singer, songwriter, and musician",
+   "text": "Alex Turner, English singer, songwriter, and musician",
+   "links": [
+    {
+     "text": "Alex Turner",
+     "lang": "en",
+     "title": "Alex Turner",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1987",
+   "year_num": 1987,
+   "html": "<a data-lang=\"en\" data-title=\"Arin Hanson\">Arin Hanson</a>, American YouTuber",
+   "text": "Arin Hanson, American YouTuber",
+   "links": [
+    {
+     "text": "Arin Hanson",
+     "lang": "en",
+     "title": "Arin Hanson",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1987",
+   "year_num": 1987,
+   "html": "<a data-lang=\"en\" data-title=\"Bongani Khumalo\">Bongani Khumalo</a>, South African footballer",
+   "text": "Bongani Khumalo, South African footballer",
+   "links": [
+    {
+     "text": "Bongani Khumalo",
+     "lang": "en",
+     "title": "Bongani Khumalo",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1987",
+   "year_num": 1987,
+   "html": "<a data-lang=\"en\" data-title=\"Ndamukong Suh\">Ndamukong Suh</a>, American football player",
+   "text": "Ndamukong Suh, American football player",
+   "links": [
+    {
+     "text": "Ndamukong Suh",
+     "lang": "en",
+     "title": "Ndamukong Suh",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1989",
+   "year_num": 1989,
+   "html": "<a data-lang=\"en\" data-title=\"Andy Carroll\">Andy Carroll</a>, English footballer",
+   "text": "Andy Carroll, English footballer",
+   "links": [
+    {
+     "text": "Andy Carroll",
+     "lang": "en",
+     "title": "Andy Carroll",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1989",
+   "year_num": 1989,
+   "html": "<a data-lang=\"en\" data-title=\"Sergio León\">Sergio León</a>, Spanish footballer",
+   "text": "Sergio León, Spanish footballer",
+   "links": [
+    {
+     "text": "Sergio León",
+     "lang": "en",
+     "title": "Sergio León",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1989",
+   "year_num": 1989,
+   "html": "<a data-lang=\"en\" data-title=\"Derrick Morgan (American football)\">Derrick Morgan</a>, American football player",
+   "text": "Derrick Morgan, American football player",
+   "links": [
+    {
+     "text": "Derrick Morgan",
+     "lang": "en",
+     "title": "Derrick Morgan (American football)",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1990",
+   "year_num": 1990,
+   "html": "<a data-lang=\"en\" data-title=\"Cristian Erbes\">Cristian Erbes</a>, Argentine footballer",
+   "text": "Cristian Erbes, Argentine footballer",
+   "links": [
+    {
+     "text": "Cristian Erbes",
+     "lang": "en",
+     "title": "Cristian Erbes",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1990",
+   "year_num": 1990,
+   "html": "<a data-lang=\"en\" data-title=\"Sean Kilpatrick\">Sean Kilpatrick</a>, American basketball player",
+   "text": "Sean Kilpatrick, American basketball player",
+   "links": [
+    {
+     "text": "Sean Kilpatrick",
+     "lang": "en",
+     "title": "Sean Kilpatrick",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1990",
+   "year_num": 1990,
+   "html": "<a data-lang=\"en\" data-title=\"Alex Teixeira\">Alex Teixeira</a>, Brazilian footballer",
+   "text": "Alex Teixeira, Brazilian footballer",
+   "links": [
+    {
+     "text": "Alex Teixeira",
+     "lang": "en",
+     "title": "Alex Teixeira",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1991",
+   "year_num": 1991,
+   "html": "<a data-lang=\"en\" data-title=\"Duarte Alves\">Duarte Alves</a>, Portuguese politician",
+   "text": "Duarte Alves, Portuguese politician",
+   "links": [
+    {
+     "text": "Duarte Alves",
+     "lang": "en",
+     "title": "Duarte Alves",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1991",
+   "year_num": 1991,
+   "html": "<a data-lang=\"en\" data-title=\"Will Barton\">Will Barton</a>, American basketball player",
+   "text": "Will Barton, American basketball player",
+   "links": [
+    {
+     "text": "Will Barton",
+     "lang": "en",
+     "title": "Will Barton",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1991",
+   "year_num": 1991,
+   "html": "<a data-lang=\"en\" data-title=\"Kevin Gausman\">Kevin Gausman</a>, American baseball player",
+   "text": "Kevin Gausman, American baseball player",
+   "links": [
+    {
+     "text": "Kevin Gausman",
+     "lang": "en",
+     "title": "Kevin Gausman",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1992",
+   "year_num": 1992,
+   "html": "<a data-lang=\"en\" data-title=\"Corey Conners\">Corey Conners</a>, Canadian professional golfer",
+   "text": "Corey Conners, Canadian professional golfer",
+   "links": [
+    {
+     "text": "Corey Conners",
+     "lang": "en",
+     "title": "Corey Conners",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1993",
+   "year_num": 1993,
+   "html": "<a data-lang=\"en\" data-title=\"Pat Connaughton\">Pat Connaughton</a>, American basketball player",
+   "text": "Pat Connaughton, American basketball player",
+   "links": [
+    {
+     "text": "Pat Connaughton",
+     "lang": "en",
+     "title": "Pat Connaughton",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1993",
+   "year_num": 1993,
+   "html": "<a data-lang=\"en\" data-title=\"Jesús Manuel Corona\">Jesús Manuel Corona</a>, Mexican footballer",
+   "text": "Jesús Manuel Corona, Mexican footballer",
+   "links": [
+    {
+     "text": "Jesús Manuel Corona",
+     "lang": "en",
+     "title": "Jesús Manuel Corona",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1993",
+   "year_num": 1993,
+   "html": "<a data-lang=\"en\" data-title=\"Jérôme Roussillon\">Jérôme Roussillon</a>, French-Guadeloupean footballer",
+   "text": "Jérôme Roussillon, French-Guadeloupean footballer",
+   "links": [
+    {
+     "text": "Jérôme Roussillon",
+     "lang": "en",
+     "title": "Jérôme Roussillon",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1994",
+   "year_num": 1994,
+   "html": "<a data-lang=\"en\" data-title=\"Catriona Gray\">Catriona Gray</a>, Filipino-Australian model, singer and beauty queen, <a data-lang=\"en\" data-title=\"Miss Universe 2018\">Miss Universe 2018</a>",
+   "text": "Catriona Gray, Filipino-Australian model, singer and beauty queen, Miss Universe 2018",
+   "links": [
+    {
+     "text": "Catriona Gray",
+     "lang": "en",
+     "title": "Catriona Gray",
+     "missing": false
+    },
+    {
+     "text": "Miss Universe 2018",
+     "lang": "en",
+     "title": "Miss Universe 2018",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1994",
+   "year_num": 1994,
+   "html": "<a data-lang=\"en\" data-title=\"Denis Suárez\">Denis Suárez</a>, Spanish footballer",
+   "text": "Denis Suárez, Spanish footballer",
+   "links": [
+    {
+     "text": "Denis Suárez",
+     "lang": "en",
+     "title": "Denis Suárez",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1994",
+   "year_num": 1994,
+   "html": "<a data-lang=\"en\" data-title=\"Jameis Winston\">Jameis Winston</a>, American football player",
+   "text": "Jameis Winston, American football player",
+   "links": [
+    {
+     "text": "Jameis Winston",
+     "lang": "en",
+     "title": "Jameis Winston",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1994",
+   "year_num": 1994,
+   "html": "<a data-lang=\"en\" data-title=\"Jay B\">Jay B</a>, South Korean singer",
+   "text": "Jay B, South Korean singer",
+   "links": [
+    {
+     "text": "Jay B",
+     "lang": "en",
+     "title": "Jay B",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1996",
+   "year_num": 1996,
+   "html": "<a data-lang=\"en\" data-title=\"Courtney Eaton\">Courtney Eaton</a>, Australian model and actress",
+   "text": "Courtney Eaton, Australian model and actress",
+   "links": [
+    {
+     "text": "Courtney Eaton",
+     "lang": "en",
+     "title": "Courtney Eaton",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1997",
+   "year_num": 1997,
+   "html": "<a data-lang=\"en\" data-title=\"Michel Aebischer\">Michel Aebischer</a>, Swiss footballer",
+   "text": "Michel Aebischer, Swiss footballer",
+   "links": [
+    {
+     "text": "Michel Aebischer",
+     "lang": "en",
+     "title": "Michel Aebischer",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1999",
+   "year_num": 1999,
+   "html": "<a data-lang=\"en\" data-title=\"Polo G\">Polo G</a>, American rapper",
+   "text": "Polo G, American rapper",
+   "links": [
+    {
+     "text": "Polo G",
+     "lang": "en",
+     "title": "Polo G",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1999",
+   "year_num": 1999,
+   "html": "<a data-lang=\"en\" data-title=\"Mac McClung\">Mac McClung</a>, American basketball player",
+   "text": "Mac McClung, American basketball player",
+   "links": [
+    {
+     "text": "Mac McClung",
+     "lang": "en",
+     "title": "Mac McClung",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "2000",
+   "year_num": 2000,
+   "html": "<a data-lang=\"en\" data-title=\"Fiete Arp\">Fiete Arp</a>, German footballer",
+   "text": "Fiete Arp, German footballer",
+   "links": [
+    {
+     "text": "Fiete Arp",
+     "lang": "en",
+     "title": "Fiete Arp",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "2000",
+   "year_num": 2000,
+   "html": "<a data-lang=\"en\" data-title=\"Mohamed Camara (footballer, born January 2000)\">Mohamed Camara</a>, Malian footballer",
+   "text": "Mohamed Camara, Malian footballer",
+   "links": [
+    {
+     "text": "Mohamed Camara",
+     "lang": "en",
+     "title": "Mohamed Camara (footballer, born January 2000)",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "2000",
+   "year_num": 2000,
+   "html": "<a data-lang=\"en\" data-title=\"Kwon Eun-bin\">Kwon Eun-bin</a>, South Korean singer and actress",
+   "text": "Kwon Eun-bin, South Korean singer and actress",
+   "links": [
+    {
+     "text": "Kwon Eun-bin",
+     "lang": "en",
+     "title": "Kwon Eun-bin",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "2000",
+   "year_num": 2000,
+   "html": "<a data-lang=\"en\" data-title=\"Jack McBain\">Jack McBain</a>, Canadian ice hockey player",
+   "text": "Jack McBain, Canadian ice hockey player",
+   "links": [
+    {
+     "text": "Jack McBain",
+     "lang": "en",
+     "title": "Jack McBain",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "2000",
+   "year_num": 2000,
+   "html": "<a data-lang=\"en\" data-title=\"Shuhua\">Shuhua</a>, Taiwanese singer",
+   "text": "Shuhua, Taiwanese singer",
+   "links": [
+    {
+     "text": "Shuhua",
+     "lang": "en",
+     "title": "Shuhua",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "2000",
+   "year_num": 2000,
+   "html": "<a data-lang=\"en\" data-title=\"Tyler Oliveira\">Tyler Oliveira</a>, American <a data-lang=\"en\" data-title=\"YouTuber\">YouTuber</a>",
+   "text": "Tyler Oliveira, American YouTuber",
+   "links": [
+    {
+     "text": "Tyler Oliveira",
+     "lang": "en",
+     "title": "Tyler Oliveira",
+     "missing": false
+    },
+    {
+     "text": "YouTuber",
+     "lang": "en",
+     "title": "YouTuber",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "2003",
+   "year_num": 2003,
+   "html": "<a data-lang=\"en\" data-title=\"MattyBRaps\">MattyBRaps</a>, American rapper, singer, and <a data-lang=\"en\" data-title=\"YouTuber\">YouTuber</a>",
+   "text": "MattyBRaps, American rapper, singer, and YouTuber",
+   "links": [
+    {
+     "text": "MattyBRaps",
+     "lang": "en",
+     "title": "MattyBRaps",
+     "missing": false
+    },
+    {
+     "text": "YouTuber",
+     "lang": "en",
+     "title": "YouTuber",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "2006",
+   "year_num": 2006,
+   "html": "<a data-lang=\"en\" data-title=\"Stefanos Tzimas\">Stefanos Tzimas</a>, Greek footballer",
+   "text": "Stefanos Tzimas, Greek footballer",
+   "links": [
+    {
+     "text": "Stefanos Tzimas",
+     "lang": "en",
+     "title": "Stefanos Tzimas",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  }
+ ],
+ "deaths": [
+  {
+   "year": "786",
+   "year_num": 786,
+   "html": "<a data-lang=\"en\" data-title=\"Abo of Tiflis\">Abo of Tiflis</a>, Iraqi martyr and saint (born 756)",
+   "text": "Abo of Tiflis, Iraqi martyr and saint (born 756)",
+   "links": [
+    {
+     "text": "Abo of Tiflis",
+     "lang": "en",
+     "title": "Abo of Tiflis",
+     "missing": false
+    }
+   ],
+   "group": "Pre-1600"
+  },
+  {
+   "year": "1088",
+   "year_num": 1088,
+   "html": "<a data-lang=\"en\" data-title=\"Berengar of Tours\">Berengar of Tours</a>, French scholar and theologian (born 999)",
+   "text": "Berengar of Tours, French scholar and theologian (born 999)",
+   "links": [
+    {
+     "text": "Berengar of Tours",
+     "lang": "en",
+     "title": "Berengar of Tours",
+     "missing": false
+    }
+   ],
+   "group": "Pre-1600"
+  },
+  {
+   "year": "1148",
+   "year_num": 1148,
+   "html": "<a data-lang=\"en\" data-title=\"Gilbert de Clare, 1st Earl of Pembroke\">Gilbert de Clare, 1st Earl of Pembroke</a> (born 1100)",
+   "text": "Gilbert de Clare, 1st Earl of Pembroke (born 1100)",
+   "links": [
+    {
+     "text": "Gilbert de Clare, 1st Earl of Pembroke",
+     "lang": "en",
+     "title": "Gilbert de Clare, 1st Earl of Pembroke",
+     "missing": false
+    }
+   ],
+   "group": "Pre-1600"
+  },
+  {
+   "year": "1233",
+   "year_num": 1233,
+   "html": "<a data-lang=\"en\" data-title=\"Matilda of Chester, Countess of Huntingdon\">Matilda of Chester, Countess of Huntingdon</a>, Anglo-Norman noblewoman (born 1171)",
+   "text": "Matilda of Chester, Countess of Huntingdon, Anglo-Norman noblewoman (born 1171)",
+   "links": [
+    {
+     "text": "Matilda of Chester, Countess of Huntingdon",
+     "lang": "en",
+     "title": "Matilda of Chester, Countess of Huntingdon",
+     "missing": false
+    }
+   ],
+   "group": "Pre-1600"
+  },
+  {
+   "year": "1275",
+   "year_num": 1275,
+   "html": "<a data-lang=\"en\" data-title=\"Raymond of Peñafort\">Raymond of Penyafort</a>, Catalan archbishop and saint (born 1175)",
+   "text": "Raymond of Penyafort, Catalan archbishop and saint (born 1175)",
+   "links": [
+    {
+     "text": "Raymond of Penyafort",
+     "lang": "en",
+     "title": "Raymond of Peñafort",
+     "missing": false
+    }
+   ],
+   "group": "Pre-1600"
+  },
+  {
+   "year": "1358",
+   "year_num": 1358,
+   "html": "<a data-lang=\"en\" data-title=\"Gertrude van der Oosten\">Gertrude van der Oosten</a>, Beguine mystic",
+   "text": "Gertrude van der Oosten, Beguine mystic",
+   "links": [
+    {
+     "text": "Gertrude van der Oosten",
+     "lang": "en",
+     "title": "Gertrude van der Oosten",
+     "missing": false
+    }
+   ],
+   "group": "Pre-1600"
+  },
+  {
+   "year": "1406",
+   "year_num": 1406,
+   "html": "<a data-lang=\"en\" data-title=\"Roger Walden\">Roger Walden</a>, English bishop",
+   "text": "Roger Walden, English bishop",
+   "links": [
+    {
+     "text": "Roger Walden",
+     "lang": "en",
+     "title": "Roger Walden",
+     "missing": false
+    }
+   ],
+   "group": "Pre-1600"
+  },
+  {
+   "year": "1448",
+   "year_num": 1448,
+   "html": "<a data-lang=\"en\" data-title=\"Christopher of Bavaria\">Christopher of Bavaria</a>, <a data-lang=\"en\" data-title=\"King of Denmark\">King of Denmark</a>, Norway and Sweden (born 1418)",
+   "text": "Christopher of Bavaria, King of Denmark, Norway and Sweden (born 1418)",
+   "links": [
+    {
+     "text": "Christopher of Bavaria",
+     "lang": "en",
+     "title": "Christopher of Bavaria",
+     "missing": false
+    },
+    {
+     "text": "King of Denmark",
+     "lang": "en",
+     "title": "King of Denmark",
+     "missing": false
+    }
+   ],
+   "group": "Pre-1600"
+  },
+  {
+   "year": "1478",
+   "year_num": 1478,
+   "html": "<a data-lang=\"en\" data-title=\"Uzun Hasan\">Uzun Hasan</a>, Shahanshah of the Turkoman <a data-lang=\"en\" data-title=\"Aq Qoyunlu\">Aq Qoyunlu</a> dynasty (born 1423)",
+   "text": "Uzun Hasan, Shahanshah of the Turkoman Aq Qoyunlu dynasty (born 1423)",
+   "links": [
+    {
+     "text": "Uzun Hasan",
+     "lang": "en",
+     "title": "Uzun Hasan",
+     "missing": false
+    },
+    {
+     "text": "Aq Qoyunlu",
+     "lang": "en",
+     "title": "Aq Qoyunlu",
+     "missing": false
+    }
+   ],
+   "group": "Pre-1600"
+  },
+  {
+   "year": "1537",
+   "year_num": 1537,
+   "html": "<a data-lang=\"en\" data-title=\"Alessandro de' Medici, Duke of Florence\">Alessandro de' Medici, Duke of Florence</a> (born 1510)",
+   "text": "Alessandro de' Medici, Duke of Florence (born 1510)",
+   "links": [
+    {
+     "text": "Alessandro de' Medici, Duke of Florence",
+     "lang": "en",
+     "title": "Alessandro de' Medici, Duke of Florence",
+     "missing": false
+    }
+   ],
+   "group": "Pre-1600"
+  },
+  {
+   "year": "1537",
+   "year_num": 1537,
+   "html": "<a data-lang=\"en\" data-title=\"Baldassare Peruzzi\">Baldassare Peruzzi</a>, Italian architect and painter, designed the <a data-lang=\"en\" data-title=\"Palazzo Massimo alle Colonne\">Palazzo Massimo alle Colonne</a> (born 1481)",
+   "text": "Baldassare Peruzzi, Italian architect and painter, designed the Palazzo Massimo alle Colonne (born 1481)",
+   "links": [
+    {
+     "text": "Baldassare Peruzzi",
+     "lang": "en",
+     "title": "Baldassare Peruzzi",
+     "missing": false
+    },
+    {
+     "text": "Palazzo Massimo alle Colonne",
+     "lang": "en",
+     "title": "Palazzo Massimo alle Colonne",
+     "missing": false
+    }
+   ],
+   "group": "Pre-1600"
+  },
+  {
+   "year": "1616",
+   "year_num": 1616,
+   "html": "<a data-lang=\"en\" data-title=\"Philip Henslowe\">Philip Henslowe</a>, English impresario (born 1550)",
+   "text": "Philip Henslowe, English impresario (born 1550)",
+   "links": [
+    {
+     "text": "Philip Henslowe",
+     "lang": "en",
+     "title": "Philip Henslowe",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1689",
+   "year_num": 1689,
+   "html": "<a data-lang=\"en\" data-title=\"Seth Ward (bishop of Salisbury)\">Seth Ward</a>, English bishop, mathematician, and astronomer (born 1617)",
+   "text": "Seth Ward, English bishop, mathematician, and astronomer (born 1617)",
+   "links": [
+    {
+     "text": "Seth Ward",
+     "lang": "en",
+     "title": "Seth Ward (bishop of Salisbury)",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1693",
+   "year_num": 1693,
+   "html": "<a data-lang=\"en\" data-title=\"Mehmed IV\">Mehmed IV</a>, Ottoman sultan (born 1642)",
+   "text": "Mehmed IV, Ottoman sultan (born 1642)",
+   "links": [
+    {
+     "text": "Mehmed IV",
+     "lang": "en",
+     "title": "Mehmed IV",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1725",
+   "year_num": 1725,
+   "html": "<a data-lang=\"en\" data-title=\"Chikamatsu Monzaemon\">Chikamatsu Monzaemon</a>, Japanese actor and playwright (born 1653)",
+   "text": "Chikamatsu Monzaemon, Japanese actor and playwright (born 1653)",
+   "links": [
+    {
+     "text": "Chikamatsu Monzaemon",
+     "lang": "en",
+     "title": "Chikamatsu Monzaemon",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1731",
+   "year_num": 1731,
+   "html": "<a data-lang=\"en\" data-title=\"Étienne François Geoffroy\">Étienne François Geoffroy</a>, French physician and chemist (born 1672)",
+   "text": "Étienne François Geoffroy, French physician and chemist (born 1672)",
+   "links": [
+    {
+     "text": "Étienne François Geoffroy",
+     "lang": "en",
+     "title": "Étienne François Geoffroy",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1734",
+   "year_num": 1734,
+   "html": "<a data-lang=\"en\" data-title=\"John Dennis (dramatist)\">John Dennis</a>, English playwright and critic (born 1657)",
+   "text": "John Dennis, English playwright and critic (born 1657)",
+   "links": [
+    {
+     "text": "John Dennis",
+     "lang": "en",
+     "title": "John Dennis (dramatist)",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1829",
+   "year_num": 1829,
+   "html": "<a data-lang=\"en\" data-title=\"Josef Dobrovský\">Josef Dobrovský</a>, Czech philologist and historian (born 1753)",
+   "text": "Josef Dobrovský, Czech philologist and historian (born 1753)",
+   "links": [
+    {
+     "text": "Josef Dobrovský",
+     "lang": "en",
+     "title": "Josef Dobrovský",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1831",
+   "year_num": 1831,
+   "html": "<a data-lang=\"en\" data-title=\"Rodolphe Kreutzer\">Rodolphe Kreutzer</a>, French violinist, composer, and conductor (born 1766)",
+   "text": "Rodolphe Kreutzer, French violinist, composer, and conductor (born 1766)",
+   "links": [
+    {
+     "text": "Rodolphe Kreutzer",
+     "lang": "en",
+     "title": "Rodolphe Kreutzer",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1840",
+   "year_num": 1840,
+   "html": "<a data-lang=\"en\" data-title=\"Frances Burney\">Frances Burney</a>, English author and playwright (born 1752)",
+   "text": "Frances Burney, English author and playwright (born 1752)",
+   "links": [
+    {
+     "text": "Frances Burney",
+     "lang": "en",
+     "title": "Frances Burney",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1852",
+   "year_num": 1852,
+   "html": "<a data-lang=\"en\" data-title=\"Louis Braille\">Louis Braille</a>, French educator, invented <a data-lang=\"en\" data-title=\"Braille\">Braille</a> (born 1809)",
+   "text": "Louis Braille, French educator, invented Braille (born 1809)",
+   "links": [
+    {
+     "text": "Louis Braille",
+     "lang": "en",
+     "title": "Louis Braille",
+     "missing": false
+    },
+    {
+     "text": "Braille",
+     "lang": "en",
+     "title": "Braille",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1855",
+   "year_num": 1855,
+   "html": "<a data-lang=\"en\" data-title=\"Giacomo Beltrami\">Giacomo Beltrami</a>, Italian jurist, explorer, and author (born 1779)",
+   "text": "Giacomo Beltrami, Italian jurist, explorer, and author (born 1779)",
+   "links": [
+    {
+     "text": "Giacomo Beltrami",
+     "lang": "en",
+     "title": "Giacomo Beltrami",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1882",
+   "year_num": 1882,
+   "html": "<a data-lang=\"en\" data-title=\"Richard Henry Dana Jr.\">Richard Henry Dana Jr.</a>, American lawyer and politician (born 1815)",
+   "text": "Richard Henry Dana Jr., American lawyer and politician (born 1815)",
+   "links": [
+    {
+     "text": "Richard Henry Dana Jr.",
+     "lang": "en",
+     "title": "Richard Henry Dana Jr.",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1884",
+   "year_num": 1884,
+   "html": "<a data-lang=\"en\" data-title=\"Gregor Mendel\">Gregor Mendel</a>, Czech geneticist and botanist (born 1822)",
+   "text": "Gregor Mendel, Czech geneticist and botanist (born 1822)",
+   "links": [
+    {
+     "text": "Gregor Mendel",
+     "lang": "en",
+     "title": "Gregor Mendel",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1885",
+   "year_num": 1885,
+   "html": "<a data-lang=\"en\" data-title=\"Bharatendu Harishchandra\">Bharatendu Harishchandra</a>, Indian author, poet, and playwright (born 1850)",
+   "text": "Bharatendu Harishchandra, Indian author, poet, and playwright (born 1850)",
+   "links": [
+    {
+     "text": "Bharatendu Harishchandra",
+     "lang": "en",
+     "title": "Bharatendu Harishchandra",
+     "missing": false
+    }
+   ],
+   "group": "1601–1900"
+  },
+  {
+   "year": "1902",
+   "year_num": 1902,
+   "html": "<a data-lang=\"en\" data-title=\"Lars Hertervig\">Lars Hertervig</a>, Norwegian painter (born 1830)",
+   "text": "Lars Hertervig, Norwegian painter (born 1830)",
+   "links": [
+    {
+     "text": "Lars Hertervig",
+     "lang": "en",
+     "title": "Lars Hertervig",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1917",
+   "year_num": 1917,
+   "html": "<a data-lang=\"en\" data-title=\"Hendrick Peter Godfried Quack\">Hendrick Peter Godfried Quack</a>, Dutch economist and historian (born 1834)",
+   "text": "Hendrick Peter Godfried Quack, Dutch economist and historian (born 1834)",
+   "links": [
+    {
+     "text": "Hendrick Peter Godfried Quack",
+     "lang": "en",
+     "title": "Hendrick Peter Godfried Quack",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1918",
+   "year_num": 1918,
+   "html": "<a data-lang=\"en\" data-title=\"Georg Cantor\">Georg Cantor</a>, German mathematician and philosopher (born 1845)",
+   "text": "Georg Cantor, German mathematician and philosopher (born 1845)",
+   "links": [
+    {
+     "text": "Georg Cantor",
+     "lang": "en",
+     "title": "Georg Cantor",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1919",
+   "year_num": 1919,
+   "html": "<a data-lang=\"en\" data-title=\"Theodore Roosevelt\">Theodore Roosevelt</a>, American colonel and politician, 26th <a data-lang=\"en\" data-title=\"President of the United States\">President of the United States</a> (born 1858)",
+   "text": "Theodore Roosevelt, American colonel and politician, 26th President of the United States (born 1858)",
+   "links": [
+    {
+     "text": "Theodore Roosevelt",
+     "lang": "en",
+     "title": "Theodore Roosevelt",
+     "missing": false
+    },
+    {
+     "text": "President of the United States",
+     "lang": "en",
+     "title": "President of the United States",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1921",
+   "year_num": 1921,
+   "html": "<a data-lang=\"en\" data-title=\"Devil Anse Hatfield\">Devil Anse Hatfield</a>, American <a data-lang=\"en\" data-title=\"Confederate States of America\">Confederate</a> <a data-lang=\"en\" data-title=\"Guerrilla warfare\">guerrilla</a> and leader of the Hatfield clan during the <a data-lang=\"en\" data-title=\"Hatfield–McCoy feud\">Hatfield-McCoy feud</a> (born 1839)",
+   "text": "Devil Anse Hatfield, American Confederate guerrilla and leader of the Hatfield clan during the Hatfield-McCoy feud (born 1839)",
+   "links": [
+    {
+     "text": "Devil Anse Hatfield",
+     "lang": "en",
+     "title": "Devil Anse Hatfield",
+     "missing": false
+    },
+    {
+     "text": "Confederate",
+     "lang": "en",
+     "title": "Confederate States of America",
+     "missing": false
+    },
+    {
+     "text": "guerrilla",
+     "lang": "en",
+     "title": "Guerrilla warfare",
+     "missing": false
+    },
+    {
+     "text": "Hatfield-McCoy feud",
+     "lang": "en",
+     "title": "Hatfield–McCoy feud",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1922",
+   "year_num": 1922,
+   "html": "<a data-lang=\"en\" data-title=\"Jakob Rosanes\">Jakob Rosanes</a>, German mathematician and chess player (born 1842)",
+   "text": "Jakob Rosanes, German mathematician and chess player (born 1842)",
+   "links": [
+    {
+     "text": "Jakob Rosanes",
+     "lang": "en",
+     "title": "Jakob Rosanes",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1928",
+   "year_num": 1928,
+   "html": "<a data-lang=\"en\" data-title=\"Alvin Kraenzlein\">Alvin Kraenzlein</a>, American hurdler and long jumper (born 1876)",
+   "text": "Alvin Kraenzlein, American hurdler and long jumper (born 1876)",
+   "links": [
+    {
+     "text": "Alvin Kraenzlein",
+     "lang": "en",
+     "title": "Alvin Kraenzlein",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1928",
+   "year_num": 1928,
+   "html": "<a data-lang=\"en\" data-title=\"Wilhelm Ramsay\">Wilhelm Ramsay</a>, Finnish geologist and professor (born 1865)",
+   "text": "Wilhelm Ramsay, Finnish geologist and professor (born 1865)",
+   "links": [
+    {
+     "text": "Wilhelm Ramsay",
+     "lang": "en",
+     "title": "Wilhelm Ramsay",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1933",
+   "year_num": 1933,
+   "html": "<a data-lang=\"en\" data-title=\"Vladimir de Pachmann\">Vladimir de Pachmann</a>, Russian pianist (born 1848)",
+   "text": "Vladimir de Pachmann, Russian pianist (born 1848)",
+   "links": [
+    {
+     "text": "Vladimir de Pachmann",
+     "lang": "en",
+     "title": "Vladimir de Pachmann",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1934",
+   "year_num": 1934,
+   "html": "<a data-lang=\"en\" data-title=\"Herbert Chapman\">Herbert Chapman</a>, English footballer and manager (born 1878)",
+   "text": "Herbert Chapman, English footballer and manager (born 1878)",
+   "links": [
+    {
+     "text": "Herbert Chapman",
+     "lang": "en",
+     "title": "Herbert Chapman",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1937",
+   "year_num": 1937,
+   "html": "<a data-lang=\"en\" data-title=\"André Bessette\">André Bessette</a>, Canadian saint (born 1845)",
+   "text": "André Bessette, Canadian saint (born 1845)",
+   "links": [
+    {
+     "text": "André Bessette",
+     "lang": "en",
+     "title": "André Bessette",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1938",
+   "year_num": 1938,
+   "html": "<a data-lang=\"en\" data-title=\"Protógenes Guimarães\">Protógenes Guimarães</a>, Brazilian admiral and politician (born 1876)",
+   "text": "Protógenes Guimarães, Brazilian admiral and politician (born 1876)",
+   "links": [
+    {
+     "text": "Protógenes Guimarães",
+     "lang": "en",
+     "title": "Protógenes Guimarães",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1941",
+   "year_num": 1941,
+   "html": "<a data-lang=\"en\" data-title=\"Charley O'Leary\">Charley O'Leary</a>, American baseball player and coach (born 1875)",
+   "text": "Charley O'Leary, American baseball player and coach (born 1875)",
+   "links": [
+    {
+     "text": "Charley O'Leary",
+     "lang": "en",
+     "title": "Charley O'Leary",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1942",
+   "year_num": 1942,
+   "html": "<a data-lang=\"en\" data-title=\"Emma Calvé\">Emma Calvé</a>, French soprano and actress (born 1858)",
+   "text": "Emma Calvé, French soprano and actress (born 1858)",
+   "links": [
+    {
+     "text": "Emma Calvé",
+     "lang": "en",
+     "title": "Emma Calvé",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1942",
+   "year_num": 1942,
+   "html": "<a data-lang=\"en\" data-title=\"Henri de Baillet-Latour\">Henri de Baillet-Latour</a>, Belgian aristocrat, 3rd <a data-lang=\"en\" data-title=\"President of the International Olympic Committee\">President of the International Olympic Committee</a> (born 1876)",
+   "text": "Henri de Baillet-Latour, Belgian aristocrat, 3rd President of the International Olympic Committee (born 1876)",
+   "links": [
+    {
+     "text": "Henri de Baillet-Latour",
+     "lang": "en",
+     "title": "Henri de Baillet-Latour",
+     "missing": false
+    },
+    {
+     "text": "President of the International Olympic Committee",
+     "lang": "en",
+     "title": "President of the International Olympic Committee",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1944",
+   "year_num": 1944,
+   "html": "<a data-lang=\"en\" data-title=\"Ida Tarbell\">Ida Tarbell</a>, American journalist, reformer, and educator (born 1857)",
+   "text": "Ida Tarbell, American journalist, reformer, and educator (born 1857)",
+   "links": [
+    {
+     "text": "Ida Tarbell",
+     "lang": "en",
+     "title": "Ida Tarbell",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1945",
+   "year_num": 1945,
+   "html": "<a data-lang=\"en\" data-title=\"Vladimir Vernadsky\">Vladimir Vernadsky</a>, Russian mineralogist and chemist (born 1863)",
+   "text": "Vladimir Vernadsky, Russian mineralogist and chemist (born 1863)",
+   "links": [
+    {
+     "text": "Vladimir Vernadsky",
+     "lang": "en",
+     "title": "Vladimir Vernadsky",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1949",
+   "year_num": 1949,
+   "html": "<a data-lang=\"en\" data-title=\"Victor Fleming\">Victor Fleming</a>, American director, producer, and cinematographer (born 1883)",
+   "text": "Victor Fleming, American director, producer, and cinematographer (born 1883)",
+   "links": [
+    {
+     "text": "Victor Fleming",
+     "lang": "en",
+     "title": "Victor Fleming",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1966",
+   "year_num": 1966,
+   "html": "<a data-lang=\"en\" data-title=\"Jean Lurçat\">Jean Lurçat</a>, French painter (born 1892)",
+   "text": "Jean Lurçat, French painter (born 1892)",
+   "links": [
+    {
+     "text": "Jean Lurçat",
+     "lang": "en",
+     "title": "Jean Lurçat",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1972",
+   "year_num": 1972,
+   "html": "<a data-lang=\"en\" data-title=\"Chen Yi (marshal)\">Chen Yi</a>, Chinese general and politician, <a data-lang=\"en\" data-title=\"Foreign Minister of the People's Republic of China\">Foreign Minister of the People's Republic of China</a> (born 1901)",
+   "text": "Chen Yi, Chinese general and politician, Foreign Minister of the People's Republic of China (born 1901)",
+   "links": [
+    {
+     "text": "Chen Yi",
+     "lang": "en",
+     "title": "Chen Yi (marshal)",
+     "missing": false
+    },
+    {
+     "text": "Foreign Minister of the People's Republic of China",
+     "lang": "en",
+     "title": "Foreign Minister of the People's Republic of China",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1974",
+   "year_num": 1974,
+   "html": "<a data-lang=\"en\" data-title=\"David Alfaro Siqueiros\">David Alfaro Siqueiros</a>, Mexican painter (born 1896)",
+   "text": "David Alfaro Siqueiros, Mexican painter (born 1896)",
+   "links": [
+    {
+     "text": "David Alfaro Siqueiros",
+     "lang": "en",
+     "title": "David Alfaro Siqueiros",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1978",
+   "year_num": 1978,
+   "html": "<a data-lang=\"en\" data-title=\"Burt Munro\">Burt Munro</a>, New Zealand motorcycle racer (born 1899)",
+   "text": "Burt Munro, New Zealand motorcycle racer (born 1899)",
+   "links": [
+    {
+     "text": "Burt Munro",
+     "lang": "en",
+     "title": "Burt Munro",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1981",
+   "year_num": 1981,
+   "html": "<a data-lang=\"en\" data-title=\"A. J. Cronin\">A. J. Cronin</a>, Scottish physician and author (born 1896)",
+   "text": "A. J. Cronin, Scottish physician and author (born 1896)",
+   "links": [
+    {
+     "text": "A. J. Cronin",
+     "lang": "en",
+     "title": "A. J. Cronin",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1984",
+   "year_num": 1984,
+   "html": "<a data-lang=\"en\" data-title=\"Ernest Laszlo\">Ernest Laszlo</a>, Hungarian-American cinematographer (born 1898)",
+   "text": "Ernest Laszlo, Hungarian-American cinematographer (born 1898)",
+   "links": [
+    {
+     "text": "Ernest Laszlo",
+     "lang": "en",
+     "title": "Ernest Laszlo",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1990",
+   "year_num": 1990,
+   "html": "<a data-lang=\"en\" data-title=\"Ian Charleson\">Ian Charleson</a>, Scottish-English actor (born 1949)",
+   "text": "Ian Charleson, Scottish-English actor (born 1949)",
+   "links": [
+    {
+     "text": "Ian Charleson",
+     "lang": "en",
+     "title": "Ian Charleson",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1990",
+   "year_num": 1990,
+   "html": "<a data-lang=\"en\" data-title=\"Pavel Cherenkov\">Pavel Cherenkov</a>, Russian physicist and academic, <a data-lang=\"en\" data-title=\"Nobel Prize in Physics\">Nobel Prize</a> laureate (born 1904)",
+   "text": "Pavel Cherenkov, Russian physicist and academic, Nobel Prize laureate (born 1904)",
+   "links": [
+    {
+     "text": "Pavel Cherenkov",
+     "lang": "en",
+     "title": "Pavel Cherenkov",
+     "missing": false
+    },
+    {
+     "text": "Nobel Prize",
+     "lang": "en",
+     "title": "Nobel Prize in Physics",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1991",
+   "year_num": 1991,
+   "html": "<a data-lang=\"en\" data-title=\"Alan Wiggins\">Alan Wiggins</a>, American baseball player (born 1958)",
+   "text": "Alan Wiggins, American baseball player (born 1958)",
+   "links": [
+    {
+     "text": "Alan Wiggins",
+     "lang": "en",
+     "title": "Alan Wiggins",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1992",
+   "year_num": 1992,
+   "html": "<a data-lang=\"en\" data-title=\"Steve Gilpin\">Steve Gilpin</a>, New Zealand vocalist and songwriter (born 1949)",
+   "text": "Steve Gilpin, New Zealand vocalist and songwriter (born 1949)",
+   "links": [
+    {
+     "text": "Steve Gilpin",
+     "lang": "en",
+     "title": "Steve Gilpin",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1993",
+   "year_num": 1993,
+   "html": "<a data-lang=\"en\" data-title=\"Dizzy Gillespie\">Dizzy Gillespie</a>, American singer-songwriter and trumpet player (born 1917)",
+   "text": "Dizzy Gillespie, American singer-songwriter and trumpet player (born 1917)",
+   "links": [
+    {
+     "text": "Dizzy Gillespie",
+     "lang": "en",
+     "title": "Dizzy Gillespie",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1993",
+   "year_num": 1993,
+   "html": "<a data-lang=\"en\" data-title=\"Rudolf Nureyev\">Rudolf Nureyev</a>, Russian-French dancer and choreographer (born 1938)",
+   "text": "Rudolf Nureyev, Russian-French dancer and choreographer (born 1938)",
+   "links": [
+    {
+     "text": "Rudolf Nureyev",
+     "lang": "en",
+     "title": "Rudolf Nureyev",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1995",
+   "year_num": 1995,
+   "html": "<a data-lang=\"en\" data-title=\"Joe Slovo\">Joe Slovo</a>, Lithuanian-South African lawyer and politician (born 1926)",
+   "text": "Joe Slovo, Lithuanian-South African lawyer and politician (born 1926)",
+   "links": [
+    {
+     "text": "Joe Slovo",
+     "lang": "en",
+     "title": "Joe Slovo",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "1999",
+   "year_num": 1999,
+   "html": "<a data-lang=\"en\" data-title=\"Michel Petrucciani\">Michel Petrucciani</a>, French-American pianist (born 1962)",
+   "text": "Michel Petrucciani, French-American pianist (born 1962)",
+   "links": [
+    {
+     "text": "Michel Petrucciani",
+     "lang": "en",
+     "title": "Michel Petrucciani",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "2004",
+   "year_num": 2004,
+   "html": "<a data-lang=\"en\" data-title=\"Pierre Charles (Dominican politician)\">Pierre Charles</a>, Dominican educator and politician, 5th <a data-lang=\"en\" data-title=\"Prime Minister of Dominica\">Prime Minister of Dominica</a> (born 1954)",
+   "text": "Pierre Charles, Dominican educator and politician, 5th Prime Minister of Dominica (born 1954)",
+   "links": [
+    {
+     "text": "Pierre Charles",
+     "lang": "en",
+     "title": "Pierre Charles (Dominican politician)",
+     "missing": false
+    },
+    {
+     "text": "Prime Minister of Dominica",
+     "lang": "en",
+     "title": "Prime Minister of Dominica",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "2005",
+   "year_num": 2005,
+   "html": "<a data-lang=\"en\" data-title=\"Eileen Desmond\">Eileen Desmond</a>, Irish civil servant and politician, 12th <a data-lang=\"en\" data-title=\"Minister for Health (Ireland)\">Irish Minister for Health</a> (born 1932)",
+   "text": "Eileen Desmond, Irish civil servant and politician, 12th Irish Minister for Health (born 1932)",
+   "links": [
+    {
+     "text": "Eileen Desmond",
+     "lang": "en",
+     "title": "Eileen Desmond",
+     "missing": false
+    },
+    {
+     "text": "Irish Minister for Health",
+     "lang": "en",
+     "title": "Minister for Health (Ireland)",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "2005",
+   "year_num": 2005,
+   "html": "<a data-lang=\"en\" data-title=\"Lois Hole\">Lois Hole</a>, Canadian academic and politician, 15th <a data-lang=\"en\" data-title=\"Lieutenant Governor of Alberta\">Lieutenant Governor of Alberta</a> (born 1929)",
+   "text": "Lois Hole, Canadian academic and politician, 15th Lieutenant Governor of Alberta (born 1929)",
+   "links": [
+    {
+     "text": "Lois Hole",
+     "lang": "en",
+     "title": "Lois Hole",
+     "missing": false
+    },
+    {
+     "text": "Lieutenant Governor of Alberta",
+     "lang": "en",
+     "title": "Lieutenant Governor of Alberta",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "2005",
+   "year_num": 2005,
+   "html": "<a data-lang=\"en\" data-title=\"Tarquinio Provini\">Tarquinio Provini</a>, Italian motorcycle racer (born 1933)",
+   "text": "Tarquinio Provini, Italian motorcycle racer (born 1933)",
+   "links": [
+    {
+     "text": "Tarquinio Provini",
+     "lang": "en",
+     "title": "Tarquinio Provini",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "2006",
+   "year_num": 2006,
+   "html": "<a data-lang=\"en\" data-title=\"Lou Rawls\">Lou Rawls</a>, American singer-songwriter (born 1933)",
+   "text": "Lou Rawls, American singer-songwriter (born 1933)",
+   "links": [
+    {
+     "text": "Lou Rawls",
+     "lang": "en",
+     "title": "Lou Rawls",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "2007",
+   "year_num": 2007,
+   "html": "<a data-lang=\"en\" data-title=\"Roberta Wohlstetter\">Roberta Wohlstetter</a>, American political scientist, historian, and academic (born 1912)",
+   "text": "Roberta Wohlstetter, American political scientist, historian, and academic (born 1912)",
+   "links": [
+    {
+     "text": "Roberta Wohlstetter",
+     "lang": "en",
+     "title": "Roberta Wohlstetter",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "2008",
+   "year_num": 2008,
+   "html": "<a data-lang=\"en\" data-title=\"Shmuel Berenbaum\">Shmuel Berenbaum</a>, Rabbi of <a data-lang=\"en\" data-title=\"Mir Yeshiva (Brooklyn)\">Mir Yeshiva (Brooklyn)</a> (born 1920)",
+   "text": "Shmuel Berenbaum, Rabbi of Mir Yeshiva (Brooklyn) (born 1920)",
+   "links": [
+    {
+     "text": "Shmuel Berenbaum",
+     "lang": "en",
+     "title": "Shmuel Berenbaum",
+     "missing": false
+    },
+    {
+     "text": "Mir Yeshiva (Brooklyn)",
+     "lang": "en",
+     "title": "Mir Yeshiva (Brooklyn)",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "2011",
+   "year_num": 2011,
+   "html": "<a data-lang=\"en\" data-title=\"Uche Okafor\">Uche Okafor</a>, Nigerian footballer, coach, and sportscaster (born 1967)",
+   "text": "Uche Okafor, Nigerian footballer, coach, and sportscaster (born 1967)",
+   "links": [
+    {
+     "text": "Uche Okafor",
+     "lang": "en",
+     "title": "Uche Okafor",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "2012",
+   "year_num": 2012,
+   "html": "<a data-lang=\"en\" data-title=\"Bob Holness\">Bob Holness</a>, South African-English radio and television host (born 1928)",
+   "text": "Bob Holness, South African-English radio and television host (born 1928)",
+   "links": [
+    {
+     "text": "Bob Holness",
+     "lang": "en",
+     "title": "Bob Holness",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "2013",
+   "year_num": 2013,
+   "html": "<a data-lang=\"en\" data-title=\"Ruth Carter Stevenson\">Ruth Carter Stevenson</a>, American art collector, founded the <a data-lang=\"en\" data-title=\"Amon Carter Museum of American Art\">Amon Carter Museum of American Art</a> (born 1923)",
+   "text": "Ruth Carter Stevenson, American art collector, founded the Amon Carter Museum of American Art (born 1923)",
+   "links": [
+    {
+     "text": "Ruth Carter Stevenson",
+     "lang": "en",
+     "title": "Ruth Carter Stevenson",
+     "missing": false
+    },
+    {
+     "text": "Amon Carter Museum of American Art",
+     "lang": "en",
+     "title": "Amon Carter Museum of American Art",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "2014",
+   "year_num": 2014,
+   "html": "<a data-lang=\"en\" data-title=\"Marina Ginestà\">Marina Ginestà</a>, French Resistance soldier and photographer (born 1919)",
+   "text": "Marina Ginestà, French Resistance soldier and photographer (born 1919)",
+   "links": [
+    {
+     "text": "Marina Ginestà",
+     "lang": "en",
+     "title": "Marina Ginestà",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "2014",
+   "year_num": 2014,
+   "html": "<a data-lang=\"en\" data-title=\"Nelson Ned\">Nelson Ned</a>, Brazilian singer-songwriter (born 1947)",
+   "text": "Nelson Ned, Brazilian singer-songwriter (born 1947)",
+   "links": [
+    {
+     "text": "Nelson Ned",
+     "lang": "en",
+     "title": "Nelson Ned",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "2014",
+   "year_num": 2014,
+   "html": "<a data-lang=\"en\" data-title=\"Julian Rotter\">Julian Rotter</a>, American psychologist and academic (born 1916)",
+   "text": "Julian Rotter, American psychologist and academic (born 1916)",
+   "links": [
+    {
+     "text": "Julian Rotter",
+     "lang": "en",
+     "title": "Julian Rotter",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "2015",
+   "year_num": 2015,
+   "html": "<a data-lang=\"en\" data-title=\"John Mason (meteorologist)\">Basil John Mason</a>, English meteorologist and academic (born 1923)",
+   "text": "Basil John Mason, English meteorologist and academic (born 1923)",
+   "links": [
+    {
+     "text": "Basil John Mason",
+     "lang": "en",
+     "title": "John Mason (meteorologist)",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "2016",
+   "year_num": 2016,
+   "html": "<a data-lang=\"en\" data-title=\"Pat Harrington Jr.\">Pat Harrington, Jr.</a>, American actor and screenwriter (born 1929)",
+   "text": "Pat Harrington, Jr., American actor and screenwriter (born 1929)",
+   "links": [
+    {
+     "text": "Pat Harrington, Jr.",
+     "lang": "en",
+     "title": "Pat Harrington Jr.",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "2016",
+   "year_num": 2016,
+   "html": "<a data-lang=\"en\" data-title=\"Florence King\">Florence King</a>, American journalist and author (born 1936)",
+   "text": "Florence King, American journalist and author (born 1936)",
+   "links": [
+    {
+     "text": "Florence King",
+     "lang": "en",
+     "title": "Florence King",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "2016",
+   "year_num": 2016,
+   "html": "<a data-lang=\"en\" data-title=\"Christy O'Connor Jnr\">Christy O'Connor Jnr</a>, Irish golfer and architect (born 1948)",
+   "text": "Christy O'Connor Jnr, Irish golfer and architect (born 1948)",
+   "links": [
+    {
+     "text": "Christy O'Connor Jnr",
+     "lang": "en",
+     "title": "Christy O'Connor Jnr",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "2016",
+   "year_num": 2016,
+   "html": "<a data-lang=\"en\" data-title=\"Silvana Pampanini\">Silvana Pampanini</a>, Italian model, actress, and director, <a data-lang=\"en\" data-title=\"Miss Italia\">Miss Italy 1946</a> (born 1925)",
+   "text": "Silvana Pampanini, Italian model, actress, and director, Miss Italy 1946 (born 1925)",
+   "links": [
+    {
+     "text": "Silvana Pampanini",
+     "lang": "en",
+     "title": "Silvana Pampanini",
+     "missing": false
+    },
+    {
+     "text": "Miss Italy 1946",
+     "lang": "en",
+     "title": "Miss Italia",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "2017",
+   "year_num": 2017,
+   "html": "<a data-lang=\"en\" data-title=\"Octavio Lepage\">Octavio Lepage</a>, Venezuelan politician, <a data-lang=\"en\" data-title=\"President of Venezuela\">President of Venezuela</a> (born 1923)",
+   "text": "Octavio Lepage, Venezuelan politician, President of Venezuela (born 1923)",
+   "links": [
+    {
+     "text": "Octavio Lepage",
+     "lang": "en",
+     "title": "Octavio Lepage",
+     "missing": false
+    },
+    {
+     "text": "President of Venezuela",
+     "lang": "en",
+     "title": "President of Venezuela",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "2017",
+   "year_num": 2017,
+   "html": "<a data-lang=\"en\" data-title=\"Om Puri\">Om Puri</a>, Indian actor (born 1950)",
+   "text": "Om Puri, Indian actor (born 1950)",
+   "links": [
+    {
+     "text": "Om Puri",
+     "lang": "en",
+     "title": "Om Puri",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "2019",
+   "year_num": 2019,
+   "html": "<a data-lang=\"en\" data-title=\"José Ramón Fernández\">José Ramón Fernández</a>, Cuban revolution leader (born 1923)",
+   "text": "José Ramón Fernández, Cuban revolution leader (born 1923)",
+   "links": [
+    {
+     "text": "José Ramón Fernández",
+     "lang": "en",
+     "title": "José Ramón Fernández",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "2019",
+   "year_num": 2019,
+   "html": "<a data-lang=\"en\" data-title=\"Lamin Sanneh\">Lamin Sanneh</a>, Gambian-born American professor (born 1942)",
+   "text": "Lamin Sanneh, Gambian-born American professor (born 1942)",
+   "links": [
+    {
+     "text": "Lamin Sanneh",
+     "lang": "en",
+     "title": "Lamin Sanneh",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "2019",
+   "year_num": 2019,
+   "html": "<a data-lang=\"en\" data-title=\"W. Morgan Sheppard\">W. Morgan Sheppard</a>, British actor (born 1932)",
+   "text": "W. Morgan Sheppard, British actor (born 1932)",
+   "links": [
+    {
+     "text": "W. Morgan Sheppard",
+     "lang": "en",
+     "title": "W. Morgan Sheppard",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "2019",
+   "year_num": 2019,
+   "html": "<a data-lang=\"en\" data-title=\"Paul Streeten\">Paul Streeten</a>, Austrian-born British economics professor (born 1917)",
+   "text": "Paul Streeten, Austrian-born British economics professor (born 1917)",
+   "links": [
+    {
+     "text": "Paul Streeten",
+     "lang": "en",
+     "title": "Paul Streeten",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "2020",
+   "year_num": 2020,
+   "html": "<a data-lang=\"en\" data-title=\"Richard Maponya\">Richard Maponya</a>, South African businessman (born 1920)",
+   "text": "Richard Maponya, South African businessman (born 1920)",
+   "links": [
+    {
+     "text": "Richard Maponya",
+     "lang": "en",
+     "title": "Richard Maponya",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "2021",
+   "year_num": 2021,
+   "html": "<a data-lang=\"en\" data-title=\"Killing of Ashli Babbitt\">Ashli Babbitt</a>, American participant in the <a data-lang=\"en\" data-title=\"January 6 United States Capitol attack\">January 6 United States Capitol attack</a>",
+   "text": "Ashli Babbitt, American participant in the January 6 United States Capitol attack",
+   "links": [
+    {
+     "text": "Ashli Babbitt",
+     "lang": "en",
+     "title": "Killing of Ashli Babbitt",
+     "missing": false
+    },
+    {
+     "text": "January 6 United States Capitol attack",
+     "lang": "en",
+     "title": "January 6 United States Capitol attack",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "2021",
+   "year_num": 2021,
+   "html": "<a data-lang=\"en\" data-title=\"Gord Renwick\">Gordon Renwick</a>, Canadian ice hockey administrator and businessman (born 1935)",
+   "text": "Gordon Renwick, Canadian ice hockey administrator and businessman (born 1935)",
+   "links": [
+    {
+     "text": "Gordon Renwick",
+     "lang": "en",
+     "title": "Gord Renwick",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "2021",
+   "year_num": 2021,
+   "html": "<a data-lang=\"en\" data-title=\"James Cross\">James Cross</a>, British diplomat kidnapped during the 1970 <a data-lang=\"en\" data-title=\"October crisis\">October crisis</a> in Québec (born 1921)",
+   "text": "James Cross, British diplomat kidnapped during the 1970 October crisis in Québec (born 1921)",
+   "links": [
+    {
+     "text": "James Cross",
+     "lang": "en",
+     "title": "James Cross",
+     "missing": false
+    },
+    {
+     "text": "October crisis",
+     "lang": "en",
+     "title": "October crisis",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "2022",
+   "year_num": 2022,
+   "html": "<a data-lang=\"en\" data-title=\"Peter Bogdanovich\">Peter Bogdanovich</a>, American actor, director, producer, and screenwriter (born 1939)",
+   "text": "Peter Bogdanovich, American actor, director, producer, and screenwriter (born 1939)",
+   "links": [
+    {
+     "text": "Peter Bogdanovich",
+     "lang": "en",
+     "title": "Peter Bogdanovich",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "2022",
+   "year_num": 2022,
+   "html": "<a data-lang=\"en\" data-title=\"Sidney Poitier\">Sidney Poitier</a>, Bahamian-American actor, director, and diplomat (born 1927)",
+   "text": "Sidney Poitier, Bahamian-American actor, director, and diplomat (born 1927)",
+   "links": [
+    {
+     "text": "Sidney Poitier",
+     "lang": "en",
+     "title": "Sidney Poitier",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "2022",
+   "year_num": 2022,
+   "html": "<a data-lang=\"en\" data-title=\"F. Sionil José\">Francisco Sionil Jose</a>, Philippine novelist (born 1924)",
+   "text": "Francisco Sionil Jose, Philippine novelist (born 1924)",
+   "links": [
+    {
+     "text": "Francisco Sionil Jose",
+     "lang": "en",
+     "title": "F. Sionil José",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  },
+  {
+   "year": "2023",
+   "year_num": 2023,
+   "html": "<a data-lang=\"en\" data-title=\"Mary Lou Kownacki\">Mary Lou Kownacki</a>, American Roman Catholic nun, peace activist, and writer (born 1941)",
+   "text": "Mary Lou Kownacki, American Roman Catholic nun, peace activist, and writer (born 1941)",
+   "links": [
+    {
+     "text": "Mary Lou Kownacki",
+     "lang": "en",
+     "title": "Mary Lou Kownacki",
+     "missing": false
+    }
+   ],
+   "group": "1901–present"
+  }
+ ],
+ "holidays": [
+  {
+   "html": "Christian <a data-lang=\"en\" data-title=\"Calendar of saints\">Feast day</a>:",
+   "text": "Christian Feast day:",
+   "links": [
+    {
+     "text": "Feast day",
+     "lang": "en",
+     "title": "Calendar of saints",
+     "missing": false
+    }
+   ],
+   "children": [
+    {
+     "html": "<a data-lang=\"en\" data-title=\"André Bessette\">André Bessette</a> (<a data-lang=\"en\" data-title=\"Catholic Church\">Roman Catholic Church</a>)",
+     "text": "André Bessette (Roman Catholic Church)",
+     "links": [
+      {
+       "text": "André Bessette",
+       "lang": "en",
+       "title": "André Bessette",
+       "missing": false
+      },
+      {
+       "text": "Roman Catholic Church",
+       "lang": "en",
+       "title": "Catholic Church",
+       "missing": false
+      }
+     ]
+    },
+    {
+     "html": "<a data-lang=\"en\" data-title=\"January 6 (Eastern Orthodox liturgics)\">January 6 (Eastern Orthodox liturgics)</a>",
+     "text": "January 6 (Eastern Orthodox liturgics)",
+     "links": [
+      {
+       "text": "January 6 (Eastern Orthodox liturgics)",
+       "lang": "en",
+       "title": "January 6 (Eastern Orthodox liturgics)",
+       "missing": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "html": "<a data-lang=\"en\" data-title=\"Christmas\">Christmas</a>:",
+   "text": "Christmas:",
+   "links": [
+    {
+     "text": "Christmas",
+     "lang": "en",
+     "title": "Christmas",
+     "missing": false
+    }
+   ],
+   "children": [
+    {
+     "html": "<a data-lang=\"en\" data-title=\"Christmas\">Christmas</a> (<a data-lang=\"en\" data-title=\"Armenian Apostolic Church\">Armenian Apostolic Church</a>)",
+     "text": "Christmas (Armenian Apostolic Church)",
+     "links": [
+      {
+       "text": "Christmas",
+       "lang": "en",
+       "title": "Christmas",
+       "missing": false
+      },
+      {
+       "text": "Armenian Apostolic Church",
+       "lang": "en",
+       "title": "Armenian Apostolic Church",
+       "missing": false
+      }
+     ]
+    },
+    {
+     "html": "<a data-lang=\"en\" data-title=\"Christmas in Russia\">Christmas Eve</a> (<a data-lang=\"en\" data-title=\"Russia\">Russia</a>)",
+     "text": "Christmas Eve (Russia)",
+     "links": [
+      {
+       "text": "Christmas Eve",
+       "lang": "en",
+       "title": "Christmas in Russia",
+       "missing": false
+      },
+      {
+       "text": "Russia",
+       "lang": "en",
+       "title": "Russia",
+       "missing": false
+      }
+     ]
+    },
+    {
+     "html": "<a data-lang=\"en\" data-title=\"Christmas in Ukraine\">Christmas Eve</a> (<a data-lang=\"en\" data-title=\"Ukraine\">Ukraine</a>)",
+     "text": "Christmas Eve (Ukraine)",
+     "links": [
+      {
+       "text": "Christmas Eve",
+       "lang": "en",
+       "title": "Christmas in Ukraine",
+       "missing": false
+      },
+      {
+       "text": "Ukraine",
+       "lang": "en",
+       "title": "Ukraine",
+       "missing": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "html": "<a data-lang=\"en\" data-title=\"Epiphany (holiday)\">Epiphany</a> or Three Kings' Day (<a data-lang=\"en\" data-title=\"Western Christianity\">Western Christianity</a>) or <a data-lang=\"en\" data-title=\"Theophany\">Theophany</a> (<a data-lang=\"en\" data-title=\"Eastern Christianity\">Eastern Christianity</a>), and its related observances:",
+   "text": "Epiphany or Three Kings' Day (Western Christianity) or Theophany (Eastern Christianity), and its related observances:",
+   "links": [
+    {
+     "text": "Epiphany",
+     "lang": "en",
+     "title": "Epiphany (holiday)",
+     "missing": false
+    },
+    {
+     "text": "Western Christianity",
+     "lang": "en",
+     "title": "Western Christianity",
+     "missing": false
+    },
+    {
+     "text": "Theophany",
+     "lang": "en",
+     "title": "Theophany",
+     "missing": false
+    },
+    {
+     "text": "Eastern Christianity",
+     "lang": "en",
+     "title": "Eastern Christianity",
+     "missing": false
+    }
+   ],
+   "children": [
+    {
+     "html": "<a data-lang=\"en\" data-title=\"Little Christmas\">Little Christmas</a> (<a data-lang=\"en\" data-title=\"Irish calendar\">Ireland</a>)",
+     "text": "Little Christmas (Ireland)",
+     "links": [
+      {
+       "text": "Little Christmas",
+       "lang": "en",
+       "title": "Little Christmas",
+       "missing": false
+      },
+      {
+       "text": "Ireland",
+       "lang": "en",
+       "title": "Irish calendar",
+       "missing": false
+      }
+     ]
+    },
+    {
+     "html": "<a data-lang=\"en\" data-title=\"Christmas in Iceland\">Þrettándinn</a> (<a data-lang=\"en\" data-title=\"Iceland\">Iceland</a>)",
+     "text": "Þrettándinn (Iceland)",
+     "links": [
+      {
+       "text": "Þrettándinn",
+       "lang": "en",
+       "title": "Christmas in Iceland",
+       "missing": false
+      },
+      {
+       "text": "Iceland",
+       "lang": "en",
+       "title": "Iceland",
+       "missing": false
+      }
+     ]
+    },
+    {
+     "html": "Epiphany (<a data-lang=\"en\" data-title=\"Public holiday\">Public holiday</a> in <a data-lang=\"en\" data-title=\"Vatican City\">Vatican City</a>)",
+     "text": "Epiphany (Public holiday in Vatican City)",
+     "links": [
+      {
+       "text": "Public holiday",
+       "lang": "en",
+       "title": "Public holiday",
+       "missing": false
+      },
+      {
+       "text": "Vatican City",
+       "lang": "en",
+       "title": "Vatican City",
+       "missing": false
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
