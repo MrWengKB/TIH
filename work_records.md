@@ -1,10 +1,12 @@
 # 工作记录
 
+- 2026-12-17：仓库改名为 MrWengKB/TIH，网站地址 https://mrwengkb.github.io/TIH/
+
 本站的构建过程、技术方案和约定。最后更新：2026-12-17。
 
 ## 1. 项目约定
 
-- 仓库 MrWengKB/TodayInHistory，直接推送到 `main`，不建分支、不开 PR（长期授权）。
+- 仓库 MrWengKB/TIH（网站地址 https://mrwengkb.github.io/TIH/），直接推送到 `main`，不建分支、不开 PR（长期授权）。
 - 按月逐批推进：抓取顺序为 12 月 → 1 月 → 2 月 → … → 11 月；上一个月抓完后另开新线程抓下一个月。双语合并也按月逐批，上一个月合并完成且该月已抓好后，另开新线程合并下一个月。目的是减少上下文累积。
 - 抓取维基日期页和双语合并都使用 Opus。
 - 维基 API 限流时，改用 dumps.wikimedia.org 的转储数据。

@@ -30,7 +30,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW = os.path.join(ROOT, "data", "raw")
 DUMPS = os.path.join(ROOT, ".cache", "dumps")
-UA = "TodayInHistoryDataFetcher/0.1 (https://github.com/mrwengkb/todayinhistory)"
+UA = "TIHDataFetcher/0.1 (https://github.com/mrwengkb/TIH)"
 FILES = ["zhwiki-latest-page.sql.gz", "zhwiki-latest-redirect.sql.gz",
          "zhwiki-latest-langlinks.sql.gz", "enwiki-latest-page.sql.gz",
          "enwiki-latest-redirect.sql.gz"]

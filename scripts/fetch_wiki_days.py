@@ -34,7 +34,7 @@ from bs4 import BeautifulSoup, NavigableString, Tag
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW = os.path.join(ROOT, "data", "raw")
 CACHE = os.path.join(ROOT, ".cache")
-UA = "TodayInHistoryDataFetcher/0.1 (https://github.com/mrwengkb/todayinhistory)"
+UA = "TIHDataFetcher/0.1 (https://github.com/mrwengkb/TIH)"
 
 SESSION = requests.Session()
 SESSION.headers["User-Agent"] = UA
