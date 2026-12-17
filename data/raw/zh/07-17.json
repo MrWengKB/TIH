@@ -4567,8 +4567,8 @@
   {
    "year": "1961年",
    "year_num": 1961,
-   "html": "<a data-lang=\"zh\" data-title=\"泰·柯布\">泰·柯布</a>，<a data-lang=\"zh\" data-title=\"美國\">美国</a>职业<a data-lang=\"zh\" data-title=\"棒球\">棒球</a>运动员（<a data-lang=\"zh\" data-title=\"1961年\">1961年</a>出生）",
-   "text": "泰·柯布，美国职业棒球运动员（1961年出生）",
+   "html": "<a data-lang=\"zh\" data-title=\"泰·柯布\">泰·柯布</a>，<a data-lang=\"zh\" data-title=\"美國\">美国</a>职业<a data-lang=\"zh\" data-title=\"棒球\">棒球</a>运动员（<a data-lang=\"zh\" data-title=\"1886年\">1886年</a>出生）",
+   "text": "泰·柯布，美国职业棒球运动员（1886年出生）",
    "links": [
     {
      "text": "1961年",
@@ -4595,9 +4595,9 @@
      "missing": false
     },
     {
-     "text": "1961年",
+     "text": "1886年",
      "lang": "zh",
-     "title": "1961年",
+     "title": "1886年",
      "missing": false
     }
    ]
