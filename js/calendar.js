@@ -18,15 +18,13 @@ function render() {
     let h = `<h2>${t.monthNames[m]}</h2><div class="grid">`;
     for (let i = 0; i < 7; i++) h += `<span class="wd">${t.weekdays[(i + t.weekStart) % 7]}</span>`;
     for (let i = 0; i < first; i++) h += '<span></span>';
-    for (let d = 1; d <= days; d++) {
-      const cls = [(new Date(Y, m, d).getDay() === 0) ? 'sun' : '', (m === now.getMonth() && d === now.getDate()) ? 'today' : ''].join(' ').trim();
+    const extra = (m === 1 && !leap) ? 1 : 0; // Feb 29 in a common year: greyed but clickable
+    for (let d = 1; d <= days + extra; d++) {
+      const cls = [d > days ? 'off' : (new Date(Y, m, d).getDay() === 0) ? 'sun' : '', (m === now.getMonth() && d === now.getDate()) ? 'today' : ''].join(' ').trim();
       h += `<a href="index.html#${pad(m + 1)}-${pad(d)}"${cls ? ` class="${cls}"` : ''}>${d}</a>`;
     }
     sec.innerHTML = h + '</div>'; box.appendChild(sec);
   }
-  const ln = document.getElementById('leap');
-  ln.hidden = leap;
-  if (!leap) ln.innerHTML = `<a href="index.html#02-29">${t.leap}</a>`;
 }
 document.getElementById('lang-toggle').onclick = () => { lang = lang === 'zh' ? 'en' : 'zh'; setLang(lang); render(); };
 render();
