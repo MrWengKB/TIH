@@ -1,0 +1,14 @@
+{
+  "_comment": "Entries that repeat an entry already on the page (often a sub-item of an English holiday list, or the same event under a different year). Dropped at build time; value = the entry it repeats.",
+  "12-06": {"zh.holidays.0": "en.holidays.2.6.0"},
+  "12-08": {"zh.holidays.0": "en.holidays.3.3", "zh.holidays.2": "en.holidays.3.3.3"},
+  "12-12": {"zh.holidays.0": "en.holidays.0.8"},
+  "12-13": {"zh.holidays.3": "en.holidays.0.4.0", "zh.holidays.5": "en.holidays.0.4.1"},
+  "12-14": {"zh.holidays.0": "en.holidays.0.1"},
+  "12-17": {"zh.events.28": "en.events.55"},
+  "12-19": {"zh.holidays.1": "en.holidays.0.5"},
+  "12-25": {"en.holidays.4": "zh.holidays.2.1"},
+  "12-26": {"zh.holidays.3": "en.holidays.5.0"},
+  "12-27": {"zh.events.2": "en.events.1"},
+  "12-31": {"zh.events.19": "en.events.38", "zh.holidays.3": "en.holidays.2.4"}
+}

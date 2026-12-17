@@ -19,3 +19,22 @@ a{color:var(--accent)}
 .sec>summary::before{content:"▸ ";color:var(--accent)}
 .sec[open]>summary::before{content:"▾ "}
 .sec .body{padding:0 1rem 1rem;color:var(--muted)}
+.sec .body{color:var(--fg)}
+.sec>summary .count{font-weight:400;font-size:.8rem;color:var(--muted);margin-left:.3rem}
+.era{font-size:.95rem;color:var(--muted);margin:1rem 0 .3rem;font-weight:600;border-bottom:1px solid var(--line)}
+.list{list-style:none;margin:0;padding:0}
+.list li{padding:.25rem 0}
+.list ul{list-style:disc;margin:.2rem 0 .2rem 1.4rem;padding:0}
+.list ul li{padding:.1rem 0}
+.yr{display:inline-block;min-width:4.2em;font-weight:600;color:var(--accent);font-variant-numeric:tabular-nums}
+.list ul .yr{display:none}
+.note{color:var(--muted);font-size:.9em}
+a{text-decoration:none}
+a:hover{text-decoration:underline}
+a.xl::after{content:attr(hreflang);font-size:.65em;vertical-align:super;margin-left:1px;color:var(--muted)}
+.empty{color:var(--muted)}
+.credit{color:var(--muted);font-size:.8rem;text-align:center;margin-top:2rem}
+.credit a{color:inherit;text-decoration:underline}
+.list>li{padding-left:4.4em;text-indent:-4.4em}
+.list>li .yr{min-width:4.4em;text-indent:0}
+.list ul{text-indent:0;margin-left:0}

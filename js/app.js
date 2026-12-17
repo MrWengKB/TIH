@@ -18,15 +18,46 @@ function shift([mo, da], delta) {
 }
 const pad = n => String(n).padStart(2, '0');
 
-// Day data is expected at data/days/MM-DD.json (added later); missing file => placeholder.
+// Day data: data/days/MM-DD.json (built by scripts/build_days.py); missing file => placeholder.
+const dayCache = {};
 async function loadDay(mo, da) {
+  const key = `${pad(mo)}-${pad(da)}`;
+  if (key in dayCache) return dayCache[key];
   try {
-    const r = await fetch(`data/days/${pad(mo)}-${pad(da)}.json`);
-    return r.ok ? await r.json() : null;
-  } catch (e) { return null; }
+    const r = await fetch(`data/days/${key}.json`);
+    dayCache[key] = r.ok ? await r.json() : null;
+  } catch (e) { dayCache[key] = null; }
+  return dayCache[key];
 }
 
-function render() {
+// Sections the reader has opened stay open (across days and language switches).
+const openSecs = new Set(['events']);
+
+function itemHTML(n) {
+  const y = n.y ? `<span class="yr">${n.y[lang]}</span>` : '';
+  const note = n.note ? ` <span class="note">(${n.note[lang]})</span>` : '';
+  const kids = n.c || n['c_' + lang];
+  const sub = kids && kids.length ? `<ul>${kids.map(itemHTML).join('')}</ul>` : '';
+  return `<li>${y}<span class="tx">${n[lang] || ''}</span>${note}${sub}</li>`;
+}
+
+function sectionHTML(k, items) {
+  const t = I18N[lang];
+  if (!items || !items.length) return `<p class="empty">${t.none}</p>`;
+  if (k === 'holidays') return `<ul class="list">${items.map(itemHTML).join('')}</ul>`;
+  let html = '', era = null, buf = [];
+  const flush = () => { if (buf.length) html += `<ul class="list">${buf.join('')}</ul>`; buf = []; };
+  items.forEach(n => {
+    if (n.e !== undefined && n.e !== era) { flush(); era = n.e; html += `<h3 class="era">${t.eras[era]}</h3>`; }
+    buf.push(itemHTML(n));
+  });
+  flush();
+  return html;
+}
+
+let renderSeq = 0;
+async function render() {
+  const seq = ++renderSeq;
   const t = I18N[lang], [mo, da] = currentMD();
   document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
   document.title = `${lang==='zh' ? mo+'月'+da+'日' : MONTHS_EN[mo-1]+' '+da} · ${t.title}`;
@@ -40,17 +71,25 @@ function render() {
   const [tm, td] = todayMD();
   gt.textContent = t.today; gt.href = `#${pad(tm)}-${pad(td)}`;
   gt.parentElement.hidden = (tm === mo && td === da);
+  document.getElementById('credit').innerHTML = t.credit;
+
+  const data = await loadDay(mo, da);
+  if (seq !== renderSeq) return; // a newer render started meanwhile
   const c = document.getElementById('content');
   c.innerHTML = '';
   SECTION_KEYS.forEach(k => {
     const d = document.createElement('details');
     d.className = 'sec'; d.dataset.key = k;
-    if (k === 'events') d.open = true; // only events open by default
-    d.innerHTML = `<summary>${t.sections[k]}</summary><div class="body">${t.empty}</div>`;
+    d.open = openSecs.has(k);
+    const items = data && data[k];
+    const count = items && items.length ? ` <span class="count">${items.length}</span>` : '';
+    d.innerHTML = `<summary>${t.sections[k]}${count}</summary><div class="body">${data ? sectionHTML(k, items) : `<p class="empty">${t.empty}</p>`}</div>`;
+    d.addEventListener('toggle', () => { d.open ? openSecs.add(k) : openSecs.delete(k); });
     c.appendChild(d);
   });
-  loadDay(mo, da); // hook for step 2: fill sections from data
+  c.querySelectorAll('a[href^="http"]').forEach(a => { a.target = '_blank'; a.rel = 'noopener'; });
 }
+
 
 document.getElementById('lang-toggle').onclick = () => { lang = lang==='zh' ? 'en' : 'zh'; setLang(lang); render(); };
 document.getElementById('prev').onclick = () => { const [m,d]=shift(currentMD(),-1); location.hash=`#${pad(m)}-${pad(d)}`; };
