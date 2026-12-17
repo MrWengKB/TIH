@@ -4087,24 +4087,6 @@
      "missing": false
     }
    ]
-  },
-  {
-   "html": "<a data-lang=\"zh\" data-title=\"中華民國\">中华民国</a>：国际<a data-lang=\"zh\" data-title=\"沈文程\">沈文程</a>日",
-   "text": "中华民国：国际沈文程日",
-   "links": [
-    {
-     "text": "中华民国",
-     "lang": "zh",
-     "title": "中華民國",
-     "missing": false
-    },
-    {
-     "text": "沈文程",
-     "lang": "zh",
-     "title": "沈文程",
-     "missing": false
-    }
-   ]
   }
  ]
 }
