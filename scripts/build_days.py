@@ -38,6 +38,10 @@ OUT = os.path.join(ROOT, "data", "days")
 CATS = ("events", "births", "deaths", "holidays")
 LL = {l: json.load(open(os.path.join(RAW, "langlinks", l + ".json"), encoding="utf-8")) for l in ("en", "zh")}
 OTHER = {"en": "zh", "zh": "en"}
+# Red links (pages that did not exist when fetched) are never in the langlinks
+# tables; scripts/resolve_redlinks.py says where each should point instead.
+_RED_P = os.path.join(RAW, "langlinks", "red.json")
+RED = json.load(open(_RED_P, encoding="utf-8")) if os.path.exists(_RED_P) else {"en": {}, "zh": {}}
 YEAR_NOTES = {"baptised": "受洗", "阴历金海陵王正隆六年十一月乙未日": "lunar date: Jin dynasty, Zhenglong 6, 11th month, yiwei day"}
 
 
@@ -170,6 +174,14 @@ def wiki_url(lang, title):
 
 def render_link(link_lang, title, text, out_lang):
     """Link to the reader's language when that article exists, else the other one."""
+    red = RED.get(link_lang, {}).get(title)
+    if red is not None:
+        if red.get(out_lang):
+            return f'<a href="{htmlmod.escape(wiki_url(out_lang, red[out_lang]))}">{text}</a>'
+        o = OTHER[out_lang]
+        if red.get(o):
+            return f'<a href="{htmlmod.escape(wiki_url(o, red[o]))}" class="xl" hreflang="{o}">{text}</a>'
+        return text
     if link_lang == out_lang:
         if missing(link_lang, title):
             return text
