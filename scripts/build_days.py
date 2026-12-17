@@ -66,10 +66,10 @@ def is_year_link(link):
 
 
 # ---------------------------------------------------------------- matching
-def build_generic():
+def build_generic(month):
     """Keys linked from many items (countries, prizes, offices) don't identify an entry."""
     cnt = collections.Counter()
-    for p in glob.glob(os.path.join(RAW, "*", "[0-9][0-9]-[0-9][0-9].json")):
+    for p in glob.glob(os.path.join(RAW, "*", f"{month:02d}-[0-9][0-9].json")):
         d = json.load(open(p, encoding="utf-8"))
         for cat in CATS:
             for it in d[cat]:
@@ -128,7 +128,16 @@ def load_day(mm, dd):
 
 
 def day_pairs(day):
-    return {cat: match(cat, day["en"][cat], day["zh"][cat]) for cat in CATS}
+    """Pairs are saved in data/translations/MM-DD.pairs.json the first time, so later
+    changes (more langlinks from other months) never re-pair an already translated day."""
+    p = os.path.join(TR, f"{day['en']['date']}.pairs.json")
+    if os.path.exists(p):
+        return {cat: [tuple(x) for x in v] for cat, v in json.load(open(p, encoding="utf-8")).items()}
+    pairs = {cat: match(cat, day["en"][cat], day["zh"][cat]) for cat in CATS}
+    os.makedirs(TR, exist_ok=True)
+    with open(p, "w", encoding="utf-8") as f:
+        json.dump(pairs, f, separators=(",", ":"))
+    return pairs
 
 
 # ---------------------------------------------------------------- markup
@@ -383,7 +392,7 @@ def load_parts(mm, dd):
     main_p = os.path.join(TR, f"{mm}-{dd}.json")
     if os.path.exists(main_p):
         tr.update(json.load(open(main_p, encoding="utf-8")))
-    for p in sorted(glob.glob(os.path.join(TR, f"{mm}-{dd}.part*.json"))):
+    for p in sorted(glob.glob(os.path.join(TR, f"{mm}-{dd}.part[0-9]*.json"))):
         tr.update(json.load(open(p, encoding="utf-8")))
     return tr
 
@@ -413,7 +422,7 @@ def check(mm, dd, merge=False):
     if merge and not errs:
         with open(os.path.join(TR, f"{mm}-{dd}.json"), "w", encoding="utf-8") as f:
             json.dump(dict(sorted(tr.items(), key=lambda kv: [int(x) if x.isdigit() else x for x in kv[0].split('.')])), f, ensure_ascii=False, indent=0)
-        for p in glob.glob(os.path.join(TR, f"{mm}-{dd}.part*.json")):
+        for p in glob.glob(os.path.join(TR, f"{mm}-{dd}.part[0-9]*.json")):
             os.remove(p)
     return errs
 
@@ -422,7 +431,7 @@ def main():
     global GENERIC
     cmd, month = sys.argv[1], int(sys.argv[2])
     days = [int(sys.argv[3])] if len(sys.argv) > 3 else range(1, calendar.monthrange(2024, month)[1] + 1)
-    GENERIC = build_generic()
+    GENERIC = build_generic(month)
     tot = 0
     for d in days:
         mm, dd = f"{month:02d}", f"{d:02d}"
