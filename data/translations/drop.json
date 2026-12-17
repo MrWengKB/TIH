@@ -22,5 +22,12 @@
   "01-27": {"zh.holidays.0": "en.holidays.2.1", "zh.holidays.2": "en.holidays.2.0", "zh.deaths.14": "en.deaths.49.1", "zh.deaths.15": "en.deaths.49.2", "zh.deaths.16": "en.deaths.49.0"},
   "01-30": {"zh.holidays.0": "en.holidays.4.0", "zh.holidays.1": "en.holidays.0.11.0"},
   "01-22": {"zh.births.44": "zh.births.33", "zh.births.64": "zh.births.61"},
-  "01-24": {"zh.births.61": "zh.births.65"}
+  "01-24": {"zh.births.61": "zh.births.65"},
+  "02-02": {"zh.holidays.4": "en.holidays.3.2", "zh.deaths.3": "en.births.64"},
+  "02-07": {"zh.deaths.39": "zh.deaths.33"},
+  "02-10": {"zh.deaths.1": "en.deaths.2"},
+  "02-14": {"zh.holidays.0": "en.holidays.0.3", "zh.holidays.1": "en.holidays.0.3"},
+  "02-22": {"zh.holidays.0": "en.holidays.0.1"},
+  "02-27": {"zh.events.0": "en.events.2"},
+  "02-29": {"zh.births.36": "", "zh.births.37": "", "zh.births.38": ""}
 }
