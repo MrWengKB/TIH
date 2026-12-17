@@ -22,8 +22,8 @@
   {
    "year": "644",
    "year_num": 644,
-   "html": "<a data-lang=\"en\" data-title=\"Caliph Umar\">Caliph Umar</a> is assassinated in <a data-lang=\"en\" data-title=\"Mecca\">Mecca</a>.",
-   "text": "Caliph Umar is assassinated in Mecca.",
+   "html": "<a data-lang=\"en\" data-title=\"Caliph Umar\">Caliph Umar</a> is assassinated in <a data-lang=\"en\" data-title=\"Medina\">Medina</a>.",
+   "text": "Caliph Umar is assassinated in Medina.",
    "links": [
     {
      "text": "Caliph Umar",
@@ -32,9 +32,9 @@
      "missing": false
     },
     {
-     "text": "Mecca",
+     "text": "Medina",
      "lang": "en",
-     "title": "Mecca",
+     "title": "Medina",
      "missing": false
     }
    ],

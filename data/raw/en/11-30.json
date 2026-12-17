@@ -3531,25 +3531,13 @@
   {
    "year": "1949",
    "year_num": 1949,
-   "html": "<a data-lang=\"en\" data-title=\"Matti Caspi\">Matti Caspi</a>, Israeli singer-songwriter (died 2026)* 1949 – <a data-lang=\"en\" data-title=\"Matthew Festing\">Matthew Festing</a>, 79th <a data-lang=\"en\" data-title=\"List of Princes and Grand Masters of the Sovereign Military Order of Malta\">Prince and Grand Master of the Sovereign Military Order of Malta</a> (died 2021)",
-   "text": "Matti Caspi, Israeli singer-songwriter (died 2026)* 1949 – Matthew Festing, 79th Prince and Grand Master of the Sovereign Military Order of Malta (died 2021)",
+   "html": "<a data-lang=\"en\" data-title=\"Matti Caspi\">Matti Caspi</a>, Israeli singer-songwriter (died 2026)",
+   "text": "Matti Caspi, Israeli singer-songwriter (died 2026)",
    "links": [
     {
      "text": "Matti Caspi",
      "lang": "en",
      "title": "Matti Caspi",
-     "missing": false
-    },
-    {
-     "text": "Matthew Festing",
-     "lang": "en",
-     "title": "Matthew Festing",
-     "missing": false
-    },
-    {
-     "text": "Prince and Grand Master of the Sovereign Military Order of Malta",
-     "lang": "en",
-     "title": "List of Princes and Grand Masters of the Sovereign Military Order of Malta",
      "missing": false
     }
    ],
@@ -6320,8 +6308,8 @@
   {
    "year": "1988",
    "year_num": 1988,
-   "html": "<a data-lang=\"en\" data-title=\"Pannonica de Koenigswarter\">Pannonica de Koenigswarter</a>, English-American singer-songwriter (born 1913)",
-   "text": "Pannonica de Koenigswarter, English-American singer-songwriter (born 1913)",
+   "html": "<a data-lang=\"en\" data-title=\"Pannonica de Koenigswarter\">Pannonica de Koenigswarter</a>, British jazz patron and writer (born 1913)",
+   "text": "Pannonica de Koenigswarter, British jazz patron and writer (born 1913)",
    "links": [
     {
      "text": "Pannonica de Koenigswarter",

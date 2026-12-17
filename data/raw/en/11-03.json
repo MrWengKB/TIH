@@ -4362,8 +4362,8 @@
   {
    "year": "1961",
    "year_num": 1961,
-   "html": "<a data-lang=\"en\" data-title=\"Dave Hahn\">Dave Hahn</a>, Japanese-American mountaineer and journalist",
-   "text": "Dave Hahn, Japanese-American mountaineer and journalist",
+   "html": "<a data-lang=\"en\" data-title=\"Dave Hahn\">Dave Hahn</a>, American mountaineer and journalist",
+   "text": "Dave Hahn, American mountaineer and journalist",
    "links": [
     {
      "text": "Dave Hahn",
@@ -5508,8 +5508,8 @@
   {
    "year": "1987",
    "year_num": 1987,
-   "html": "<a data-lang=\"en\" data-title=\"Colin Kaepernick\">Colin Kaepernick</a>, American former NFL quarterback (protest kneel during national anthem; SF 49ers)",
-   "text": "Colin Kaepernick, American former NFL quarterback (protest kneel during national anthem; SF 49ers)",
+   "html": "<a data-lang=\"en\" data-title=\"Colin Kaepernick\">Colin Kaepernick</a>, American former NFL quarterback",
+   "text": "Colin Kaepernick, American former NFL quarterback",
    "links": [
     {
      "text": "Colin Kaepernick",

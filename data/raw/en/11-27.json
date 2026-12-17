@@ -7362,19 +7362,13 @@
   {
    "year": "2012",
    "year_num": 2012,
-   "html": "<a data-lang=\"en\" data-title=\"Jack Wishna\">Jack Wishna</a>, American photographer and businessman, co-founded <a data-lang=\"en\" data-title=\"Rockcityclub\">Rockcityclub</a> (born 1958)",
-   "text": "Jack Wishna, American photographer and businessman, co-founded Rockcityclub (born 1958)",
+   "html": "<a data-lang=\"en\" data-title=\"Jack Wishna\">Jack Wishna</a>, American photographer and businessman (born 1958)",
+   "text": "Jack Wishna, American photographer and businessman (born 1958)",
    "links": [
     {
      "text": "Jack Wishna",
      "lang": "en",
      "title": "Jack Wishna",
-     "missing": false
-    },
-    {
-     "text": "Rockcityclub",
-     "lang": "en",
-     "title": "Rockcityclub",
      "missing": false
     }
    ],

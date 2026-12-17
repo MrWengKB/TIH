@@ -1657,8 +1657,8 @@
   {
    "year": "1905年",
    "year_num": 1905,
-   "html": "<a data-lang=\"zh\" data-title=\"阿尔伯特·W·塔克\">阿尔伯特·W·塔克</a>，<a data-lang=\"zh\" data-title=\"加拿大\">加拿大</a><a data-lang=\"zh\" data-title=\"小說家\">小说家</a>（<a data-lang=\"zh\" data-title=\"1995年\">1995年</a>逝世）",
-   "text": "阿尔伯特·W·塔克，加拿大小说家（1995年逝世）",
+   "html": "<a data-lang=\"zh\" data-title=\"阿尔伯特·W·塔克\">阿尔伯特·W·塔克</a>，<a data-lang=\"zh\" data-title=\"加拿大\">加拿大</a><a data-lang=\"zh\" data-title=\"数学家\">数学家</a>（<a data-lang=\"zh\" data-title=\"1995年\">1995年</a>逝世）",
+   "text": "阿尔伯特·W·塔克，加拿大数学家（1995年逝世）",
    "links": [
     {
      "text": "阿尔伯特·W·塔克",
@@ -1673,9 +1673,9 @@
      "missing": false
     },
     {
-     "text": "小说家",
+     "text": "数学家",
      "lang": "zh",
-     "title": "小說家",
+     "title": "数学家",
      "missing": false
     },
     {
