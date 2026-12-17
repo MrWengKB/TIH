@@ -640,13 +640,13 @@
   {
    "year": "1945年",
    "year_num": 1945,
-   "html": "<a data-lang=\"zh\" data-title=\"畑中健二。\">畑中健二。</a>及其他日本军官发动了一场<a data-lang=\"zh\" data-title=\"宮城事件\">政变企图</a>，意在阻止<a data-lang=\"zh\" data-title=\"日本投降\">日本投降</a>。",
-   "text": "畑中健二。及其他日本军官发动了一场政变企图，意在阻止日本投降。",
+   "html": "<a data-lang=\"zh\" data-title=\"畑中健二\">畑中健二</a>及其他日本军官发动了一场<a data-lang=\"zh\" data-title=\"宮城事件\">政变企图</a>，意在阻止<a data-lang=\"zh\" data-title=\"日本投降\">日本投降</a>。",
+   "text": "畑中健二及其他日本军官发动了一场政变企图，意在阻止日本投降。",
    "links": [
     {
-     "text": "畑中健二。",
+     "text": "畑中健二",
      "lang": "zh",
-     "title": "畑中健二。",
+     "title": "畑中健二",
      "missing": true
     },
     {

@@ -1764,8 +1764,8 @@
   {
    "year": "1965年",
    "year_num": 1965,
-   "html": "<a data-lang=\"zh\" data-title=\"古田敦也\">古田敦也</a>，<a data-lang=\"zh\" data-title=\"美國\">美国</a>职业<a data-lang=\"zh\" data-title=\"棒球\">棒球</a>运动员",
-   "text": "古田敦也，美国职业棒球运动员",
+   "html": "<a data-lang=\"zh\" data-title=\"古田敦也\">古田敦也</a>，<a data-lang=\"zh\" data-title=\"日本\">日本</a>职业<a data-lang=\"zh\" data-title=\"棒球\">棒球</a>运动员",
+   "text": "古田敦也，日本职业棒球运动员",
    "links": [
     {
      "text": "古田敦也",
@@ -1774,9 +1774,9 @@
      "missing": false
     },
     {
-     "text": "美国",
+     "text": "日本",
      "lang": "zh",
-     "title": "美國",
+     "title": "日本",
      "missing": false
     },
     {
