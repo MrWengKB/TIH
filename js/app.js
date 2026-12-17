@@ -63,6 +63,7 @@ async function render() {
   document.title = `${lang==='zh' ? mo+'月'+da+'日' : MONTHS_EN[mo-1]+' '+da} · ${t.title}`;
   document.getElementById('site-title').textContent = t.title;
   document.getElementById('lang-toggle').textContent = t.toggle;
+  document.getElementById('year-link').textContent = t.year;
   document.getElementById('prev').setAttribute('aria-label', t.prev);
   document.getElementById('next').setAttribute('aria-label', t.next);
   document.getElementById('date-main').textContent = lang==='zh' ? `${mo}月${da}日` : `${MONTHS_EN[mo-1]} ${da}`;

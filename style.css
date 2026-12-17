@@ -38,3 +38,16 @@ a.xl::after{content:attr(hreflang);font-size:.65em;vertical-align:super;margin-l
 .list>li{padding-left:4.4em;text-indent:-4.4em}
 .list>li .yr{min-width:4.4em;text-indent:0}
 .list ul{text-indent:0;margin-left:0}
+
+.topnav{display:flex;align-items:center;gap:.9rem}
+.cal-year{text-align:center;font-size:1.8rem;font-weight:700;color:var(--accent);margin:.5rem 0 1rem}
+.months{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1rem}
+.month{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.6rem .7rem}
+.month h2{margin:0 0 .3rem;font-size:1rem;color:var(--accent)}
+.grid{display:grid;grid-template-columns:repeat(7,1fr);text-align:center;gap:2px}
+.grid .wd{font-size:.75rem;color:var(--muted)}
+.grid a{display:block;padding:.2rem 0;border-radius:6px;color:var(--fg)}
+.grid a:hover{background:var(--line);text-decoration:none}
+.grid a.today{background:var(--accent);color:var(--card);font-weight:700}
+.grid a.sun{color:var(--accent)}
+.leap-note{text-align:center;margin-top:1.2rem}

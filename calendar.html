@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>全年日期 · 历史上的今天</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#8c2f39">
+<link rel="stylesheet" href="style.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LVJJ4GY9FC"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-LVJJ4GY9FC');
+</script>
+</head>
+<body>
+<header class="top">
+  <h1 id="site-title"><a href="index.html" style="color:inherit">历史上的今天</a></h1>
+  <nav class="topnav"><a id="home-link" href="index.html">返回今天</a>
+  <button id="lang-toggle" type="button" aria-label="切换语言 / Switch language">EN</button></nav>
+</header>
+<main>
+  <h2 id="cal-title" class="cal-year"></h2>
+  <div id="months" class="months"></div>
+  <p id="leap" class="leap-note" hidden></p>
+</main>
+<script src="js/i18n.js"></script>
+<script src="js/calendar.js"></script>
+<script src="js/pwa.js"></script>
+</body>
+</html>

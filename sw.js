@@ -1,6 +1,6 @@
 // Service worker: app shell cached (stale-while-revalidate); data/ JSON network-first.
-const CACHE = 'tih-v2';
-const SHELL = ['./', 'index.html', 'style.css', 'js/app.js', 'js/i18n.js', 'js/pwa.js', 'favicon.svg',
+const CACHE = 'tih-v3';
+const SHELL = ['./', 'index.html', 'calendar.html', 'js/calendar.js', 'style.css', 'js/app.js', 'js/i18n.js', 'js/pwa.js', 'favicon.svg',
   'apple-touch-icon.png', 'icons/icon-192.png', 'icons/icon-512.png', 'manifest.webmanifest'];
 
 self.addEventListener('install', e => {

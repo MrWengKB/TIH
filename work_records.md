@@ -18,6 +18,7 @@
 | `index.html` | 页面骨架，含 Google Analytics（G-LVJJ4GY9FC）、PWA 元信息 |
 | `style.css` | 样式 |
 | `js/app.js` | 取设备本地日期或 `#MM-DD`，加载 `data/days/MM-DD.json`，渲染四个 `<details>` 栏目、前后翻页、语言切换 |
+| `calendar.html`、`js/calendar.js` | 全年日历页：用 `new Date().getFullYear()` 实时计算各月第一天的星期，日期链接到 `index.html#MM-DD`；平年另给 2月29日入口；中文周一起始、英文周日起始；已加入 sw.js 的 SHELL（缓存版本升至 tih-v3） |
 | `js/i18n.js` | 界面文字（中/英），语言偏好保存在本地 |
 | `js/pwa.js`、`sw.js`、`manifest.webmanifest`、`icons/` | PWA。Service worker：页面外壳 stale-while-revalidate，`data/` 下 JSON 网络优先、离线回退缓存 |
 | `favicon.svg`、`apple-touch-icon.png` | 图标 |
