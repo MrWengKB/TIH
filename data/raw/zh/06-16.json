@@ -961,10 +961,10 @@
    "group": "20世纪"
   },
   {
-   "year": "1979年",
-   "year_num": 1979,
-   "html": "美国驻<a data-lang=\"zh\" data-title=\"黎巴嫩\">黎巴嫩</a>大使<a data-lang=\"zh\" data-title=\"弗郎西斯·梅洛伊\">弗郎西斯·梅洛伊</a>和<a data-lang=\"zh\" data-title=\"参赞\">参赞</a><a data-lang=\"zh\" data-title=\"理查德·沃林\">理查德·沃林</a>在<a data-lang=\"zh\" data-title=\"贝鲁特\">贝鲁特</a>遭绑架并被杀害。",
-   "text": "美国驻黎巴嫩大使弗郎西斯·梅洛伊和参赞理查德·沃林在贝鲁特遭绑架并被杀害。",
+   "year": "1976年",
+   "year_num": 1976,
+   "html": "美国驻<a data-lang=\"zh\" data-title=\"黎巴嫩\">黎巴嫩</a>大使<a data-lang=\"zh\" data-title=\"弗郎西斯·梅洛伊\">弗郎西斯·梅洛伊</a>和<a data-lang=\"zh\" data-title=\"参赞\">参赞</a><a data-lang=\"zh\" data-title=\"罗伯特·沃林\">罗伯特·沃林</a>在<a data-lang=\"zh\" data-title=\"贝鲁特\">贝鲁特</a>遭绑架并被杀害。",
+   "text": "美国驻黎巴嫩大使弗郎西斯·梅洛伊和参赞罗伯特·沃林在贝鲁特遭绑架并被杀害。",
    "links": [
     {
      "text": "黎巴嫩",
@@ -985,9 +985,9 @@
      "missing": false
     },
     {
-     "text": "理查德·沃林",
+     "text": "罗伯特·沃林",
      "lang": "zh",
-     "title": "理查德·沃林",
+     "title": "罗伯特·沃林",
      "missing": true
     },
     {

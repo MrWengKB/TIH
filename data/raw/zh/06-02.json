@@ -3286,8 +3286,8 @@
   {
    "year": "1714年",
    "year_num": 1714,
-   "html": "<a data-lang=\"zh\" data-title=\"噶禮\">噶礼</a>，<a data-lang=\"zh\" data-title=\"中國\">中国</a><a data-lang=\"zh\" data-title=\"清朝\">清朝</a>官员（<a data-lang=\"zh\" data-title=\"1782年\">1782年</a>出生）",
-   "text": "噶礼，中国清朝官员（1782年出生）",
+   "html": "<a data-lang=\"zh\" data-title=\"噶禮\">噶礼</a>，<a data-lang=\"zh\" data-title=\"中國\">中国</a><a data-lang=\"zh\" data-title=\"清朝\">清朝</a>官员",
+   "text": "噶礼，中国清朝官员",
    "links": [
     {
      "text": "噶礼",
@@ -3305,12 +3305,6 @@
      "text": "清朝",
      "lang": "zh",
      "title": "清朝",
-     "missing": false
-    },
-    {
-     "text": "1782年",
-     "lang": "zh",
-     "title": "1782年",
      "missing": false
     }
    ]

@@ -46,5 +46,19 @@
   "05-21": {"zh.births.69": "en.births.245"},
   "05-22": {"zh.events.13": "en.events.22"},
   "05-24": {"zh.holidays.0": "en.holidays.3.6", "zh.holidays.3": "en.holidays.7.0"},
-  "05-31": {"zh.holidays.2": "en.holidays.1.6"}
+  "05-31": {"zh.holidays.2": "en.holidays.1.6"},
+  "06-01": {"zh.deaths.25": "en.deaths.83.1"},
+  "06-03": {"zh.holidays.2": "en.holidays.0.0.0", "zh.births.64": ""},
+  "06-10": {"zh.deaths.33": "en.deaths.118.0"},
+  "06-12": {"zh.births.37": "zh.births.34"},
+  "06-14": {"en.deaths.106": "zh.deaths.39.0", "en.deaths.105": "zh.deaths.39.2"},
+  "06-19": {"zh.holidays.2": ""},
+  "06-21": {"zh.deaths.11": "", "zh.deaths.28": "", "zh.holidays.0": "en.holidays.6.4"},
+  "06-22": {"zh.deaths.20": ""},
+  "06-24": {"zh.holidays.0": "en.holidays.2.3"},
+  "06-26": {"zh.events.44": "en.events.54"},
+  "06-27": {"zh.holidays.1": "", "zh.deaths.12": "", "zh.births.65": ""},
+  "06-28": {"zh.holidays.1": "", "zh.holidays.2": "en.holidays.1.1"},
+  "06-29": {"zh.holidays.0": "en.holidays.0.3"},
+  "06-30": {"zh.holidays.5": ""}
 }

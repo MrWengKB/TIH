@@ -3420,8 +3420,8 @@
   {
    "year": "1970年",
    "year_num": 1970,
-   "html": "<a data-lang=\"zh\" data-title=\"亚历山大·费奥多罗维奇·克伦斯基\">亚历山大·费奥多罗维奇·克伦斯基</a>，<a data-lang=\"zh\" data-title=\"俄羅斯\">俄罗斯</a><a data-lang=\"zh\" data-title=\"政治家\">政治家</a>、<a data-lang=\"zh\" data-title=\"革命家\">革命家</a>，第2任<a data-lang=\"zh\" data-title=\"俄罗斯政府首脑列表\">俄罗斯临时政府部长主席</a>（<a data-lang=\"zh\" data-title=\"1887年\">1887年</a>出生）",
-   "text": "亚历山大·费奥多罗维奇·克伦斯基，俄罗斯政治家、革命家，第2任俄罗斯临时政府部长主席（1887年出生）",
+   "html": "<a data-lang=\"zh\" data-title=\"亚历山大·费奥多罗维奇·克伦斯基\">亚历山大·费奥多罗维奇·克伦斯基</a>，<a data-lang=\"zh\" data-title=\"俄羅斯\">俄罗斯</a><a data-lang=\"zh\" data-title=\"政治家\">政治家</a>、<a data-lang=\"zh\" data-title=\"革命家\">革命家</a>，第2任<a data-lang=\"zh\" data-title=\"俄罗斯政府首脑列表\">俄罗斯临时政府部长主席</a>（<a data-lang=\"zh\" data-title=\"1881年\">1881年</a>出生）",
+   "text": "亚历山大·费奥多罗维奇·克伦斯基，俄罗斯政治家、革命家，第2任俄罗斯临时政府部长主席（1881年出生）",
    "links": [
     {
      "text": "亚历山大·费奥多罗维奇·克伦斯基",
@@ -3454,9 +3454,9 @@
      "missing": false
     },
     {
-     "text": "1887年",
+     "text": "1881年",
      "lang": "zh",
-     "title": "1887年",
+     "title": "1881年",
      "missing": false
     }
    ]
