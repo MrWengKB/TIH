@@ -3605,8 +3605,8 @@
   {
    "year": "1653年",
    "year_num": 1653,
-   "html": "<a data-lang=\"zh\" data-title=\"泰奥夫拉斯特·勒诺多\">泰奥夫拉斯特·勒诺多</a>，<a data-lang=\"zh\" data-title=\"法國\">法国</a>报纸发行人、<a data-lang=\"zh\" data-title=\"醫生\">医生</a>、<a data-lang=\"zh\" data-title=\"慈善家\">慈善家</a>（<a data-lang=\"zh\" data-title=\"1343年\">1343年</a>出生）",
-   "text": "泰奥夫拉斯特·勒诺多，法国报纸发行人、医生、慈善家（1343年出生）",
+   "html": "<a data-lang=\"zh\" data-title=\"泰奥夫拉斯特·勒诺多\">泰奥夫拉斯特·勒诺多</a>，<a data-lang=\"zh\" data-title=\"法國\">法国</a>报纸发行人、<a data-lang=\"zh\" data-title=\"醫生\">医生</a>、<a data-lang=\"zh\" data-title=\"慈善家\">慈善家</a>（<a data-lang=\"zh\" data-title=\"1586年\">1586年</a>出生）",
+   "text": "泰奥夫拉斯特·勒诺多，法国报纸发行人、医生、慈善家（1586年出生）",
    "links": [
     {
      "text": "泰奥夫拉斯特·勒诺多",
@@ -3633,9 +3633,9 @@
      "missing": false
     },
     {
-     "text": "1343年",
+     "text": "1586年",
      "lang": "zh",
-     "title": "1343年",
+     "title": "1586年",
      "missing": false
     }
    ]

@@ -2330,8 +2330,8 @@
   {
    "year": "1959年",
    "year_num": 1959,
-   "html": "<a data-lang=\"zh\" data-title=\"艾瑞克·費納\">艾瑞克·费纳</a>，<a data-lang=\"zh\" data-title=\"美國\">美国</a><a data-lang=\"zh\" data-title=\"電影監製\">电影监制</a>",
-   "text": "艾瑞克·费纳，美国电影监制",
+   "html": "<a data-lang=\"zh\" data-title=\"艾瑞克·費納\">艾瑞克·费纳</a>，<a data-lang=\"zh\" data-title=\"英國\">英国</a><a data-lang=\"zh\" data-title=\"電影監製\">电影监制</a>",
+   "text": "艾瑞克·费纳，英国电影监制",
    "links": [
     {
      "text": "艾瑞克·费纳",
@@ -2340,9 +2340,9 @@
      "missing": false
     },
     {
-     "text": "美国",
+     "text": "英国",
      "lang": "zh",
-     "title": "美國",
+     "title": "英國",
      "missing": false
     },
     {

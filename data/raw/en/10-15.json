@@ -4758,19 +4758,13 @@
   {
    "year": "2000",
    "year_num": 2000,
-   "html": "<a data-lang=\"en\" data-title=\"Melki Sedek Huang\">Melki Sedek Huang</a>, Indonesian activist and <a data-lang=\"en\" data-title=\"Sex offender\">sex offender</a>",
-   "text": "Melki Sedek Huang, Indonesian activist and sex offender",
+   "html": "<a data-lang=\"en\" data-title=\"Melki Sedek Huang\">Melki Sedek Huang</a>, Indonesian activist and politician",
+   "text": "Melki Sedek Huang, Indonesian activist and politician",
    "links": [
     {
      "text": "Melki Sedek Huang",
      "lang": "en",
      "title": "Melki Sedek Huang",
-     "missing": false
-    },
-    {
-     "text": "sex offender",
-     "lang": "en",
-     "title": "Sex offender",
      "missing": false
     }
    ],
