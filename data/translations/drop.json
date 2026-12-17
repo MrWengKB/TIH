@@ -29,5 +29,6 @@
   "02-14": {"zh.holidays.0": "en.holidays.0.3", "zh.holidays.1": "en.holidays.0.3"},
   "02-22": {"zh.holidays.0": "en.holidays.0.1"},
   "02-27": {"zh.events.0": "en.events.2"},
-  "02-29": {"zh.births.36": "", "zh.births.37": "", "zh.births.38": ""}
+  "02-29": {"zh.births.36": "", "zh.births.37": "", "zh.births.38": ""},
+  "03-23": {"zh.births.112": "zh.births.85"}
 }

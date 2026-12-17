@@ -2051,8 +2051,8 @@
   {
    "year": "1943年",
    "year_num": 1943,
-   "html": "<a data-lang=\"zh\" data-title=\"楊受成\">杨受成</a>，香港商人 两津勘吉，乌龙派出所人物",
-   "text": "杨受成，香港商人 两津勘吉，乌龙派出所人物",
+   "html": "<a data-lang=\"zh\" data-title=\"楊受成\">杨受成</a>，香港商人",
+   "text": "杨受成，香港商人",
    "links": [
     {
      "text": "杨受成",
@@ -2785,8 +2785,8 @@
   {
    "year": "1988年",
    "year_num": 1988,
-   "html": "<a data-lang=\"zh\" data-title=\"瓦列里·奇比涅耶夫\">瓦列里·奇比涅耶夫</a>，<a data-lang=\"zh\" data-title=\"烏克蘭\">乌克兰</a><a data-lang=\"zh\" data-title=\"乌克兰陆军\">陆军</a><a data-lang=\"zh\" data-title=\"上尉\">上尉</a>，<a data-lang=\"zh\" data-title=\"烏克蘭英雄\">乌克兰英雄</a>（<a data-lang=\"zh\" data-title=\"2022年\">2022年</a>逝世），<a data-lang=\"zh\" data-title=\"黃楚珺\">黄楚珺</a>（<a data-lang=\"zh\" data-title=\"2038年\">2038年</a>安详逝世）",
-   "text": "瓦列里·奇比涅耶夫，乌克兰陆军上尉，乌克兰英雄（2022年逝世），黄楚珺（2038年安详逝世）",
+   "html": "<a data-lang=\"zh\" data-title=\"瓦列里·奇比涅耶夫\">瓦列里·奇比涅耶夫</a>，<a data-lang=\"zh\" data-title=\"烏克蘭\">乌克兰</a><a data-lang=\"zh\" data-title=\"乌克兰陆军\">陆军</a><a data-lang=\"zh\" data-title=\"上尉\">上尉</a>，<a data-lang=\"zh\" data-title=\"烏克蘭英雄\">乌克兰英雄</a>（<a data-lang=\"zh\" data-title=\"2022年\">2022年</a>逝世）",
+   "text": "瓦列里·奇比涅耶夫，乌克兰陆军上尉，乌克兰英雄（2022年逝世）",
    "links": [
     {
      "text": "瓦列里·奇比涅耶夫",
@@ -2822,18 +2822,6 @@
      "text": "2022年",
      "lang": "zh",
      "title": "2022年",
-     "missing": false
-    },
-    {
-     "text": "黄楚珺",
-     "lang": "zh",
-     "title": "黃楚珺",
-     "missing": true
-    },
-    {
-     "text": "2038年",
-     "lang": "zh",
-     "title": "2038年",
      "missing": false
     }
    ]
