@@ -76,6 +76,7 @@ python3 scripts/build_days.py build 12        # 写出 data/days/12-DD.json
 
 - v0.1：站点骨架（每日页面、中英切换、折叠栏目、GA）、favicon。
 - v0.2.0：PWA（可安装、离线外壳）。
+- v0.6.1：标题链接回到当日，移除“回到今天”链接；SW 缓存升至 tih-v5。
 - v0.5.0：PWA 离线预下载（`js/pwa.js`）：按优先级缓存 `data/days/*.json`。
 - v0.3.0：12 月双语日页面上线（合并、翻译、渲染）。
 - 数据：12 月、1 月、2 月原始抓取完成；12 月、1 月双语合并完成。

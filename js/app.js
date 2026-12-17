@@ -68,10 +68,6 @@ async function render() {
   document.getElementById('next').setAttribute('aria-label', t.next);
   document.getElementById('date-main').textContent = lang==='zh' ? `${mo}月${da}日` : `${MONTHS_EN[mo-1]} ${da}`;
   document.getElementById('date-sub').textContent = lang==='zh' ? `${MONTHS_EN[mo-1]} ${da}` : `${mo}月${da}日`;
-  const gt = document.getElementById('go-today');
-  const [tm, td] = todayMD();
-  gt.textContent = t.today; gt.href = `#${pad(tm)}-${pad(td)}`;
-  gt.parentElement.hidden = (tm === mo && td === da);
   document.getElementById('credit').innerHTML = t.credit;
 
   const data = await loadDay(mo, da);
@@ -96,4 +92,9 @@ document.getElementById('lang-toggle').onclick = () => { lang = lang==='zh' ? 'e
 document.getElementById('prev').onclick = () => { const [m,d]=shift(currentMD(),-1); location.hash=`#${pad(m)}-${pad(d)}`; };
 document.getElementById('next').onclick = () => { const [m,d]=shift(currentMD(),1); location.hash=`#${pad(m)}-${pad(d)}`; };
 window.addEventListener('hashchange', render);
+document.getElementById('site-title').addEventListener('click', e => {
+  e.preventDefault();
+  if (location.hash) { history.pushState(null, '', location.pathname + location.search); render(); }
+  window.scrollTo(0, 0);
+});
 render();
